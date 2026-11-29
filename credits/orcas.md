@@ -33,6 +33,13 @@
 - Позывки косаток в сцене «Диалекты»: синтезированная имитация (Ocean Production)
 - Музыка «Atlantean Twilight»: Kevin MacLeod (incompetech.com), CC BY 4.0
 
+## Глава 6
+- Tilikum (orca) performing at SeaWorld: Milan Boers, Wikimedia Commons, CC BY 2.0
+- Human brain: National Institutes of Health, Wikimedia Commons, Public domain
+- Killer whales swimming in the wild (fragment): Fair Projects, Wikimedia Commons, CC BY 3.0
+- ИИ-реконструкции (модель мозга китообразного, самец в неволе с обвисшим плавником, бетонные стены бассейна): OpenAI ImageGen
+- Музыка «Mesmerize»: Kevin MacLeod (incompetech.com), CC BY 4.0
+
 ## Глава 7
 - Strait of Gibraltar from the ISS (iss071e414110): NASA, NASA Image and Video Library, Public domain
 - Orca near a research boat, Puget Sound (fragments): NOAA Fisheries Video Gallery, Public domain (NMFS ESA/MMPA Permit #16163)
