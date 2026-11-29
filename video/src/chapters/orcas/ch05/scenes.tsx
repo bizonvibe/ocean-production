@@ -150,7 +150,7 @@ export const Scene03: React.FC<P> = ({tz}) => {
 				const z = tz(tt);
 				return z < 54.4
 					? {scale: 1.02 + 0.04 * p(z, 45, 54.4), focus: [960, 540]}
-					: {scale: 1.1 + 0.04 * p(z, 54.4, 61), focus: [mix(880, 920, p(z, 54.4, 61)), 570]};
+					: {scale: 1.17 + 0.04 * p(z, 54.4, 61), focus: [mix(820, 860, p(z, 54.4, 61)), 590]};
 			}}
 			animate={() => styles}
 		/>

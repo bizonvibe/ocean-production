@@ -79,8 +79,8 @@ export const orcasCh05 = buildChapter({
 			},
 			{start: b.surfer, xIn: 20, stock: {src: 'ии-серфер-на-доске-в-мутной-воде.jpg', credit: AI, opts: {zoom: [1.02, 1.1], panX: 20}}},
 			{start: b.s05, xIn: 15, scene: S.Scene05, anchors: [[b.s05, 116.4], [at('мутной', 2), 118], [at('схватила'), 121.6], [b.s06, 124.5]]},
-			{start: b.s06, xIn: 9, scene: S.Scene06, anchors: [[b.s06, 132.6], [at('ощутили'), 133.4], [at('разжала'), 138], [at('уплыла'), 138.6], [b.swim2, 143.4]]},
-			{start: b.swim2, xIn: 15, stock: {src: SWIM_SRC, credit: SWIM, opts: {startFromSeconds: 50, zoom: [1.02, 1.08], panX: -20}}},
+			{start: b.s06, xIn: 0, scene: S.Scene06, anchors: [[b.s06, 132.6], [at('ощутили'), 133.4], [at('разжала'), 138], [at('уплыла'), 138.6], [b.swim2, 143.4]]},
+			{start: b.swim2, xIn: 0, stock: {src: SWIM_SRC, credit: SWIM, opts: {startFromSeconds: 50, zoom: [1.02, 1.08], panX: -20}}},
 		];
 	},
 	sceneSfx: S.SCENE_SFX,
