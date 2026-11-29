@@ -40,3 +40,17 @@
 - Sailboat in the ocean: Seabee314, Wikimedia Commons, CC0
 - ИИ-реконструкции (яхта в Гибралтарском проливе, погнутое перо руля): OpenAI ImageGen
 - Музыка «Darkest Child»: Kevin MacLeod (incompetech.com), CC BY 4.0
+
+## Глава 5
+- Woman swims with killer whales in the wild (fragments): Fair Projects, Wikimedia Commons, CC BY 3.0
+- Killer whale echolocation (diagram): Uko Gorter, Wikimedia Commons, Public domain
+- NOAA diver, American Samoa 2023: Joao Garriques, NOAA Fisheries / NOAA OMAO, Public domain
+- ИИ-реконструкции (голова и челюсть косатки, косатки и косяк сельди, серфер в мутной воде): OpenAI ImageGen
+- Музыка «Spacial Harvest»: Kevin MacLeod (incompetech.com), CC BY 4.0
+
+## Глава 8
+- Southern Resident killer whales (video, fragments): Paul B. Hillman / NOAA Fisheries, Public domain (NMFS ESA/MMPA Permit #16163)
+- Killer whale pod, dorsal fins: NOAA Fisheries, Public domain
+- Killer whales jumping: Robert Pittman (NOAA), Wikimedia Commons, Public domain
+- ИИ-реконструкции (матриарх с семьёй в тумане, лодки и сети 1960-х, плавники на закате): OpenAI ImageGen
+- Музыка «Dreams Become Real»: Kevin MacLeod (incompetech.com), CC BY 4.0
