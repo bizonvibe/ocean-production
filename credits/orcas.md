@@ -15,3 +15,9 @@
 
 ## Анимации
 - Ocean Production (по ТЗ и иллюстрациям Ocean Animations)
+
+## Глава 2
+- Orcas hunting juvenile white sharks, Gulf of California (fragments of figs. 1–2): J. E. Higuera Rivas, M. Villegas Martínez; Higuera-Rivas et al. (2025), Frontiers in Marine Science, doi:10.3389/fmars.2025.1667683, CC BY 4.0
+- Blue whale: NOAA Fisheries, Wikimedia Commons, Public domain
+- ИИ-реконструкции (косатка в океанариуме, косатка и белая акула, стая вокруг синего кита): OpenAI ImageGen
+- Музыка «Lightless Dawn»: Kevin MacLeod (incompetech.com), CC BY 4.0
