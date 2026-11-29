@@ -32,3 +32,11 @@
 - ИИ-реконструкции (стая у лесистого берега, косяк чавычи, тюлень на скале с косатками): OpenAI ImageGen
 - Позывки косаток в сцене «Диалекты»: синтезированная имитация (Ocean Production)
 - Музыка «Atlantean Twilight»: Kevin MacLeod (incompetech.com), CC BY 4.0
+
+## Глава 7
+- Strait of Gibraltar from the ISS (iss071e414110): NASA, NASA Image and Video Library, Public domain
+- Orca near a research boat, Puget Sound (fragments): NOAA Fisheries Video Gallery, Public domain (NMFS ESA/MMPA Permit #16163)
+- Sailing yacht in the sea: Jernej Furman, Wikimedia Commons, CC BY 2.0
+- Sailboat in the ocean: Seabee314, Wikimedia Commons, CC0
+- ИИ-реконструкции (яхта в Гибралтарском проливе, погнутое перо руля): OpenAI ImageGen
+- Музыка «Darkest Child»: Kevin MacLeod (incompetech.com), CC BY 4.0
