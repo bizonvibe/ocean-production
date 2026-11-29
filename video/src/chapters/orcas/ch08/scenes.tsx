@@ -106,7 +106,7 @@ export const Scene02: React.FC<P> = ({tz}) => {
 		<SvgScene
 			dir={`${DIR}/scene-02_matriarch-lifespan`}
 			layers={['00_background', '10_lifespan-bars', '20_memory-marker', '30_axis', '90_labels']}
-			camera={(tt) => ({scale: 1.02 + 0.04 * p(tz(tt), 35, 46), focus: [960, 540 + 20 * p(tz(tt), 35, 46)]})}
+			camera={(tt) => ({scale: 1 + 0.02 * p(tz(tt), 35, 46, ease.inOutSine), focus: [mix(960, 990, p(tz(tt), 35, 46)), 540 + 20 * p(tz(tt), 35, 46)]})}
 			animate={() => styles}
 		/>
 	);
@@ -199,7 +199,7 @@ export const Scene04: React.FC<P> = ({tz}) => {
 		<SvgScene
 			dir={`${DIR}/scene-04_last-75`}
 			layers={['00_background', '10_population', '20_bus', '30_causes', '90_labels']}
-			camera={(tt) => ({scale: 1.02 + 0.04 * p(tz(tt), 80, 100)})}
+			camera={(tt) => ({scale: 1.01 + 0.03 * p(tz(tt), 80, 100), focus: [960, 560]})}
 			animate={() => styles}
 		/>
 	);
