@@ -251,7 +251,7 @@ const finaleCamera = (phase: Phase, tzt: number): {scale: number; focus: [number
 	if (phase === 'c') {
 		// Ниже горизонта: солнечная дорожка и садящееся солнце.
 		const k = p(tzt, 143.5, 150, ease.inOutSine);
-		return {scale: mix(1.3, 1.18, k), focus: [960, mix(680, 650, k)]};
+		return {scale: mix(1.7, 1.55, k), focus: [mix(920, 960, k), mix(760, 730, k)]};
 	}
 	const k = p(tzt, 125, 131, ease.inOutSine);
 	return {scale: mix(1.45, 1.03, k) + 0.02 * p(tzt, 131, 150), focus: [960, mix(540 / 1.45, 540, k)]};
