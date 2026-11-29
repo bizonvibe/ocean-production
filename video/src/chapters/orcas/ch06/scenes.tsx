@@ -137,15 +137,16 @@ export const Scene04: React.FC<P> = ({tz}) => {
 		timeline: fade(t, 92, 92.5),
 		'#timeline rect': {clipPath: revealX(p(t, 92.2, 93.6, ease.inOutCubic))},
 		pool: {opacity: p(t, 95, 95.2), transform: `scale(${pool})`, origin: [1380, 425]},
-		'laps-note': fade(t, 97, 98),
+		'laps-note': {opacity: t >= 108 ? 0 : p(t, 97, 98)},
 		'label-echo': HIDE,
 	};
 	// эхо мечется между стенками: дуги вспыхивают попеременно (по 0.15 с)
 	for (let i = 1; i <= 4; i++) {
-		const on = t >= 100 && t < 106 && Math.floor((t - 100) / 0.15) % 4 === i - 1;
+		const on = ((t >= 100 && t < 106) || t >= 108) && Math.floor((t - 100) / 0.15) % 4 === i - 1;
 		styles[`#wall-echo path:nth-of-type(${i})`] = {opacity: t < 100 ? 0 : on ? 1 : 0.15};
 	}
-	styles['wall-echo'] = {opacity: p(t, 100, 100.2) * mix(1, 0.4, p(t, 106, 107))};
+	// на «нападения… психоза» (108+) эхо снова мечется в крупном плане бассейна
+	styles['wall-echo'] = {opacity: t >= 108 ? 0.85 : p(t, 100, 100.2) * mix(1, 0.4, p(t, 106, 107))};
 	return (
 		<SvgScene
 			dir={`${DIR}/scene-04_tilikum-pool`}
@@ -153,6 +154,7 @@ export const Scene04: React.FC<P> = ({tz}) => {
 			camera={(tt) => {
 				// смена крупности: бассейн и эхо — крупно; на «социальные связи разрушены» — снова общий план (океан тускнеет)
 				const T = tz(tt);
+				if (T >= 108) return {scale: 3.0 + 0.4 * p(T, 108, 118), focus: [1390, 425]};
 				return T >= 94.6 && T < 104
 					? {scale: 2.0 + 0.06 * p(T, 94.6, 104), focus: [1400, 470]}
 					: {scale: 1.02 + 0.05 * p(T, 90, 112)};

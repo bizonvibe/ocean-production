@@ -70,10 +70,10 @@ export const orcasCh06 = buildChapter({
 			{start: b.show, xIn: 15, stock: {src: 'тиликум-на-шоу.jpg', credit: BOERS, opts: {zoom: [1.08, 1.16], origin: 'center 30%', panX: 20}}},
 			{start: b.s03, xIn: 12, scene: S.Scene03, anchors: [[b.s03, 73.3], [at('четыре'), 74], [at('исключительно'), 77], [b.s04, 80.5]]},
 			{start: b.s04, xIn: 12, scene: S.Scene04, anchors: [[b.s04, 90], [at('двухлетнем'), 92], [b.s04b, 94.6]]},
-			{start: b.s04b, xIn: 0, scene: S.Scene04, anchors: [[b.s04b, 94.6], [at('бетонном'), 95], [at('ванна'), 97], [b.s04c, 99.2]]},
-			{start: b.s04c, xIn: 0, scene: S.Scene04, anchors: [[b.s04c, 99.2], [at('эхолокатор'), 100], [at('социальные'), 104], [b.fin, 106.5]]},
+			{start: b.s04b, xIn: 12, stock: {src: 'ии-бетонные-стены-бассейна-под-водой-и-косатка.jpg', credit: AI, opts: {zoom: [1.12, 1.02], panX: 0, dim: 0.1}}},
+			{start: b.s04c, xIn: 12, scene: S.Scene04, anchors: [[b.s04c, 94.8], [at('эхолокатор'), 100], [at('социальные'), 104], [b.fin, 106.5]]},
 			{start: b.fin, xIn: 12, stock: {src: 'ии-самец-косатки-с-обвисшим-плавником-в-бассейне.jpg', credit: AI, opts: {zoom: [1.02, 1.1], panX: -24}}},
-			{start: b.walls, xIn: 12, stock: {src: 'ии-бетонные-стены-бассейна-под-водой-и-косатка.jpg', credit: AI, opts: {zoom: [1.12, 1.02], panX: 0, dim: 0.1}}},
+			{start: b.walls, xIn: 12, scene: S.Scene04, anchors: [[b.walls, 108], [b.s05, 118]]},
 			{start: b.s05, xIn: 20, scene: S.Scene05, anchors: [[b.s05, 125], [at('дикой'), 128.4], [b.wild, 131.5]]},
 			{start: b.wild, xIn: 0, stock: {src: WILD, credit: FAIR, opts: {startFromSeconds: 54, zoom: [1.03, 1.09], panX: 0}}},
 		];
