@@ -75,8 +75,9 @@ export const stockShare = (c: ChapterConfig) => {
 /** Проверки при регистрации главы: пишутся в лог рендера/студии. */
 export const checkChapter = (c: ChapterConfig) => {
 	const share = stockShare(c);
-	if (share < 0.15 || share > 0.25) {
-		console.warn(`[${c.id}] стоки занимают ${(share * 100).toFixed(0)} % — цель 20 % (анимации 80 %).`);
+	const target = c.stockTarget ?? 0.4;
+	if (Math.abs(share - target) > 0.07) {
+		console.warn(`[${c.id}] стоки занимают ${(share * 100).toFixed(0)} % — цель ${Math.round(target * 100)} %.`);
 	}
 	const d = c.shots.map((s) => s.durationInFrames);
 	const planned = d.reduce((a, b) => a + b, 0) - d.slice(1).reduce((a, _, i) => a + transitionAt(c, i), 0);

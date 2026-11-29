@@ -90,6 +90,8 @@ export type ChapterConfig = {
 	music?: MusicSpec;
 	sfx?: SfxSpec[];
 	accents?: Accent[];
+	/** Целевая доля стоков, 0–1 (по умолчанию 0.4: 60 % анимации, 40 % стоков). */
+	stockTarget?: number;
 	/** Затемнение в начале и в конце главы (для финальной склейки глав). По умолчанию true. */
 	fadeEdges?: boolean;
 };

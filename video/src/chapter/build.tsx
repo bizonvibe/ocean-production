@@ -37,6 +37,7 @@ export type ChapterInput = {
 	extraSfx?: (h: Helpers) => SfxSpec[];
 	music: MusicSpec;
 	accents?: Accent[];
+	stockTarget?: number;
 };
 
 export type Helpers = {
@@ -118,6 +119,7 @@ export const buildChapter = (c: ChapterInput): ChapterConfig => {
 		music: c.music,
 		sfx,
 		accents: c.accents,
+		stockTarget: c.stockTarget,
 	};
 };
 

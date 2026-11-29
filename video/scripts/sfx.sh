@@ -94,3 +94,13 @@ $F -f lavfi -i "aevalsrc='0.5*sin(2*PI*(2200*t+1800*t*t-900*t*t*t))*(1-exp(-30*t
  "highpass=f=900,aecho=0.6:0.4:120:0.3,loudnorm=I=-24:TP=-4" $O public/sfx/whistle.wav
 
 ls -1 public/sfx
+
+# Дыхание через регулятор акваланга: вдох (шипение клапана) + выдох (бурлящие пузыри), цикл 4 с.
+$F -f lavfi -i "anoisesrc=c=pink:a=0.8:d=1.4:seed=31" -f lavfi -i "anoisesrc=c=brown:a=0.9:d=2.2:seed=32" -filter_complex \
+ "[0]bandpass=f=2200:w=2600,equalizer=f=3400:t=q:w=4:g=6,afade=t=in:d=0.35,afade=t=out:st=0.9:d=0.5,volume=0.7[in];\
+  [1]highpass=f=180,lowpass=f=1100,tremolo=f=13:d=0.95,afade=t=in:d=0.08,afade=t=out:st=0.9:d=1.3,adelay=1700|1700[out];\
+  [in][out]amix=inputs=2:normalize=0,apad=whole_dur=4,aecho=0.6:0.3:90:0.2,loudnorm=I=-20:TP=-3" $O public/sfx/scuba-breath.wav
+
+# Писк косатки: два коротких восходящих тона с обертоном и подводным эхом, 1.4 с.
+$F -f lavfi -i "aevalsrc='if(lt(t,0.45),sin(PI*t/0.45)*(0.6*sin(2*PI*(2600*t+3200*t*t))+0.2*sin(4*PI*(2600*t+3200*t*t))),0)+if(between(t,0.6,0.95),sin(PI*(t-0.6)/0.35)*0.5*sin(2*PI*(3400*(t-0.6)+4200*(t-0.6)*(t-0.6))),0):s=48000:d=1.4'" -af \
+ "aecho=0.7:0.4:70|160:0.3|0.15,lowpass=f=9000,loudnorm=I=-22:TP=-4" $O public/sfx/orca-squeak.wav
