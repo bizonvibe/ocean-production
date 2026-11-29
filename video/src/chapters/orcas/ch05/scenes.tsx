@@ -79,22 +79,23 @@ export const Scene01: React.FC<P> = ({tz}) => {
 // ─── Сцена 02 — Различает лосося по пузырю (25–45) ────────────────
 export const Scene02: React.FC<P> = ({tz}) => {
 	const t = useT(tz);
-	const fieldIn = p(t, 29.4, 30.2, ease.outBack(1.3));
-	const arrow = p(t, 30, 31, ease.inOutCubic);
+	// Диктор: «за сотни футов» звучит раньше «один вид… от другого» — поле на 27, вторая рыба на 29.4.
+	const fieldIn = p(t, 27, 27.8, ease.outBack(1.3));
+	const arrow = p(t, 27.6, 28.6, ease.inOutCubic);
 	const styles: Record<string, ElStyle> = {
 		bg: fade(t, 25, 25.4),
 		title: fade(t, 25, 25.6),
 		'salmon-a': {opacity: p(t, 26, 27), transform: `translate(${-80 * (1 - p(t, 26, 27, ease.outCubic)) + wave(t, 3, 12)}px, ${wave(t, 2.2, 5)}px)`},
 		'#salmon-a path:nth-of-type(2)': {opacity: 0.7 + 0.3 * Math.sin(t * 4), filter: glow(0.6 + 0.4 * Math.sin(t * 4), '#ffb547')},
-		'salmon-b': {opacity: p(t, 27.4, 28.4), transform: `translate(${-80 * (1 - p(t, 27.4, 28.4, ease.outCubic)) + wave(t, 3.4, 12, 0.4)}px, ${wave(t, 2.5, 5, 0.3)}px)`},
+		'salmon-b': {opacity: p(t, 29.4, 30.4), transform: `translate(${-80 * (1 - p(t, 29.4, 30.4, ease.outCubic)) + wave(t, 3.4, 12, 0.4)}px, ${wave(t, 2.5, 5, 0.3)}px)`},
 		'#salmon-b path:nth-of-type(2)': {opacity: 0.7 + 0.3 * Math.sin(t * 4 + 1.5), filter: glow(0.6 + 0.4 * Math.sin(t * 4 + 1.5), '#7fe38a')},
-		'field-compare': {opacity: p(t, 29.4, 29.8), transform: `scale(${mix(0.8, 1, fieldIn)})`, origin: [1450, 640]},
+		'field-compare': {opacity: p(t, 27, 27.4), transform: `scale(${mix(0.8, 1, fieldIn)})`, origin: [1450, 640]},
 		// Стрелка дистанции: прорисовка слева направо, затем наконечники.
 		'#field-compare line:nth-of-type(2)': {draw: arrow},
-		'#field-compare line:nth-of-type(3)': {opacity: p(t, 30.9, 31)},
-		'#field-compare polygon:nth-of-type(1)': {opacity: p(t, 30.8, 31)},
-		'#field-compare polygon:nth-of-type(2)': {opacity: p(t, 30, 30.2)},
-		'label-distance': fade(t, 30.6, 31.2),
+		'#field-compare line:nth-of-type(3)': {opacity: p(t, 28.5, 28.6)},
+		'#field-compare polygon:nth-of-type(1)': {opacity: p(t, 28.4, 28.6)},
+		'#field-compare polygon:nth-of-type(2)': {opacity: p(t, 27.6, 27.8)},
+		'label-distance': fade(t, 28.2, 28.8),
 	};
 	return (
 		<SvgScene
@@ -144,7 +145,13 @@ export const Scene03: React.FC<P> = ({tz}) => {
 		<SvgScene
 			dir={`${DIR}/scene-03_human-echo`}
 			layers={['00_background', '10_body-xray', '20_lungs', '30_bones', '40_tank', '50_wetsuit', '60_chaotic-echo', '70_clicks-in', '90_labels']}
-			camera={(tt) => ({scale: 1.02 + 0.05 * p(tz(tt), 45, 64), focus: [960 + 40 * p(tz(tt), 45, 64), 540]})}
+			camera={(tt) => {
+				// Фаза 2 (с «иная плотность костей») — план крупнее, на человека и эхо: смена крупности на склейке.
+				const z = tz(tt);
+				return z < 54.4
+					? {scale: 1.02 + 0.04 * p(z, 45, 54.4), focus: [960, 540]}
+					: {scale: 1.18 + 0.05 * p(z, 54.4, 61), focus: [mix(900, 980, p(z, 54.4, 61)), 580]};
+			}}
 			animate={() => styles}
 		/>
 	);
@@ -259,10 +266,10 @@ export const SCENE_SFX: {tz: number; src: string; volume: number}[] = [
 	{tz: 4.0, src: 'sfx/clicks.wav', volume: 0.4},
 	{tz: 7.0, src: 'sfx/click.wav', volume: 0.3},
 	{tz: 9.0, src: 'sfx/ding.wav', volume: 0.2},
-	{tz: 29.4, src: 'sfx/whoosh.wav', volume: 0.2},
+	{tz: 27.0, src: 'sfx/whoosh.wav', volume: 0.2},
 	{tz: 46.0, src: 'sfx/clicks.wav', volume: 0.4},
 	{tz: 58.2, src: 'sfx/buzz.wav', volume: 0.25},
-	{tz: 82.0, src: 'sfx/orca-calls-a.wav', volume: 0.25},
+	{tz: 86.6, src: 'sfx/orca-calls-a.wav', volume: 0.2},
 	{tz: 87.0, src: 'sfx/clicks.wav', volume: 0.35},
 	{tz: 91.0, src: 'sfx/clack.wav', volume: 0.3},
 	{tz: 121.6, src: 'sfx/thud.wav', volume: 0.45},

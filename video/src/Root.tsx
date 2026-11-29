@@ -19,11 +19,15 @@ import {orcasCh01} from './chapters/orcas/ch01/ch01.config';
 import {orcasCh02} from './chapters/orcas/ch02/ch02.config';
 import {orcasCh03} from './chapters/orcas/ch03/ch03.config';
 import {orcasCh04} from './chapters/orcas/ch04/ch04.config';
+import {orcasCh07} from './chapters/orcas/ch07/ch07.config';
+import {orcasCh05} from './chapters/orcas/ch05/ch05.config';
+import {orcasCh06} from './chapters/orcas/ch06/ch06.config';
+import {orcasCh08} from './chapters/orcas/ch08/ch08.config';
 
 // Все ролики: 1920×1080, 30 fps. Каждая глава регистрируется здесь (добавить конфиг в CHAPTERS).
 const VIDEO = {fps: 30, width: 1920, height: 1080} as const;
 
-const CHAPTERS: ChapterConfig[] = [exampleCh01, spermWhaleCh01, spermWhaleCh02, spermWhaleCh03, spermWhaleCh04, spermWhaleCh05, spermWhaleCh06, spermWhaleCh07, orcasCh01, orcasCh02, orcasCh03, orcasCh04];
+const CHAPTERS: ChapterConfig[] = [exampleCh01, spermWhaleCh01, spermWhaleCh02, spermWhaleCh03, spermWhaleCh04, spermWhaleCh05, spermWhaleCh06, spermWhaleCh07, orcasCh01, orcasCh02, orcasCh03, orcasCh07, orcasCh05, orcasCh06, orcasCh08, orcasCh04];
 
 export const RemotionRoot: React.FC = () => (
 	<>
