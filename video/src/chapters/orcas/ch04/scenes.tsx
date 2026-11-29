@@ -218,14 +218,12 @@ export const Scene07: React.FC<P> = ({tz}) => {
 	);
 };
 
-/** Звуковые акценты ТЗ (время ТЗ). Вместо записей голосов — синтезированные позывки (scripts/sfx.sh). */
+/** Звуковые акценты ТЗ (время ТЗ). Позывки двух «диалектов» (синтез, scripts/sfx.sh) — в extraSfx конфига. */
 export const SCENE_SFX: {tz: number; src: string; volume: number}[] = [
 	{tz: 5.0, src: 'sfx/ding.wav', volume: 0.15},
 	{tz: 22.0, src: 'sfx/swish.wav', volume: 0.2},
 	{tz: 52.0, src: 'sfx/clicks.wav', volume: 0.25},
 	{tz: 64.6, src: 'sfx/swish.wav', volume: 0.2},
-	{tz: 81.0, src: 'sfx/orca-calls-a.wav', volume: 0.5},
-	{tz: 88.5, src: 'sfx/orca-calls-b.wav', volume: 0.5},
 	{tz: 133.0, src: 'sfx/tick.wav', volume: 0.25},
 	{tz: 133.3, src: 'sfx/tick.wav', volume: 0.25},
 	{tz: 133.6, src: 'sfx/tick.wav', volume: 0.25},
