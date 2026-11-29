@@ -8,7 +8,7 @@ import {DIR} from './paths';
  * ocean-animations (projects/orcas/05_akusticheskiy-prishelets/README.md). Времена в коде — секунды ТЗ.
  * Подписи, повторяющие диктора, скрыты или укорочены (субтитров нет): «полый металлический пришелец»,
  * «людей огибают, как дорожные конусы», «косатка по ошибке хватает серфера за ногу», «запрет оказался сильнее
- * инстинкта» — скрыты; «2 больших мешка воздуха — лёгкие» → «лёгкие», «косатки охотятся на косяк сельди» → «сельдь»,
+ * инстинкта», «челюсти разжаты мгновенно» — скрыты; «2 больших мешка воздуха — лёгкие» → «лёгкие», «косатки охотятся на косяк сельди» → «сельдь»,
  * «человеческую кость» → «кость».
  */
 type P = {tz: TimeMap};
@@ -116,7 +116,7 @@ export const Scene03: React.FC<P> = ({tz}) => {
 	const step = Math.floor(t * 10); // дёрганье раз в 0.1 с
 	const styles: Record<string, ElStyle> = {
 		bg: fade(t, 45, 45.6),
-		title: fade(t, 45, 46),
+		title: t < 54.4 ? fade(t, 45, 46) : HIDE, // на крупном плане заголовок срезан кадром
 		'body-xray': {opacity: p(t, 45, 46) * (0.9 + 0.1 * Math.sin(t * 3)), transform: `translateY(${wave(t, 4, 4)}px)`},
 		// щелчки справа: 46–50 каждые 0.5 с, дальше — реже, раз в 1.2 с
 		'clicks-in': ripple(t < 50 ? cyc(t, 46, 0.5) : cyc(t, 50, 1.2), [1700, 560]),
@@ -150,7 +150,7 @@ export const Scene03: React.FC<P> = ({tz}) => {
 				const z = tz(tt);
 				return z < 54.4
 					? {scale: 1.02 + 0.04 * p(z, 45, 54.4), focus: [960, 540]}
-					: {scale: 1.18 + 0.05 * p(z, 54.4, 61), focus: [mix(900, 980, p(z, 54.4, 61)), 580]};
+					: {scale: 1.1 + 0.04 * p(z, 54.4, 61), focus: [mix(880, 920, p(z, 54.4, 61)), 570]};
 			}}
 			animate={() => styles}
 		/>
@@ -194,7 +194,7 @@ export const Scene04: React.FC<P> = ({tz}) => {
 		<SvgScene
 			dir={`${DIR}/scene-04_norway-cones`}
 			layers={['00_background', '10_herring-ball', '20_orcas', '30_snorkelers', '40_cones', '50_paths', '90_labels']}
-			camera={(tt) => ({scale: 1.02 + 0.05 * p(tz(tt), 80, 95)})}
+			camera={(tt) => ({scale: 1.02 + 0.05 * p(tz(tt), 80, 95), origin: [960, 0]})}
 			animate={() => styles}
 		/>
 	);
@@ -248,7 +248,7 @@ export const Scene06: React.FC<P> = ({tz}) => {
 		'sense-icons': {opacity: p(t, 133.4, 134), transform: `scale(${mix(0.8, 1, sense)})`, origin: [400, 290]},
 		'#sense-icons text:nth-of-type(3)': {text: 'кость'},
 		'release-arrow': {draw: p(t, 138, 139), opacity: p(t, 138, 138.1)},
-		'label-release': fade(t, 138.4, 139),
+		'label-release': HIDE, // перекрывается уходящей косаткой, почти дословно повторяет диктора
 		'label-taboo': HIDE,
 	};
 	return (
