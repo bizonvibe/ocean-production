@@ -159,7 +159,7 @@ export const Scene03: React.FC<P> = ({tz}) => {
 				layers={['00_background', '10_hull', '20_rudder', '30_orca', '40_impact', '50_scale-card', '90_labels']}
 				camera={(tt) => {
 					const z = tz(tt);
-					return {scale: 1.03 + 0.05 * p(z, 35, 52), rotate: shake(40) * 0.1 + shake(45) * 0.1};
+					return {scale: 1.02 + 0.03 * p(z, 35, 56), focus: [990, 540], rotate: shake(40) * 0.1 + shake(45) * 0.1};
 				}}
 				animate={() => ({
 					hull: {opacity: p(t, 35, 35.6), transform: `translateY(${shake(40) + shake(45) + wave(t, 3.2, 3)}px)`},
@@ -170,7 +170,7 @@ export const Scene03: React.FC<P> = ({tz}) => {
 					},
 					orca: {
 						opacity: p(t, 35.6, 36.4),
-						transform: `translate(${ox + mix(0, -60, drift) + (t > 49 ? wave(t, 5, 40) : 0)}px, ${oy + mix(0, 120, drift) + wave(t, 2.6, 8)}px)`,
+						transform: `translate(${ox + mix(0, 280, drift) + (t > 49 ? wave(t, 5, 40) : 0)}px, ${oy + mix(0, 60, drift) + wave(t, 2.6, 8)}px)`,
 					},
 					impact: ii < 0 ? HIDE : {opacity: 1 - ii, transform: `scale(${mix(0.3, 1.2, ii)})`, origin: [250, 470]},
 					'scale-card': {opacity: p(t, 52, 53), transform: `scale(${mix(0.8, 1, p(t, 52, 54, ease.outBack(1.3)))})`, origin: [1480, 750]},
@@ -251,7 +251,12 @@ export const Scene06: React.FC<P> = ({tz}) => {
 		<SvgScene
 			dir={`${DIR}/scene-06_taboo`}
 			layers={['00_background', '10_hyp-trauma', '20_hyp-fad', '30_taboo', '90_labels']}
-			camera={(tt) => ({scale: 1.02 + 0.04 * p(tz(tt), 128, 148)})}
+			camera={(tt) => {
+				// «Табу»: камера наезжает на человека под щитом.
+				const z = tz(tt);
+				const k = p(z, 137, 138.6, ease.inOutSine);
+				return {scale: mix(1.02 + 0.04 * p(z, 128, 137), 1.6, k) + 0.04 * p(z, 138.6, 146), focus: [960, mix(540, 760, k)]};
+			}}
 			animate={() => ({
 				title: {opacity: p(t, 128, 129) * off},
 				'hyp-trauma': card(131),
