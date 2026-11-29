@@ -270,10 +270,6 @@ export const Scene08: React.FC<P> = ({tz}) => {
 
 /** Звуковые акценты ТЗ (время ТЗ). */
 export const SCENE_SFX: {tz: number; src: string; volume: number}[] = [
-	{tz: 0.2, src: 'sfx/scuba-breath.wav', volume: 0.5},
-	{tz: 4.2, src: 'sfx/scuba-breath.wav', volume: 0.45},
-	{tz: 8.2, src: 'sfx/scuba-breath.wav', volume: 0.4},
-	{tz: 2.0, src: 'sfx/drone.wav', volume: 0.3},
 	{tz: 48.4, src: 'sfx/whoosh.wav', volume: 0.3},
 	{tz: 50.0, src: 'sfx/drone.wav', volume: 0.35},
 	{tz: 57.6, src: 'sfx/thud.wav', volume: 0.4},
