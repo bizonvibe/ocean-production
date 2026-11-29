@@ -64,14 +64,14 @@ export const Scene01: React.FC<P> = ({tz}) => {
 	});
 	// Значок косатки идёт вдоль побережья к Гибралтару (в воде, рядом с точками встреч).
 	const [dx, dy] = path(t, [
-		[5.6, 0, 0],
-		[7.2, 100, 110],
-		[8.8, 250, 230],
-		[10.4, 350, 270],
+		[4.4, 0, 0],
+		[5.8, 100, 110],
+		[7.2, 250, 230],
+		[8.4, 350, 270],
 	]);
 	styles['orca-icon'] = {
 		opacity: p(t, 1.6, 2.4),
-		transform: `translate(${dx + wave(t, 3, 8)}px, ${dy + wave(t, 2.2, 6)}px) rotate(${t > 5.6 && t < 10.4 ? 18 : 0}deg)`,
+		transform: `translate(${dx + wave(t, 3, 8)}px, ${dy + wave(t, 2.2, 6)}px) rotate(${t > 4.4 && t < 8.4 ? 18 : 0}deg)`,
 		origin: [370, 590],
 	};
 	return (
@@ -80,9 +80,9 @@ export const Scene01: React.FC<P> = ({tz}) => {
 			layers={['00_background', '10_land', '20_hotspots', '30_orca-icon', '90_labels']}
 			camera={(tt) => {
 				const z = tz(tt);
-				const dive = p(z, 9.4, 11.4, ease.inCubic);
+				const dive = p(z, 8.0, 9.6, ease.inCubic);
 				return {
-					scale: mix(1.08, 1, p(z, 0, 1, ease.outCubic)) + 0.04 * p(z, 1, 9.4) + 0.9 * dive,
+					scale: mix(1.08, 1, p(z, 0, 1, ease.outCubic)) + 0.04 * p(z, 1, 8.0) + 0.9 * dive,
 					focus: [mix(960, 850, dive), mix(540, 860, dive)],
 				};
 			}}
@@ -215,7 +215,11 @@ export const Scene05: React.FC<P> = ({tz}) => {
 		<SvgScene
 			dir={`${DIR}/scene-05_orcas-leave`}
 			layers={['00_background', '10_crew-from-below', '20_orca-look', '30_orcas-away', '40_checklist', '90_labels']}
-			camera={(tt) => ({scale: 1.02 + 0.05 * p(tz(tt), 100, 116)})}
+			camera={(tt) => {
+				// Вторая часть сцены (после стока) — крупнее и ниже: косатка уходит в глубину.
+				const k = p(tz(tt), 104.5, 107, ease.inOutSine);
+				return {scale: 1.02 + 0.04 * p(tz(tt), 100, 104.5) + 0.12 * k, focus: [mix(960, 1060, k), mix(540, 640, k)]};
+			}}
 			animate={() => ({
 				'crew-below': {opacity: p(t, 100, 101), transform: `translateY(${wave(t, 2.4, 6)}px) rotate(${wave(t, 3.1, 0.6)}deg)`, origin: [960, 80]},
 				'orca-look': {
@@ -235,8 +239,9 @@ export const Scene05: React.FC<P> = ({tz}) => {
 // ─── Сцена 06 — Гипотезы и табу (128–150) ─────────────────────────
 export const Scene06: React.FC<P> = ({tz}) => {
 	const t = useT(tz);
+	const off = 1 - p(t, 138, 139); // к «табу» карточки и заголовок уходят, остаётся щит
 	const card = (t0: number): ElStyle => ({
-		opacity: p(t, t0, t0 + 1),
+		opacity: p(t, t0, t0 + 1) * off,
 		transform: `translateY(${40 * (1 - p(t, t0, t0 + 1, ease.outCubic)) + wave(t, 4, 3)}px)`,
 	});
 	// Только «гипотеза N» — крупно по центру карточки; сам текст гипотезы произносит диктор.
@@ -248,7 +253,7 @@ export const Scene06: React.FC<P> = ({tz}) => {
 			layers={['00_background', '10_hyp-trauma', '20_hyp-fad', '30_taboo', '90_labels']}
 			camera={(tt) => ({scale: 1.02 + 0.04 * p(tz(tt), 128, 148)})}
 			animate={() => ({
-				title: fade(t, 128, 129),
+				title: {opacity: p(t, 128, 129) * off},
 				'hyp-trauma': card(131),
 				'hyp-fad': card(134),
 				'#hyp-trauma text:nth-of-type(1)': {...num, origin: [530, 320]},
