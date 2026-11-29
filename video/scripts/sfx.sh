@@ -104,3 +104,15 @@ $F -f lavfi -i "anoisesrc=c=pink:a=0.8:d=1.4:seed=31" -f lavfi -i "anoisesrc=c=b
 # Писк косатки: два коротких восходящих тона с обертоном и подводным эхом, 1.4 с.
 $F -f lavfi -i "aevalsrc='if(lt(t,0.45),sin(PI*t/0.45)*(0.6*sin(2*PI*(2600*t+3200*t*t))+0.2*sin(4*PI*(2600*t+3200*t*t))),0)+if(between(t,0.6,0.95),sin(PI*(t-0.6)/0.35)*0.5*sin(2*PI*(3400*(t-0.6)+4200*(t-0.6)*(t-0.6))),0):s=48000:d=1.4'" -af \
  "aecho=0.7:0.4:70|160:0.3|0.15,lowpass=f=9000,loudnorm=I=-22:TP=-4" $O public/sfx/orca-squeak.wav
+
+# Позывки косаток (имитация): «пульсирующие» тоны с обертонами, разный рисунок у двух «диалектов», ~6.5 с.
+# Диалект A — восходящие позывки с изломом; диалект B — нисходящие короткие.
+call() { # <выход> <выражение частоты от u (0..1)> <длительность> <старты через |>
+	local expr="$2" d="$3"; local parts=""; local i=0
+	for s in ${4//|/ }; do
+		parts="$parts+if(between(t,$s,$s+$d),sin(PI*(t-$s)/$d)*(0.55*sin(2*PI*($expr)*(t-$s))+0.25*sin(4*PI*($expr)*(t-$s))+0.12*sin(6*PI*($expr)*(t-$s)))*(0.75+0.25*sin(2*PI*180*t)),0)"
+	done
+	$F -f lavfi -i "aevalsrc='0${parts}':s=48000:d=7" -af "aecho=0.7:0.45:80|190:0.3|0.18,highpass=f=300,lowpass=f=9000,loudnorm=I=-22:TP=-4" $O "public/sfx/$1"
+}
+call orca-calls-a.wav "(1200+900*((t-floor(t))))" 0.9 "0.2|1.9|3.4|5.0"
+call orca-calls-b.wav "(2600-1100*((t-floor(t))))" 0.6 "0.3|1.2|2.6|3.5|4.9|5.8"
