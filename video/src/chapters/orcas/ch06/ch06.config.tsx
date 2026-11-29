@@ -37,7 +37,7 @@ export const orcasCh06 = buildChapter({
 	],
 	plans: ({at, END}) => {
 		const b = {
-			brainAi: at('из') - 0.1,
+			s01: at('мозг') - 0.3,
 			s02: at('но') - 0.3,
 			s02b: at('она') - 0.2,
 			show: at('центр') + 1.4,
@@ -51,12 +51,13 @@ export const orcasCh06 = buildChapter({
 			wild: at('культура') - 0.2,
 		};
 		return [
+			{start: 0, stock: {src: 'ии-модель-мозга-китообразного-с-извилинами.jpg', credit: AI, opts: {zoom: [1.0, 1.1], panX: -20}}},
 			{
-				start: 0,
+				start: b.s01,
+				xIn: 12,
 				scene: S.Scene01,
-				anchors: [[0, 0], [at('мозг'), 4.0], [at('7'), 5.6], [b.brainAi, 11.2]],
+				anchors: [[b.s01, 3.8], [at('мозг'), 4.0], [at('7'), 5.6], [at('уровень'), 7.2], [at('складчатости'), 9.0], [at('человека'), 11.0], [b.s02, 12.5]],
 			},
-			{start: b.brainAi, xIn: 12, stock: {src: 'ии-модель-мозга-китообразного-с-извилинами.jpg', credit: AI, opts: {zoom: [1.02, 1.12], panX: -20}}},
 			{start: b.s02, xIn: 12, scene: S.Scene02, anchors: [[b.s02, 35], [at('паралембическая'), 37], [b.s02b, 42.4]]},
 			{start: b.s02b, xIn: 8, scene: S.Scene02, anchors: [[b.s02b, 42.4], [at('эмоции'), 43], [at('центр'), 47], [b.show, 49.4]]},
 			{start: b.show, xIn: 15, stock: {src: 'тиликум-на-шоу.jpg', credit: BOERS, opts: {zoom: [1.08, 1.16], origin: 'center 30%', panX: 20}}},
@@ -67,7 +68,7 @@ export const orcasCh06 = buildChapter({
 			{start: b.fin, xIn: 12, stock: {src: 'ии-самец-косатки-с-обвисшим-плавником-в-бассейне.jpg', credit: AI, opts: {zoom: [1.02, 1.1], panX: -24}}},
 			{start: b.walls, xIn: 12, stock: {src: 'ии-бетонные-стены-бассейна-под-водой-и-косатка.jpg', credit: AI, opts: {zoom: [1.12, 1.02], panX: 0, dim: 0.1}}},
 			{start: b.s05, xIn: 20, scene: S.Scene05, anchors: [[b.s05, 125], [at('дикой'), 128.4], [b.wild, 131.5]]},
-			{start: b.wild, xIn: 15, stock: {src: WILD, credit: FAIR, opts: {startFromSeconds: 36.5, zoom: [1.03, 1.09], panX: 0}}},
+			{start: b.wild, xIn: 15, stock: {src: WILD, credit: FAIR, opts: {startFromSeconds: 54, zoom: [1.03, 1.09], panX: 0}}},
 		];
 	},
 	sceneSfx: S.SCENE_SFX,
