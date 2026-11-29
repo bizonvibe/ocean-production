@@ -8,7 +8,7 @@ import silences from './voice.silences.json';
 
 /**
  * Глава 3 «Анатомия и калорийный расчёт» (сценарий «Загадка косаток», 05:00–07:30).
- * 7 сцен ТЗ + 5 стоковых планов ≈ 29 %: глава почти целиком из сравнений, стоков по теме мало
+ * 7 сцен ТЗ + 4 стоковых плана ≈ 27 %: глава почти целиком из сравнений, стоков по теме мало
  * (фото тюленя Andreas Trepte — CC BY-SA «без переработки», не взято).
  */
 const MUSIC = musicVolumeFor(-20.3); // «Floating Cities»
@@ -40,8 +40,7 @@ export const orcasCh03 = buildChapter({
 			diver: at('серферы') - 0.3,
 			s03b: at('то') - 0.2,
 			s04: at('переваривание') - 0.3,
-			phelps: at('мяса') + 1.2,
-			s05: at('мяса') + 3.1,
+			speed: at('мяса') + 1.2,
 			s06: at('мы', 2) - 0.3,
 			human: at('однако') - 0.3,
 			s07: at('ведь') - 0.3,
@@ -54,9 +53,8 @@ export const orcasCh03 = buildChapter({
 			{start: b.s03, xIn: 12, scene: S.Scene03, anchors: [[b.s03, 55.4], [at('кости'), 57], [at('мышцы'), 59.6], [b.diver, 61.5]]},
 			{start: b.diver, xIn: 12, stock: {src: 'ии-дайвер-в-неопрене-и-с-баллоном-под-водой.jpg', credit: AI, opts: {zoom: [1.04, 1.12], panX: -24}}},
 			{start: b.s03b, xIn: 12, scene: S.Scene03, anchors: [[b.s03b, 61.8], [at('резиной'), 63.6], [b.s04, 66]]},
-			{start: b.s04, xIn: 0, scene: S.Scene04, anchors: [[b.s04, 80.6], [at('костей'), 81], [at('больше'), 85.6], [b.phelps, 89]]},
-			{start: b.phelps, xIn: 12, stock: {src: 'пловец-майкл-фелпс.jpg', credit: 'Agência Brasil Fotografias / Wikimedia Commons, CC BY 2.0', opts: {zoom: [1.0, 1.05], panX: 0, origin: 'center 12%'}}},
-			{start: b.s05, xIn: 10, scene: S.Scene05, anchors: [[b.s05, 92.8], [b.s06, 101.6]]},
+			{start: b.s04, xIn: 0, scene: S.Scene04, anchors: [[b.s04, 80.6], [at('костей'), 81], [at('больше'), 85.6], [b.speed, 89]]},
+			{start: b.speed, xIn: 12, scene: S.Scene05, anchors: [[b.speed, 92.2], [b.s06, 101.6]]},
 			{start: b.s06, xIn: 0, scene: S.Scene06, anchors: [[b.s06, 108.2], [at('биомусор'), 111.6], [b.human, 116]]},
 			{start: b.human, xIn: 15, stock: {src: 'дайвер-оборудование-noaa.jpg', credit: 'D. Kesling / NOAA Photo Library, Public domain', opts: {zoom: [1.03, 1.12], panX: 20}}},
 			{
@@ -74,7 +72,6 @@ export const orcasCh03 = buildChapter({
 });
 
 export const CREDITS_ORCAS_CH03 = [
-	'Michael Phelps, Rio 2016 — Agência Brasil Fotografias, Wikimedia Commons, CC BY 2.0',
 	'Technical diver — D. Kesling, NOAA Photo Library, Public domain',
 	'AI-generated reconstructions (fast orca, seal on a rock, diver in neoprene) — OpenAI ImageGen',
 	'Music: «Floating Cities» — Kevin MacLeod (incompetech.com), CC BY 4.0',
