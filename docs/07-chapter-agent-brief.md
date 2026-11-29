@@ -57,7 +57,8 @@
 9. Рендер: `scripts/render.sh Orcas-chNN orcas-chNN` (10–25 мин; запускай в фоне и жди). Затем громкость
    `ffmpeg -i out/orcas-chNN.mp4 -af ebur128 -f null - 2>&1 | grep ' I:'` (≈ −14 LUFS) и `out/orcas-chNN.qc.json`.
 10. Git: коммить ТОЛЬКО свои пути и только так (общий каталог!):
-    `git commit -m "Косатки, глава NN: …" -- video/src/chapters/orcas/chNN video/src/Root.tsx`
+    `git add video/src/chapters/orcas/chNN && git commit -m "Косатки, глава NN: …" -- video/src/chapters/orcas/chNN video/src/Root.tsx`
+    (без `git add` новые файлы в коммит не попадут!)
     (если `index.lock` — подожди 5 с и повтори), затем `git push origin claude/jolly-edison-y3zkrd` (при отказе —
     `sleep 10` и повтор до 4 раз; НЕ делай pull/rebase/force). В конце сообщения коммита строки:
     `Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>` и
