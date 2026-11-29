@@ -21,3 +21,9 @@
 - Blue whale: NOAA Fisheries, Wikimedia Commons, Public domain
 - ИИ-реконструкции (косатка в океанариуме, косатка и белая акула, стая вокруг синего кита): OpenAI ImageGen
 - Музыка «Lightless Dawn»: Kevin MacLeod (incompetech.com), CC BY 4.0
+
+## Глава 3
+- Michael Phelps, Rio 2016: Agência Brasil Fotografias, Wikimedia Commons, CC BY 2.0
+- Technical diver: D. Kesling, NOAA Photo Library, Public domain
+- ИИ-реконструкции (косатка у поверхности, тюлень на скале, дайвер в неопрене): OpenAI ImageGen
+- Музыка «Floating Cities»: Kevin MacLeod (incompetech.com), CC BY 4.0
