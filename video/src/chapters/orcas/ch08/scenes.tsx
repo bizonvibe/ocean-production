@@ -240,7 +240,23 @@ const FINS: [string, number, number][] = [
 	['fin-3', 132.6, 160],
 	['fin-4', 133.4, 90],
 ];
-export const Scene06: React.FC<P> = ({tz}) => {
+type Phase = 'a' | 'b' | 'c';
+/** Камера трёх фаз финала (разные крупности, чтобы фазы не повторяли друг друга). */
+const finaleCamera = (phase: Phase, tzt: number): {scale: number; focus: [number, number]} => {
+	if (phase === 'b') {
+		// Крупно: плавники на горизонте, лёгкая панорама вправо.
+		const k = p(tzt, 135, 145, ease.inOutSine);
+		return {scale: mix(1.75, 1.6, k), focus: [mix(1000, 1120, k), 590]};
+	}
+	if (phase === 'c') {
+		// Ниже горизонта: солнечная дорожка и садящееся солнце.
+		const k = p(tzt, 143.5, 150, ease.inOutSine);
+		return {scale: mix(1.3, 1.18, k), focus: [960, mix(680, 650, k)]};
+	}
+	const k = p(tzt, 125, 131, ease.inOutSine);
+	return {scale: mix(1.45, 1.03, k) + 0.02 * p(tzt, 131, 150), focus: [960, mix(540 / 1.45, 540, k)]};
+};
+const Finale: React.FC<P & {phase: Phase}> = ({tz, phase}) => {
 	const t = useT(tz);
 	const sunD = 90 * p(t, 140, 148, ease.inOutSine);
 	const styles: Record<string, ElStyle> = {
@@ -274,17 +290,16 @@ export const Scene06: React.FC<P> = ({tz}) => {
 			<SvgScene
 				dir={`${DIR}/scene-06_finale`}
 				layers={['00_background', '10_stars', '20_sun', '30_fins', '40_sea-glint', '90_labels']}
-				camera={(tt) => {
-					const k = p(tz(tt), 125, 131, ease.inOutSine);
-					const s = mix(1.45, 1.03, k) + 0.02 * p(tz(tt), 131, 150);
-					return {scale: s, focus: [960, mix(540 / 1.45, 540, k)]};
-				}}
+				camera={(tt) => finaleCamera(phase, tz(tt))}
 				animate={() => styles}
 			/>
-			<Veil opacity={p(t, 148, 150, ease.inOutSine)} />
+			<Veil opacity={phase === 'c' ? Math.max(0.3 * p(t, 144, 148), p(t, 148, 150, ease.inOutSine)) : 0} />
 		</AbsoluteFill>
 	);
 };
+export const Scene06: React.FC<P> = ({tz}) => <Finale tz={tz} phase="a" />;
+export const Scene06b: React.FC<P> = ({tz}) => <Finale tz={tz} phase="b" />;
+export const Scene06c: React.FC<P> = ({tz}) => <Finale tz={tz} phase="c" />;
 
 /** Звуковые акценты ТЗ (время ТЗ). В начале главы — только музыка. */
 export const SCENE_SFX: {tz: number; src: string; volume: number}[] = [

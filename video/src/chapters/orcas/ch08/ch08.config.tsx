@@ -94,9 +94,9 @@ export const orcasCh08 = buildChapter({
 				anchors: [[b.s06, 125], [at('космосе'), 130], [at('прямо'), 131.5], [at('океанах'), 133], [b.srkw2, 135]],
 			},
 			{start: b.srkw2, xIn: 12, stock: {src: SRKW_SRC, credit: SRKW, opts: {startFromSeconds: 27, zoom: [1.0, 1.06], panX: 0, dim: 0}}},
-			{start: b.s06b, xIn: 12, scene: S.Scene06, anchors: [[b.s06b, 136], [at('выбирающий'), 139], [at('живых'), 141], [b.sunset, 144]]},
+			{start: b.s06b, xIn: 12, scene: S.Scene06b, anchors: [[b.s06b, 136], [at('выбирающий'), 139], [at('живых'), 141], [b.sunset, 144]]},
 			{start: b.sunset, xIn: 15, stock: {src: 'ии-силуэты-плавников-косаток-на-закате.jpg', credit: AI, opts: {zoom: [1.02, 1.12], panX: 20, dim: 0}}},
-			{start: b.s06c, xIn: 15, scene: S.Scene06, anchors: [[b.s06c, 144], [at('манеры'), 146.5], [END, 150]]},
+			{start: b.s06c, xIn: 15, scene: S.Scene06c, anchors: [[b.s06c, 144], [at('манеры'), 146.5], [END, 150]]},
 		];
 	},
 	sceneSfx: S.SCENE_SFX,

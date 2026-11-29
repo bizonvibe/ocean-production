@@ -76,7 +76,7 @@ export const Scene02: React.FC<P> = ({tz}) => {
 		},
 		'spindle-neurons': {transform: `translateY(${wave(t, 4, 6)}px)`, filter: glow(pulse * 0.5, '#ffffff')},
 		'label-paralimbic': HIDE,
-		'label-spindle': fade(t, 44, 44.8),
+		'label-spindle': fade(t, 47.2, 48),
 		'folds-compare': {opacity: p(t, 47, 47.6), transform: `scale(${mix(0.8, 1, folds)})`, origin: [1540, 530], draw: p(t, 47.2, 49.4)},
 	};
 	for (let i = 1; i <= 24; i++) {
@@ -88,7 +88,14 @@ export const Scene02: React.FC<P> = ({tz}) => {
 		<SvgScene
 			dir={`${DIR}/scene-02_paralimbic`}
 			layers={['00_background', '10_brain', '20_paralimbic', '30_spindle-neurons', '40_folds', '90_labels']}
-			camera={(tt) => ({scale: 1.02 + 0.05 * p(tz(tt), 35, 55)})}
+			camera={(tt) => {
+				// смена крупности: на «Она объединяет…» — крупно паралимбическая доля, на «центр» — снова общий план
+				const T = tz(tt);
+				const close = T >= 42.4 && T < 47;
+				return close
+					? {scale: 1.45 + 0.05 * p(T, 42.4, 47), focus: [770, 570]}
+					: {scale: 1.02 + 0.05 * p(T, 35, 55)};
+			}}
 			animate={() => styles}
 		/>
 	);
@@ -143,7 +150,13 @@ export const Scene04: React.FC<P> = ({tz}) => {
 		<SvgScene
 			dir={`${DIR}/scene-04_tilikum-pool`}
 			layers={['00_background', '10_ocean-range', '20_pool', '30_wall-echo', '40_laps', '50_timeline', '90_labels']}
-			camera={(tt) => ({scale: 1.02 + 0.05 * p(tz(tt), 90, 112), focus: [960 + 40 * p(tz(tt), 98, 108, ease.inOutSine), 540]})}
+			camera={(tt) => {
+				// смена крупности: бассейн и эхо — крупно; на «социальные связи разрушены» — снова общий план (океан тускнеет)
+				const T = tz(tt);
+				return T >= 94.6 && T < 104
+					? {scale: 1.7 + 0.06 * p(T, 94.6, 104), focus: [1340, 470]}
+					: {scale: 1.02 + 0.05 * p(T, 90, 112)};
+			}}
 			animate={() => styles}
 		/>
 	);
