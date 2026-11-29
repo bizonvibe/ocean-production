@@ -33,6 +33,13 @@
 - Позывки косаток в сцене «Диалекты»: синтезированная имитация (Ocean Production)
 - Музыка «Atlantean Twilight»: Kevin MacLeod (incompetech.com), CC BY 4.0
 
+## Глава 5
+- Woman swims with killer whales in the wild (fragments): Fair Projects, Wikimedia Commons, CC BY 3.0
+- Killer whale echolocation (diagram): Uko Gorter, Wikimedia Commons, Public domain
+- NOAA diver, American Samoa 2023: Joao Garriques, NOAA Fisheries / NOAA OMAO, Public domain
+- ИИ-реконструкции (голова и челюсть косатки, косатки и косяк сельди, серфер в мутной воде): OpenAI ImageGen
+- Музыка «Spacial Harvest»: Kevin MacLeod (incompetech.com), CC BY 4.0
+
 ## Глава 6
 - Tilikum (orca) performing at SeaWorld: Milan Boers, Wikimedia Commons, CC BY 2.0
 - Human brain: National Institutes of Health, Wikimedia Commons, Public domain
@@ -47,13 +54,6 @@
 - Sailboat in the ocean: Seabee314, Wikimedia Commons, CC0
 - ИИ-реконструкции (яхта в Гибралтарском проливе, погнутое перо руля): OpenAI ImageGen
 - Музыка «Darkest Child»: Kevin MacLeod (incompetech.com), CC BY 4.0
-
-## Глава 5
-- Woman swims with killer whales in the wild (fragments): Fair Projects, Wikimedia Commons, CC BY 3.0
-- Killer whale echolocation (diagram): Uko Gorter, Wikimedia Commons, Public domain
-- NOAA diver, American Samoa 2023: Joao Garriques, NOAA Fisheries / NOAA OMAO, Public domain
-- ИИ-реконструкции (голова и челюсть косатки, косатки и косяк сельди, серфер в мутной воде): OpenAI ImageGen
-- Музыка «Spacial Harvest»: Kevin MacLeod (incompetech.com), CC BY 4.0
 
 ## Глава 8
 - Southern Resident killer whales (video, fragments): Paul B. Hillman / NOAA Fisheries, Public domain (NMFS ESA/MMPA Permit #16163)
