@@ -88,7 +88,7 @@ export const deepSeaGiantsCh04 = buildChapter({
 				scene: S.SceneMegamouth,
 				anchors: [[b.band, 8.4], [at('светящейся'), 9.8], [at('светится'), 11.0], [at('отражает'), 12.5], [b.trap, 15.6]],
 			},
-			{start: b.trap, xIn: 12, scene: S.SceneAnchor, anchors: [[b.trap, 8.0], [at('проглотить'), 9.2], [at('ловушку'), 10.6], [b.squidV, 11.6]]},
+			{start: b.trap, xIn: 12, scene: S.SceneAnchorClose, anchors: [[b.trap, 8.0], [at('проглотить'), 9.2], [at('ловушку'), 10.6], [b.squidV, 11.6]]},
 			{start: b.squidV, xIn: 15, stock: {src: SQUID, credit: SQUID_CREDIT, opts: {startFromSeconds: 45, zoom: [1.04, 1.1], panX: 0}}},
 			{
 				start: b.photo,

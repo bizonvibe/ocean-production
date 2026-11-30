@@ -568,3 +568,15 @@ export const SceneSquidSize: React.FC<P> = ({tz}) => {
 		</AbsoluteFill>
 	);
 };
+
+/** Та же сцена крупным планом: акула в стропах парашюта (повтор на «попыталась проглотить парашют»). */
+export const SceneAnchorClose: React.FC<P> = ({tz}) => {
+	const t = useT(tz);
+	return (
+		<AbsoluteFill style={{overflow: 'hidden', backgroundColor: '#010409'}}>
+			<AbsoluteFill style={{transform: `scale(${2.1 + 0.15 * p(t, 8, 11.6)})`, transformOrigin: '1110px 990px'}}>
+				<SceneAnchor tz={tz} />
+			</AbsoluteFill>
+		</AbsoluteFill>
+	);
+};
