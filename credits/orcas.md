@@ -56,6 +56,7 @@
 - Музыка «Darkest Child»: Kevin MacLeod (incompetech.com), CC BY 4.0
 
 ## Глава 8
+- Данные о численности южных резидентов: Center for Whale Research, переписи 1995 (98 особей) и 1 июля 2026 (76 особей, предварительно)
 - Southern Resident killer whales (video, fragments): Paul B. Hillman / NOAA Fisheries, Public domain (NMFS ESA/MMPA Permit #16163)
 - Killer whale pod, dorsal fins: NOAA Fisheries, Public domain
 - Killer whales jumping: Robert Pittman (NOAA), Wikimedia Commons, Public domain
