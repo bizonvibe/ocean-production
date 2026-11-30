@@ -389,9 +389,9 @@ export const SceneDepth: React.FC<P> = ({tz}) => {
 	const t = useT(tz);
 	const TOP = 150; // уровень моря
 	const PX = 0.85; // пикселей на метр: 700 м = 595 px
-	const down = p(t, 0.5, 5.5, ease.inOutCubic);
+	const down = p(t, 0.2, 5.2, ease.inOutCubic);
 	const depth = 700 * down;
-	const towers = p(t, 5.5, 7.5, ease.outCubic);
+	const towers = p(t, 1.4, 3.2, ease.outCubic);
 	const RX = 780;
 	return (
 		<AbsoluteFill style={{overflow: 'hidden', background: 'linear-gradient(#1b6f99 0%, #0a3556 14%, #04162a 45%, #010409 90%)'}}>
@@ -428,7 +428,7 @@ export const SceneDepth: React.FC<P> = ({tz}) => {
 					<Eiffel h={330 * PX} o={towers} />
 				</g>
 				<g transform={`translate(1240 ${TOP + 330 * PX}) scale(1 -1)`}>
-					<Eiffel h={330 * PX} o={p(t, 6.5, 8, ease.outCubic)} />
+					<Eiffel h={330 * PX} o={p(t, 3.2, 5, ease.outCubic)} />
 				</g>
 				<Txt x={1420} y={TOP + 165 * PX + 12} o={towers * 0.9} size={36} anchor="start" color={TURQ}>
 					330 м
