@@ -1,0 +1,1108 @@
+[
+ {
+  "text": " Вы",
+  "startMs": 531,
+  "endMs": 631,
+  "timestampMs": 581,
+  "confidence": 1.0
+ },
+ {
+  "text": " наверняка",
+  "startMs": 651,
+  "endMs": 1212,
+  "timestampMs": 931,
+  "confidence": 0.912
+ },
+ {
+  "text": " слышали",
+  "startMs": 1272,
+  "endMs": 1732,
+  "timestampMs": 1502,
+  "confidence": 0.868
+ },
+ {
+  "text": " эту",
+  "startMs": 1772,
+  "endMs": 1892,
+  "timestampMs": 1832,
+  "confidence": 0.964
+ },
+ {
+  "text": " популярную",
+  "startMs": 1932,
+  "endMs": 2553,
+  "timestampMs": 2242,
+  "confidence": 0.879
+ },
+ {
+  "text": " фразу.",
+  "startMs": 2613,
+  "endMs": 3433,
+  "timestampMs": 3023,
+  "confidence": 0.999
+ },
+ {
+  "text": " Мы",
+  "startMs": 3473,
+  "endMs": 3573,
+  "timestampMs": 3523,
+  "confidence": 0.892
+ },
+ {
+  "text": " знаем",
+  "startMs": 3633,
+  "endMs": 3994,
+  "timestampMs": 3813,
+  "confidence": 0.933
+ },
+ {
+  "text": " о",
+  "startMs": 4014,
+  "endMs": 4054,
+  "timestampMs": 4034,
+  "confidence": 0.948
+ },
+ {
+  "text": " поверхности",
+  "startMs": 4094,
+  "endMs": 4794,
+  "timestampMs": 4444,
+  "confidence": 0.974
+ },
+ {
+  "text": " Луны",
+  "startMs": 4854,
+  "endMs": 5154,
+  "timestampMs": 5004,
+  "confidence": 0.95
+ },
+ {
+  "text": " больше,",
+  "startMs": 5234,
+  "endMs": 5675,
+  "timestampMs": 5454,
+  "confidence": 1.0
+ },
+ {
+  "text": " чем",
+  "startMs": 5755,
+  "endMs": 6095,
+  "timestampMs": 5925,
+  "confidence": 0.962
+ },
+ {
+  "text": " одни",
+  "startMs": 6135,
+  "endMs": 6515,
+  "timestampMs": 6325,
+  "confidence": 0.962
+ },
+ {
+  "text": " океана.",
+  "startMs": 6555,
+  "endMs": 7656,
+  "timestampMs": 7105,
+  "confidence": 1.0
+ },
+ {
+  "text": " Так",
+  "startMs": 7676,
+  "endMs": 7896,
+  "timestampMs": 7786,
+  "confidence": 0.83
+ },
+ {
+  "text": " вот,",
+  "startMs": 7916,
+  "endMs": 8317,
+  "timestampMs": 8116,
+  "confidence": 0.845
+ },
+ {
+  "text": " это",
+  "startMs": 8357,
+  "endMs": 8617,
+  "timestampMs": 8487,
+  "confidence": 0.601
+ },
+ {
+  "text": " не",
+  "startMs": 8637,
+  "endMs": 8737,
+  "timestampMs": 8687,
+  "confidence": 0.83
+ },
+ {
+  "text": " совсем",
+  "startMs": 8777,
+  "endMs": 9177,
+  "timestampMs": 8977,
+  "confidence": 0.914
+ },
+ {
+  "text": " так.",
+  "startMs": 9237,
+  "endMs": 10218,
+  "timestampMs": 9727,
+  "confidence": 0.994
+ },
+ {
+  "text": " Спутники",
+  "startMs": 10278,
+  "endMs": 10798,
+  "timestampMs": 10538,
+  "confidence": 0.926
+ },
+ {
+  "text": " с",
+  "startMs": 10838,
+  "endMs": 10858,
+  "timestampMs": 10848,
+  "confidence": 1.0
+ },
+ {
+  "text": " орбиты",
+  "startMs": 10898,
+  "endMs": 11639,
+  "timestampMs": 11268,
+  "confidence": 0.979
+ },
+ {
+  "text": " уже",
+  "startMs": 11679,
+  "endMs": 11879,
+  "timestampMs": 11779,
+  "confidence": 0.917
+ },
+ {
+  "text": " давно",
+  "startMs": 11899,
+  "endMs": 12239,
+  "timestampMs": 12069,
+  "confidence": 0.91
+ },
+ {
+  "text": " нанесли",
+  "startMs": 12279,
+  "endMs": 12700,
+  "timestampMs": 12489,
+  "confidence": 0.952
+ },
+ {
+  "text": " на",
+  "startMs": 12740,
+  "endMs": 12820,
+  "timestampMs": 12780,
+  "confidence": 1.0
+ },
+ {
+  "text": " карту",
+  "startMs": 12880,
+  "endMs": 13280,
+  "timestampMs": 13080,
+  "confidence": 0.931
+ },
+ {
+  "text": " всё",
+  "startMs": 13320,
+  "endMs": 13620,
+  "timestampMs": 13470,
+  "confidence": 0.906
+ },
+ {
+  "text": " океаническое",
+  "startMs": 13640,
+  "endMs": 14501,
+  "timestampMs": 14070,
+  "confidence": 0.959
+ },
+ {
+  "text": " дно.",
+  "startMs": 14561,
+  "endMs": 15281,
+  "timestampMs": 14921,
+  "confidence": 0.992
+ },
+ {
+  "text": " Их",
+  "startMs": 15341,
+  "endMs": 15501,
+  "timestampMs": 15421,
+  "confidence": 0.96
+ },
+ {
+  "text": " радары",
+  "startMs": 15521,
+  "endMs": 16242,
+  "timestampMs": 15881,
+  "confidence": 0.971
+ },
+ {
+  "text": " замечают",
+  "startMs": 16302,
+  "endMs": 16802,
+  "timestampMs": 16552,
+  "confidence": 0.95
+ },
+ {
+  "text": " крошечные",
+  "startMs": 16862,
+  "endMs": 17503,
+  "timestampMs": 17182,
+  "confidence": 0.93
+ },
+ {
+  "text": " горбы",
+  "startMs": 17543,
+  "endMs": 17903,
+  "timestampMs": 17723,
+  "confidence": 0.943
+ },
+ {
+  "text": " на",
+  "startMs": 17943,
+  "endMs": 18023,
+  "timestampMs": 17983,
+  "confidence": 0.798
+ },
+ {
+  "text": " поверхности",
+  "startMs": 18063,
+  "endMs": 18704,
+  "timestampMs": 18383,
+  "confidence": 0.944
+ },
+ {
+  "text": " воды,",
+  "startMs": 18744,
+  "endMs": 19324,
+  "timestampMs": 19034,
+  "confidence": 1.0
+ },
+ {
+  "text": " которые",
+  "startMs": 19364,
+  "endMs": 19764,
+  "timestampMs": 19564,
+  "confidence": 0.951
+ },
+ {
+  "text": " создают",
+  "startMs": 19824,
+  "endMs": 20285,
+  "timestampMs": 20054,
+  "confidence": 0.952
+ },
+ {
+  "text": " притяжение",
+  "startMs": 20325,
+  "endMs": 20985,
+  "timestampMs": 20655,
+  "confidence": 0.974
+ },
+ {
+  "text": " подводных",
+  "startMs": 21045,
+  "endMs": 21625,
+  "timestampMs": 21335,
+  "confidence": 0.884
+ },
+ {
+  "text": " гор.",
+  "startMs": 21686,
+  "endMs": 22466,
+  "timestampMs": 22076,
+  "confidence": 0.992
+ },
+ {
+  "text": " Мы",
+  "startMs": 22506,
+  "endMs": 22626,
+  "timestampMs": 22566,
+  "confidence": 0.87
+ },
+ {
+  "text": " знаем,",
+  "startMs": 22686,
+  "endMs": 23086,
+  "timestampMs": 22886,
+  "confidence": 0.889
+ },
+ {
+  "text": " где",
+  "startMs": 23127,
+  "endMs": 23327,
+  "timestampMs": 23227,
+  "confidence": 0.917
+ },
+ {
+  "text": " лежат",
+  "startMs": 23367,
+  "endMs": 23667,
+  "timestampMs": 23517,
+  "confidence": 0.933
+ },
+ {
+  "text": " подводные",
+  "startMs": 23687,
+  "endMs": 24227,
+  "timestampMs": 23957,
+  "confidence": 0.912
+ },
+ {
+  "text": " хребты",
+  "startMs": 24287,
+  "endMs": 25008,
+  "timestampMs": 24647,
+  "confidence": 0.951
+ },
+ {
+  "text": " и",
+  "startMs": 25068,
+  "endMs": 25128,
+  "timestampMs": 25098,
+  "confidence": 0.667
+ },
+ {
+  "text": " где",
+  "startMs": 25168,
+  "endMs": 25408,
+  "timestampMs": 25288,
+  "confidence": 0.945
+ },
+ {
+  "text": " обрываются",
+  "startMs": 25448,
+  "endMs": 26129,
+  "timestampMs": 25788,
+  "confidence": 0.944
+ },
+ {
+  "text": " самые",
+  "startMs": 26209,
+  "endMs": 26589,
+  "timestampMs": 26399,
+  "confidence": 1.0
+ },
+ {
+  "text": " глубокие",
+  "startMs": 26649,
+  "endMs": 27189,
+  "timestampMs": 26919,
+  "confidence": 0.937
+ },
+ {
+  "text": " желоба.",
+  "startMs": 27229,
+  "endMs": 28330,
+  "timestampMs": 27779,
+  "confidence": 1.0
+ },
+ {
+  "text": " Но",
+  "startMs": 28515,
+  "endMs": 28635,
+  "timestampMs": 28575,
+  "confidence": 0.872
+ },
+ {
+  "text": " в",
+  "startMs": 28675,
+  "endMs": 28715,
+  "timestampMs": 28695,
+  "confidence": 0.89
+ },
+ {
+  "text": " этой",
+  "startMs": 28755,
+  "endMs": 28916,
+  "timestampMs": 28835,
+  "confidence": 0.972
+ },
+ {
+  "text": " картине",
+  "startMs": 28956,
+  "endMs": 29756,
+  "timestampMs": 29356,
+  "confidence": 0.867
+ },
+ {
+  "text": " есть",
+  "startMs": 29856,
+  "endMs": 30117,
+  "timestampMs": 29986,
+  "confidence": 0.916
+ },
+ {
+  "text": " колоссальная",
+  "startMs": 30177,
+  "endMs": 30877,
+  "timestampMs": 30527,
+  "confidence": 0.899
+ },
+ {
+  "text": " слепая",
+  "startMs": 30938,
+  "endMs": 31378,
+  "timestampMs": 31158,
+  "confidence": 0.958
+ },
+ {
+  "text": " зона.",
+  "startMs": 31438,
+  "endMs": 32299,
+  "timestampMs": 31868,
+  "confidence": 1.0
+ },
+ {
+  "text": " Картировать",
+  "startMs": 32339,
+  "endMs": 32920,
+  "timestampMs": 32629,
+  "confidence": 0.906
+ },
+ {
+  "text": " дно",
+  "startMs": 32960,
+  "endMs": 33160,
+  "timestampMs": 33060,
+  "confidence": 0.998
+ },
+ {
+  "text": " океана",
+  "startMs": 33200,
+  "endMs": 33981,
+  "timestampMs": 33590,
+  "confidence": 0.983
+ },
+ {
+  "text": " это",
+  "startMs": 34021,
+  "endMs": 34181,
+  "timestampMs": 34101,
+  "confidence": 0.686
+ },
+ {
+  "text": " всё",
+  "startMs": 34201,
+  "endMs": 34361,
+  "timestampMs": 34281,
+  "confidence": 0.91
+ },
+ {
+  "text": " равно,",
+  "startMs": 34401,
+  "endMs": 34701,
+  "timestampMs": 34551,
+  "confidence": 0.987
+ },
+ {
+  "text": " что",
+  "startMs": 34741,
+  "endMs": 34882,
+  "timestampMs": 34811,
+  "confidence": 0.996
+ },
+ {
+  "text": " изучать",
+  "startMs": 34942,
+  "endMs": 35362,
+  "timestampMs": 35152,
+  "confidence": 0.999
+ },
+ {
+  "text": " тропический",
+  "startMs": 35402,
+  "endMs": 36083,
+  "timestampMs": 35742,
+  "confidence": 0.953
+ },
+ {
+  "text": " лес,",
+  "startMs": 36123,
+  "endMs": 36723,
+  "timestampMs": 36423,
+  "confidence": 0.994
+ },
+ {
+  "text": " разглядывая",
+  "startMs": 36763,
+  "endMs": 37404,
+  "timestampMs": 37083,
+  "confidence": 0.969
+ },
+ {
+  "text": " на",
+  "startMs": 37424,
+  "endMs": 37524,
+  "timestampMs": 37474,
+  "confidence": 0.612
+ },
+ {
+  "text": " карте",
+  "startMs": 37584,
+  "endMs": 37945,
+  "timestampMs": 37764,
+  "confidence": 0.96
+ },
+ {
+  "text": " только",
+  "startMs": 38025,
+  "endMs": 38425,
+  "timestampMs": 38225,
+  "confidence": 0.809
+ },
+ {
+  "text": " грязь",
+  "startMs": 38485,
+  "endMs": 38806,
+  "timestampMs": 38645,
+  "confidence": 0.982
+ },
+ {
+  "text": " под",
+  "startMs": 38846,
+  "endMs": 38966,
+  "timestampMs": 38906,
+  "confidence": 0.83
+ },
+ {
+  "text": " деревьями.",
+  "startMs": 39026,
+  "endMs": 40147,
+  "timestampMs": 39586,
+  "confidence": 0.983
+ },
+ {
+  "text": " Спутники",
+  "startMs": 40207,
+  "endMs": 40747,
+  "timestampMs": 40477,
+  "confidence": 0.958
+ },
+ {
+  "text": " видят",
+  "startMs": 40788,
+  "endMs": 41088,
+  "timestampMs": 40938,
+  "confidence": 0.934
+ },
+ {
+  "text": " твёрдую",
+  "startMs": 41148,
+  "endMs": 41588,
+  "timestampMs": 41368,
+  "confidence": 0.905
+ },
+ {
+  "text": " породу,",
+  "startMs": 41628,
+  "endMs": 42469,
+  "timestampMs": 42048,
+  "confidence": 0.997
+ },
+ {
+  "text": " но",
+  "startMs": 42509,
+  "endMs": 42609,
+  "timestampMs": 42559,
+  "confidence": 0.873
+ },
+ {
+  "text": " они",
+  "startMs": 42649,
+  "endMs": 42950,
+  "timestampMs": 42799,
+  "confidence": 0.963
+ },
+ {
+  "text": " абсолютно",
+  "startMs": 43010,
+  "endMs": 43610,
+  "timestampMs": 43310,
+  "confidence": 0.934
+ },
+ {
+  "text": " слепы",
+  "startMs": 43650,
+  "endMs": 43971,
+  "timestampMs": 43810,
+  "confidence": 0.916
+ },
+ {
+  "text": " к",
+  "startMs": 44011,
+  "endMs": 44051,
+  "timestampMs": 44031,
+  "confidence": 0.5
+ },
+ {
+  "text": " тому,",
+  "startMs": 44071,
+  "endMs": 44671,
+  "timestampMs": 44371,
+  "confidence": 1.0
+ },
+ {
+  "text": " что",
+  "startMs": 44711,
+  "endMs": 44892,
+  "timestampMs": 44801,
+  "confidence": 0.999
+ },
+ {
+  "text": " происходит",
+  "startMs": 44952,
+  "endMs": 45552,
+  "timestampMs": 45252,
+  "confidence": 0.912
+ },
+ {
+  "text": " между",
+  "startMs": 45592,
+  "endMs": 45873,
+  "timestampMs": 45732,
+  "confidence": 0.9
+ },
+ {
+  "text": " поверхностью",
+  "startMs": 45913,
+  "endMs": 46854,
+  "timestampMs": 46383,
+  "confidence": 0.99
+ },
+ {
+  "text": " и",
+  "startMs": 46914,
+  "endMs": 46974,
+  "timestampMs": 46944,
+  "confidence": 0.667
+ },
+ {
+  "text": " дном.",
+  "startMs": 47034,
+  "endMs": 48175,
+  "timestampMs": 47604,
+  "confidence": 1.0
+ },
+ {
+  "text": " Океан",
+  "startMs": 48315,
+  "endMs": 48916,
+  "timestampMs": 48615,
+  "confidence": 0.985
+ },
+ {
+  "text": " —",
+  "startMs": 48956,
+  "endMs": 48976,
+  "timestampMs": 48966,
+  "confidence": 0.615
+ },
+ {
+  "text": " это",
+  "startMs": 49016,
+  "endMs": 49236,
+  "timestampMs": 49126,
+  "confidence": 0.83
+ },
+ {
+  "text": " не",
+  "startMs": 49276,
+  "endMs": 49356,
+  "timestampMs": 49316,
+  "confidence": 0.834
+ },
+ {
+  "text": " плоская",
+  "startMs": 49397,
+  "endMs": 49837,
+  "timestampMs": 49617,
+  "confidence": 0.92
+ },
+ {
+  "text": " карта.",
+  "startMs": 49897,
+  "endMs": 50638,
+  "timestampMs": 50267,
+  "confidence": 0.996
+ },
+ {
+  "text": " Это",
+  "startMs": 50678,
+  "endMs": 50878,
+  "timestampMs": 50778,
+  "confidence": 0.833
+ },
+ {
+  "text": " колоссальный",
+  "startMs": 50938,
+  "endMs": 51619,
+  "timestampMs": 51278,
+  "confidence": 0.946
+ },
+ {
+  "text": " трёхмерный",
+  "startMs": 51659,
+  "endMs": 52280,
+  "timestampMs": 51969,
+  "confidence": 0.908
+ },
+ {
+  "text": " резервуар.",
+  "startMs": 52300,
+  "endMs": 53362,
+  "timestampMs": 52831,
+  "confidence": 0.993
+ },
+ {
+  "text": " И",
+  "startMs": 53402,
+  "endMs": 53442,
+  "timestampMs": 53422,
+  "confidence": 0.512
+ },
+ {
+  "text": " в",
+  "startMs": 53482,
+  "endMs": 53522,
+  "timestampMs": 53502,
+  "confidence": 0.512
+ },
+ {
+  "text": " этом",
+  "startMs": 53542,
+  "endMs": 53742,
+  "timestampMs": 53642,
+  "confidence": 0.871
+ },
+ {
+  "text": " трёхмерном",
+  "startMs": 53762,
+  "endMs": 54343,
+  "timestampMs": 54052,
+  "confidence": 0.941
+ },
+ {
+  "text": " пространстве",
+  "startMs": 54383,
+  "endMs": 55364,
+  "timestampMs": 54873,
+  "confidence": 0.951
+ },
+ {
+  "text": " даже",
+  "startMs": 55424,
+  "endMs": 55664,
+  "timestampMs": 55544,
+  "confidence": 0.833
+ },
+ {
+  "text": " 12-метровое",
+  "startMs": 55745,
+  "endMs": 56766,
+  "timestampMs": 56255,
+  "confidence": 0.829
+ },
+ {
+  "text": " чудовище",
+  "startMs": 56826,
+  "endMs": 57387,
+  "timestampMs": 57106,
+  "confidence": 0.947
+ },
+ {
+  "text": " превращается",
+  "startMs": 57427,
+  "endMs": 58188,
+  "timestampMs": 57807,
+  "confidence": 0.958
+ },
+ {
+  "text": " в",
+  "startMs": 58228,
+  "endMs": 58268,
+  "timestampMs": 58248,
+  "confidence": 0.513
+ },
+ {
+  "text": " едва",
+  "startMs": 58328,
+  "endMs": 58608,
+  "timestampMs": 58468,
+  "confidence": 1.0
+ },
+ {
+  "text": " заметную",
+  "startMs": 58668,
+  "endMs": 59169,
+  "timestampMs": 58918,
+  "confidence": 0.912
+ },
+ {
+  "text": " песчинку.",
+  "startMs": 59209,
+  "endMs": 60671,
+  "timestampMs": 59940,
+  "confidence": 0.833
+ },
+ {
+  "text": " Самые",
+  "startMs": 60731,
+  "endMs": 61051,
+  "timestampMs": 60891,
+  "confidence": 0.861
+ },
+ {
+  "text": " крупные",
+  "startMs": 61111,
+  "endMs": 61492,
+  "timestampMs": 61301,
+  "confidence": 0.931
+ },
+ {
+  "text": " существа",
+  "startMs": 61532,
+  "endMs": 62032,
+  "timestampMs": 61782,
+  "confidence": 0.922
+ },
+ {
+  "text": " на",
+  "startMs": 62073,
+  "endMs": 62133,
+  "timestampMs": 62103,
+  "confidence": 1.0
+ },
+ {
+  "text": " нашей",
+  "startMs": 62173,
+  "endMs": 62453,
+  "timestampMs": 62313,
+  "confidence": 0.829
+ },
+ {
+  "text": " планете",
+  "startMs": 62473,
+  "endMs": 63214,
+  "timestampMs": 62843,
+  "confidence": 0.981
+ },
+ {
+  "text": " прячутся",
+  "startMs": 63254,
+  "endMs": 63735,
+  "timestampMs": 63494,
+  "confidence": 0.876
+ },
+ {
+  "text": " не",
+  "startMs": 63755,
+  "endMs": 63835,
+  "timestampMs": 63795,
+  "confidence": 0.751
+ },
+ {
+  "text": " в",
+  "startMs": 63875,
+  "endMs": 63915,
+  "timestampMs": 63895,
+  "confidence": 0.501
+ },
+ {
+  "text": " пещерах",
+  "startMs": 63935,
+  "endMs": 64596,
+  "timestampMs": 64265,
+  "confidence": 0.976
+ },
+ {
+  "text": " и",
+  "startMs": 64635,
+  "endMs": 64676,
+  "timestampMs": 64655,
+  "confidence": 1.0
+ },
+ {
+  "text": " не",
+  "startMs": 64715,
+  "endMs": 64796,
+  "timestampMs": 64755,
+  "confidence": 0.994
+ },
+ {
+  "text": " под",
+  "startMs": 64836,
+  "endMs": 64956,
+  "timestampMs": 64896,
+  "confidence": 0.84
+ },
+ {
+  "text": " камнями.",
+  "startMs": 64995,
+  "endMs": 65937,
+  "timestampMs": 65466,
+  "confidence": 0.98
+ },
+ {
+  "text": " Они",
+  "startMs": 65977,
+  "endMs": 66158,
+  "timestampMs": 66067,
+  "confidence": 0.915
+ },
+ {
+  "text": " скрываются",
+  "startMs": 66198,
+  "endMs": 66819,
+  "timestampMs": 66508,
+  "confidence": 0.847
+ },
+ {
+  "text": " в",
+  "startMs": 66839,
+  "endMs": 66879,
+  "timestampMs": 66859,
+  "confidence": 0.913
+ },
+ {
+  "text": " открытом",
+  "startMs": 66919,
+  "endMs": 67359,
+  "timestampMs": 67139,
+  "confidence": 0.928
+ },
+ {
+  "text": " пространстве",
+  "startMs": 67399,
+  "endMs": 68020,
+  "timestampMs": 67709,
+  "confidence": 0.878
+ },
+ {
+  "text": " прозрачной",
+  "startMs": 68060,
+  "endMs": 68621,
+  "timestampMs": 68340,
+  "confidence": 0.923
+ },
+ {
+  "text": " воды",
+  "startMs": 68661,
+  "endMs": 69282,
+  "timestampMs": 68971,
+  "confidence": 1.0
+ },
+ {
+  "text": " прямо",
+  "startMs": 69322,
+  "endMs": 69662,
+  "timestampMs": 69492,
+  "confidence": 0.838
+ },
+ {
+  "text": " у",
+  "startMs": 69702,
+  "endMs": 69742,
+  "timestampMs": 69722,
+  "confidence": 0.5
+ },
+ {
+  "text": " нас",
+  "startMs": 69782,
+  "endMs": 69962,
+  "timestampMs": 69872,
+  "confidence": 0.889
+ },
+ {
+  "text": " под",
+  "startMs": 69982,
+  "endMs": 70123,
+  "timestampMs": 70052,
+  "confidence": 0.727
+ },
+ {
+  "text": " ногами.",
+  "startMs": 70163,
+  "endMs": 71264,
+  "timestampMs": 70713,
+  "confidence": 0.997
+ },
+ {
+  "text": " И",
+  "startMs": 71304,
+  "endMs": 71364,
+  "timestampMs": 71334,
+  "confidence": 0.96
+ },
+ {
+  "text": " мы",
+  "startMs": 71424,
+  "endMs": 71544,
+  "timestampMs": 71484,
+  "confidence": 0.876
+ },
+ {
+  "text": " до",
+  "startMs": 71585,
+  "endMs": 71685,
+  "timestampMs": 71635,
+  "confidence": 0.968
+ },
+ {
+  "text": " сих",
+  "startMs": 71745,
+  "endMs": 71925,
+  "timestampMs": 71835,
+  "confidence": 0.849
+ },
+ {
+  "text": " пор",
+  "startMs": 71965,
+  "endMs": 72165,
+  "timestampMs": 72065,
+  "confidence": 0.888
+ },
+ {
+  "text": " не",
+  "startMs": 72185,
+  "endMs": 72305,
+  "timestampMs": 72245,
+  "confidence": 0.874
+ },
+ {
+  "text": " имеем",
+  "startMs": 72345,
+  "endMs": 72626,
+  "timestampMs": 72485,
+  "confidence": 0.903
+ },
+ {
+  "text": " понятия,",
+  "startMs": 72666,
+  "endMs": 73247,
+  "timestampMs": 72956,
+  "confidence": 0.979
+ },
+ {
+  "text": " кто",
+  "startMs": 73287,
+  "endMs": 73507,
+  "timestampMs": 73397,
+  "confidence": 0.843
+ },
+ {
+  "text": " там",
+  "startMs": 73527,
+  "endMs": 73707,
+  "timestampMs": 73617,
+  "confidence": 0.832
+ },
+ {
+  "text": " плавает.",
+  "startMs": 73747,
+  "endMs": 74348,
+  "timestampMs": 74047,
+  "confidence": 0.921
+ }
+]

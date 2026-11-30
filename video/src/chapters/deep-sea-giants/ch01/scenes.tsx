@@ -2,6 +2,7 @@ import {AbsoluteFill, Img, staticFile, useCurrentFrame, useVideoConfig} from 're
 import {ease, mix, p, rand, wave, type TimeMap} from '../../../svg/motion';
 import {fonts} from '../../../theme';
 import {STOCK} from './paths';
+import {CreditTag} from '../../../templates/Footage';
 
 /**
  * Глава 1 «Проклятие трёхмерной пустоты» (сценарий «Тайны глубоководных гигантов»).
@@ -117,7 +118,7 @@ export const SceneMoonOcean: React.FC<P> = ({tz}) => {
 	return (
 		<AbsoluteFill style={{overflow: 'hidden'}}>
 			<Backdrop t={t} />
-			<svg width={1920} height={1080} style={{position: 'absolute', inset: 0, transform: `scale(${cam}) translateY(50px)`}}>
+			<svg width={1920} height={1080} style={{position: 'absolute', inset: 0, transform: `scale(${cam}) translateY(110px)`}}>
 				<defs>
 					<clipPath id="moon-clip">
 						<circle cx={420} cy={470} r={190} />
@@ -169,6 +170,7 @@ export const SceneMoonOcean: React.FC<P> = ({tz}) => {
 					<Label x={1530} y={808} size={30} color={TURQ} o={q}>1,3 млрд км³</Label>
 				</g>
 			</svg>
+			<CreditTag text="Луна: NASA / Apollo 11" />
 		</AbsoluteFill>
 	);
 };
