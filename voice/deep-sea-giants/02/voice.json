@@ -1,8 +1,8 @@
 {
- "durationMs": 125662,
+ "durationMs": 83331,
  "voice": "Orus",
  "model": "gemini-2.5-flash-preview-tts",
- "paragraphs": 2,
- "centroidStartHz": 2982.634122601279,
- "centroidEndHz": 2796.953852878465
+ "paragraphs": 1,
+ "centroidStartHz": 2838.687301705757,
+ "centroidEndHz": 3111.8871023454158
 }
