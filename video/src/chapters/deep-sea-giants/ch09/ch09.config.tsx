@@ -36,7 +36,7 @@ export const deepSeaGiantsCh09 = buildChapter({
 		['никто', 900, 1],
 		['медуза', 600],
 		// круг «сотен километров» гаснет
-		['километров', 1000, 2],
+		['километров', 1000, 1],
 	],
 	plans: ({at, END}) => {
 		const b = {
@@ -115,7 +115,7 @@ export const deepSeaGiantsCh09 = buildChapter({
 				start: b.plume,
 				xIn: 12,
 				scene: S.ScenePlume,
-				anchors: [[b.plume, 0], [at('километры'), 3.6], [at('сотни'), 6.4], [at('километров', 2), 7.6], [b.guests, 9.8]],
+				anchors: [[b.plume, 0], [at('километры'), 3.6], [at('сотни'), 6.4], [at('километров'), 7.6], [b.guests, 9.8]],
 			},
 			{start: b.guests, xIn: 12, stock: {src: 'ии-автономная-станция-на-дне-глубокого-желоба-концепт.jpg', credit: AI, opts: {zoom: [1.12, 1.02], panX: 0, origin: 'center 62%'}}},
 			{
