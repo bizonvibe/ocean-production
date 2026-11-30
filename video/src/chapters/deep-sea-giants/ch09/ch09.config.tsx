@@ -81,7 +81,7 @@ export const deepSeaGiantsCh09 = buildChapter({
 				start: b.rise,
 				xIn: 10,
 				scene: S.SceneLander,
-				anchors: [[b.rise, 12], [at('всплывает'), 14.2], [b.visit, 17]],
+				anchors: [[b.rise, 12.4], [at('всплывает'), 14.4], [b.visit, 17]],
 			},
 			{
 				start: b.visit,
@@ -105,7 +105,7 @@ export const deepSeaGiantsCh09 = buildChapter({
 				anchors: [[b.sound, 13.5], [at('низкие'), 14.6], [at('кита'), 16], [b.doubt, 17.2]],
 			},
 			// неопознанные силуэты — пока только предположение
-			{start: b.doubt, xIn: 15, stock: {src: SHADOWS, credit: AI, opts: {dim: 0, zoom: [1.0, 1.12], panX: 0, origin: 'center 70%'}}},
+			{start: b.doubt, xIn: 15, stock: {src: 'ии-автономная-станция-на-дне-глубокого-желоба-концепт.jpg', credit: AI, opts: {zoom: [1.14, 1.02], panX: 0, origin: 'center 62%'}}},
 			{
 				start: b.whale,
 				xIn: 15,
@@ -118,14 +118,15 @@ export const deepSeaGiantsCh09 = buildChapter({
 				scene: S.ScenePlume,
 				anchors: [[b.plume, 0], [at('километры'), 3.6], [at('сотни'), 6.4], [at('километров'), 7.6], [b.guests, 9.8]],
 			},
-			{start: b.guests, xIn: 12, stock: {src: 'ии-автономная-станция-на-дне-глубокого-желоба-концепт.jpg', credit: AI, opts: {zoom: [1.12, 1.02], panX: 0, origin: 'center 62%'}}},
+			// гости со своей округи: неясные силуэты у станции (гипотеза)
+			{start: b.guests, xIn: 12, stock: {src: SHADOWS, credit: AI, opts: {dim: 0, zoom: [1.0, 1.12], panX: 0, origin: 'center 70%'}}},
 			{
 				start: b.sharks,
 				xIn: 12,
 				scene: S.SceneSharks,
 				anchors: [[b.sharks, 0], [at('гринландской'), 2], [at('метров', 2), 4], [at('вряд'), 6], [at('трёх'), 8], [at('находит'), 10], [b.end, 11.5]],
 			},
-			{start: b.end, xIn: 15, stock: {src: SHADOWS, credit: AI, opts: {dim: 0, zoom: [1.02, 1.12], panX: -20, origin: 'center 60%'}}},
+			{start: b.end, xIn: 15, stock: {src: SHADOWS, credit: AI, opts: {dim: 0, zoom: [1.7, 1.9], panX: 20, origin: '14% 22%'}}},
 			// наезд на неопознанный силуэт
 			{start: at('головоногих') - 0.3, xIn: 15, stock: {src: SHADOWS, credit: AI, opts: {dim: 0, zoom: [1.5, 1.75], panX: 0, origin: '86% 42%'}}},
 		];

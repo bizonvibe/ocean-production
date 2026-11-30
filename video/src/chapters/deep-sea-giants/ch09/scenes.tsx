@@ -283,10 +283,12 @@ export const SceneLander: React.FC<P> = ({tz}) => {
 	const world = mix(0, -1500, drop) + mix(0, 900, rise);
 	const landerY = drop < 1 ? mix(520, BOTTOM + 1500, drop) : BOTTOM + 1500 - mix(0, 1300, rise);
 	const dust = land > 0 && land < 1 ? land : 0;
+	// наезд на приманку, пока лендер стоит на дне; при всплытии — обратно
+	const push = p(t, 9.6, 12.4, ease.inOutSine) * (1 - p(t, 13, 15, ease.inOutSine));
 	return (
 		<AbsoluteFill style={{overflow: 'hidden', background: 'linear-gradient(#0d4c73 0%, #06243d 30%, #020c18 70%, #010409 100%)'}}>
 			<Snow t={t} n={90} o={0.35} seed={930} />
-			<svg width={1920} height={1080} style={{position: 'absolute', inset: 0}}>
+			<svg width={1920} height={1080} style={{position: 'absolute', inset: 0, transform: `scale(${1 + 0.45 * push})`, transformOrigin: '62% 78%'}}>
 				<g transform={`translate(0 ${world})`}>
 					{/* поверхность и корабль */}
 					<path d={`M0,120 ${Array.from({length: 25}, (_, i) => `L${i * 80},${120 + 6 * Math.sin(t * 1.5 + i * 0.8)}`).join(' ')} L1920,-400 L0,-400 Z`} fill="#2b8fbf" opacity={0.5} />
