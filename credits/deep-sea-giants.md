@@ -37,6 +37,13 @@
 - ИИ-реконструкции (солнечный свет гаснет с глубиной, тёмный силуэт кальмара, прозрачные ткани стеклянного кальмара): OpenAI ImageGen
 - Музыка «Floating Cities», «Mesmerize»: Kevin MacLeod (incompetech.com), CC BY 4.0
 
+## Глава 6
+- Подъём батометров (CTD rosette), 2026 American Samoa ROV + Mapping Exploration: NOAA Ocean Exploration, Public domain
+- Фильтрация проб воды, Seascape Alaska: NOAA Ocean Exploration, Public domain
+- ИИ-реконструкции (батометр на палубе, фильтрация в лаборатории, секвенатор ДНК, экран с данными eDNA): OpenAI ImageGen
+- Доля неопознанной eDNA: Barrenechea Angeles et al., PLOS ONE 19(2): e0298440 (2024); Hestetun et al., Environmental DNA (2026), doi:10.1002/edn3.70392
+- Музыка «Cipher», «Concentration»: Kevin MacLeod (incompetech.com), CC BY 4.0
+
 ## Озвучка
 - Google Gemini TTS (голос Orus)
 
