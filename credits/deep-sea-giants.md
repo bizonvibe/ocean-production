@@ -44,6 +44,12 @@
 - Доля неопознанной eDNA: Barrenechea Angeles et al., PLOS ONE 19(2): e0298440 (2024); Hestetun et al., Environmental DNA (2026), doi:10.1002/edn3.70392
 - Музыка «Cipher», «Concentration»: Kevin MacLeod (incompetech.com), CC BY 4.0
 
+## Глава 7
+- Сифонофора в толще воды, Центральная Пацифика (видео и кадр): NOAA Ocean Exploration, Deep-Sea Symphony: Exploring the Musicians Seamounts (2017), Public domain
+- Синий кит (фото): NOAA Fisheries, Wikimedia Commons, Public domain
+- ИИ-реконструкции (цепочка сифонофоры в луче, спираль гигантской сифонофоры, зооиды крупным планом): OpenAI ImageGen
+- Музыка «Atlantean Twilight», «Dreams Become Real»: Kevin MacLeod (incompetech.com), CC BY 4.0
+
 ## Глава 8
 - Гигантский кальмар у камеры «Медуза» и приманки E-jelly, Мексиканский залив 2019 (видео): Edie Widder & Nathan Robinson, NOAA Ocean Exploration (Journey into Midnight)
 - Электронная приманка E-jelly (фото): NOAA Ocean Exploration, Bioluminescence and Vision on the Deep Seafloor 2015, Public domain
