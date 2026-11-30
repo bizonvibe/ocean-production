@@ -466,7 +466,7 @@ export const SceneWater: React.FC<P> = ({tz}) => {
 	const chain = p(t, 3.6, 5, ease.outCubic);
 	const bar = p(t, 4.6, 6.6, ease.inOutCubic);
 	const barOut = p(t, 8, 8.8);
-	const rise = p(t, 8.6, 11.4, ease.inCubic);
+	const rise = p(t, 8.4, 11.2, ease.inOutSine);
 	const brk = p(t, 10.6, 13, ease.outCubic);
 	// цепочка-спираль из фрагментов: при распаде фрагменты расходятся и оплывают
 	const frags = 12;
