@@ -17,6 +17,12 @@
 - ИИ-реконструкции (кашалот ныряет, круглые рубцы на коже, клювы кальмаров): OpenAI ImageGen
 - Музыка «Spacial Winds», «Dark Walk»: Kevin MacLeod (incompetech.com), CC BY 4.0
 
+## Глава 4
+- Bigfin squid (Magnapinna), Windows to the Deep 2021 (фрагменты видео): NOAA Ocean Exploration, Public domain
+- Bigfin squid observation, Gulf of Mexico 2012 Expedition: NOAA Ocean Exploration, Public domain
+- ИИ-реконструкции (судно ВМС США у Гавайев 1976, плавучий якорь под водой, большеротая акула, большепёрый кальмар): OpenAI ImageGen
+- Музыка «Investigations», «Unseen Horrors»: Kevin MacLeod (incompetech.com), CC BY 4.0
+
 ## Озвучка
 - Google Gemini TTS (голос Orus)
 
