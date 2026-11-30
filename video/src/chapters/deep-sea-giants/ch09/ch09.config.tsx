@@ -19,7 +19,8 @@ const MUSIC_1 = musicVolumeFor(-21.0); // «Digital Bark»
 const MUSIC_2 = musicVolumeFor(-18.3); // «Ossuary 5 - Rest»
 const AI = 'AI-generated reconstruction (OpenAI ImageGen)';
 const NOAA = 'DEEP SEARCH 2019 – BOEM, USGS, NOAA / NOAA Ocean Exploration, Public domain';
-const SHADOWS = 'ии-донная-станция-и-неясные-силуэты-в-темноте-концепт.jpg';
+// Осветлённая копия (gamma) ии-донная-станция-и-неясные-силуэты-в-темноте-концепт.jpg — оригинал почти чёрный.
+const SHADOWS = 'ии-донная-станция-и-неясные-силуэты-светлее.jpg';
 
 export const deepSeaGiantsCh09 = buildChapter({
 	id: 'DeepSeaGiants-ch09',
@@ -104,7 +105,7 @@ export const deepSeaGiantsCh09 = buildChapter({
 				anchors: [[b.sound, 13.5], [at('низкие'), 14.6], [at('кита'), 16], [b.doubt, 17.2]],
 			},
 			// неопознанные силуэты — пока только предположение
-			{start: b.doubt, xIn: 15, stock: {src: SHADOWS, credit: AI, opts: {zoom: [1.0, 1.12], panX: 0, origin: 'center 70%'}}},
+			{start: b.doubt, xIn: 15, stock: {src: SHADOWS, credit: AI, opts: {dim: 0, zoom: [1.0, 1.12], panX: 0, origin: 'center 70%'}}},
 			{
 				start: b.whale,
 				xIn: 15,
@@ -124,7 +125,9 @@ export const deepSeaGiantsCh09 = buildChapter({
 				scene: S.SceneSharks,
 				anchors: [[b.sharks, 0], [at('гринландской'), 2], [at('метров', 2), 4], [at('вряд'), 6], [at('трёх'), 8], [at('находит'), 10], [b.end, 11.5]],
 			},
-			{start: b.end, xIn: 15, stock: {src: SHADOWS, credit: AI, opts: {zoom: [1.06, 1.22], panX: 30, origin: 'center 55%'}}},
+			{start: b.end, xIn: 15, stock: {src: SHADOWS, credit: AI, opts: {dim: 0, zoom: [1.02, 1.12], panX: -20, origin: 'center 60%'}}},
+			// наезд на неопознанный силуэт
+			{start: at('головоногих') - 0.3, xIn: 15, stock: {src: SHADOWS, credit: AI, opts: {dim: 0, zoom: [1.5, 1.75], panX: 0, origin: '86% 42%'}}},
 		];
 	},
 	extraSfx: ({at}) => [
