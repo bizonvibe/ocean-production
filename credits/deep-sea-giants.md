@@ -17,6 +17,13 @@
 - ИИ-реконструкции (кашалот ныряет, круглые рубцы на коже, клювы кальмаров): OpenAI ImageGen
 - Музыка «Spacial Winds», «Dark Walk»: Kevin MacLeod (incompetech.com), CC BY 4.0
 
+## Глава 3
+- Seafloor eyes: глубоководные животные и аппарат в толще воды (видео и кадр): NOAA Ocean Exploration, 2019 Southeastern U.S. Deep-sea Exploration, Public domain
+- ROV Deep Discoverer на палубе: NOAA Ocean Exploration, 2026 ROV Shakedown, Public domain
+- ИИ-реконструкции (спуск аппарата, глаз глубоководной рыбы, винт с пузырьками, прожекторы во тьме): OpenAI ImageGen
+- Музыка «Spacial Harvest», «The Machine Thinks»: Kevin MacLeod (incompetech.com), CC BY 4.0
+- Гул винтов: синтез (Ocean Production)
+
 ## Глава 4
 - Bigfin squid (Magnapinna), Windows to the Deep 2021 (фрагменты видео): NOAA Ocean Exploration, Public domain
 - Bigfin squid observation, Gulf of Mexico 2012 Expedition: NOAA Ocean Exploration, Public domain
