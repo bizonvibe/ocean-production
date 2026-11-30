@@ -25,7 +25,7 @@
 ## Глава 3
 - Technical diver: D. Kesling, NOAA Photo Library, Public domain
 - ИИ-реконструкции (косатка у поверхности, тюлень на скале, дайвер в неопрене): OpenAI ImageGen
-- Музыка «Floating Cities»: Kevin MacLeod (incompetech.com), CC BY 4.0
+- Музыка «Nebula»: The Grey Room / Density & Time (выбрана пользователем)
 
 ## Глава 4
 - Southern Resident killer whales in Puget Sound: Paul B. Hillman / NOAA Fisheries, Public domain (NMFS ESA/MMPA Permit #16163)

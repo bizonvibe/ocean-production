@@ -11,7 +11,7 @@ import silences from './voice.silences.json';
  * 7 сцен ТЗ + 4 стоковых плана ≈ 27 %: глава почти целиком из сравнений, стоков по теме мало
  * (фото тюленя Andreas Trepte — CC BY-SA «без переработки», не взято).
  */
-const MUSIC = musicVolumeFor(-20.3); // «Floating Cities»
+const MUSIC = musicVolumeFor(-11.1); // «Nebula» — The Grey Room / Density & Time (выбран пользователем)
 const AI = 'AI-generated reconstruction (OpenAI ImageGen)';
 
 export const orcasCh03 = buildChapter({
@@ -66,7 +66,7 @@ export const orcasCh03 = buildChapter({
 		];
 	},
 	sceneSfx: S.SCENE_SFX,
-	music: {src: `${BASE}/music/Floating Cities.mp3`, volume: MUSIC, boostInPauses: true, boostVolume: MUSIC * 1.6, once: true},
+	music: {src: `${BASE}/music/Nebula - The Grey Room, Density & Time.mp3`, volume: MUSIC, boostInPauses: true, boostVolume: MUSIC * 1.6, once: true},
 	accents: [],
 	stockTarget: 0.4,
 });
@@ -74,6 +74,6 @@ export const orcasCh03 = buildChapter({
 export const CREDITS_ORCAS_CH03 = [
 	'Technical diver — D. Kesling, NOAA Photo Library, Public domain',
 	'AI-generated reconstructions (fast orca, seal on a rock, diver in neoprene) — OpenAI ImageGen',
-	'Music: «Floating Cities» — Kevin MacLeod (incompetech.com), CC BY 4.0',
+	'Music: «Nebula» — The Grey Room / Density & Time',
 	'Voice: Google Gemini TTS (Orus)',
 ];
