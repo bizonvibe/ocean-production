@@ -56,6 +56,6 @@ export const RemotionRoot: React.FC = () => (
 		{/* Концовка «Подпишись» (4 с) */}
 		<Composition id="Outro-Subscribe" component={OutroSubscribe} durationInFrames={120} {...VIDEO} />
 		{/* «Подпишись» в середине фильма: remaining — сколько глав впереди. */}
-		<Composition id="Mid-Subscribe" component={MidSubscribe} durationInFrames={150} defaultProps={{remaining: 4}} {...VIDEO} />
+		<Composition id="Mid-Subscribe" component={MidSubscribe} durationInFrames={60} defaultProps={{remaining: 4}} {...VIDEO} />
 	</>
 );

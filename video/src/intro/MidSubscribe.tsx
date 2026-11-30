@@ -3,15 +3,9 @@ import {fonts} from '../theme';
 import {CYAN, DEEP, Emblem, Particles} from './ChannelIntro';
 
 /**
- * Вставка «Подпишись» в середине фильма (между главами) — 5 с, в стиле заставки и концовки KoKo Crabs,
- * но спокойнее концовки: без удара и вспышки, как короткая пауза-приглашение.
- * 0–10   из чёрного; глубина, лучи, частицы
- * 6–24   сверху маленькая эмблема и KOKO CRABS
- * 14–34  вопрос «Нравятся истории из глубины?»
- * 34–58  прорисовывается кнопка «ПОДПИСАТЬСЯ» и колокольчик
- * 66–80  «нажатие»: кнопка заливается светом, колокольчик качается (мягкий звонок)
- * 84–100 подпись «впереди ещё N глав»
- * 135–150 в чёрное.
+ * Вставка «Подпишись» в середине фильма (между главами) — 2 с, быстрая, в стиле KoKo Crabs.
+ * 0–8 эмблема и вопрос · 6–18 прорисовка кнопки и колокольчика · 24–34 «нажатие», заливка, звонок
+ * 32–42 «впереди ещё N глав» · 52–60 в чёрное.
  */
 const clamp = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
 const p = (f: number, a: number, b: number) => interpolate(f, [a, b], [0, 1], clamp);
@@ -43,18 +37,18 @@ export const MidSubscribe: React.FC<MidSubscribeProps> = ({remaining = 0}) => {
 	const f = useCurrentFrame();
 	const {fps, width, height} = useVideoConfig();
 
-	const head = p(f, 6, 24);
-	const q = spring({frame: f - 14, fps, config: {damping: 18, stiffness: 110}});
-	const draw = p(f, 34, 56);
-	const label = p(f, 44, 56);
-	const press = f >= 66 && f < 74 ? 1 - 0.04 * Math.sin((Math.PI * (f - 66)) / 8) : 1;
-	const fill = interpolate(f, [68, 80], [0, 1], {...clamp, easing: (x) => 1 - Math.pow(1 - x, 3)});
-	const ring = p(f, 68, 92);
-	const swing = f >= 74 && f < 100 ? 16 * Math.sin((f - 74) * 0.85) * (1 - (f - 74) / 26) : 0;
-	const sub = p(f, 84, 100);
-	const breathe = f > 80 ? 0.5 + 0.5 * Math.sin((f - 80) / 8) : 0;
-	const push = interpolate(f, [0, 150], [1, 1.04], clamp);
-	const black = Math.max(1 - p(f, 0, 10), p(f, 135, 150));
+	const head = p(f, 0, 8);
+	const q = spring({frame: f - 2, fps, config: {damping: 16, stiffness: 200}});
+	const draw = p(f, 6, 18);
+	const label = p(f, 10, 18);
+	const press = f >= 24 && f < 30 ? 1 - 0.04 * Math.sin((Math.PI * (f - 24)) / 6) : 1;
+	const fill = interpolate(f, [26, 34], [0, 1], {...clamp, easing: (x) => 1 - Math.pow(1 - x, 3)});
+	const ring = p(f, 26, 42);
+	const swing = f >= 30 && f < 50 ? 16 * Math.sin((f - 30) * 1.0) * (1 - (f - 30) / 20) : 0;
+	const sub = p(f, 32, 42);
+	const breathe = f > 34 ? 0.5 + 0.5 * Math.sin((f - 34) / 4) : 0;
+	const push = interpolate(f, [0, 60], [1, 1.03], clamp);
+	const black = Math.max(1 - p(f, 0, 4), p(f, 52, 60));
 
 	const BW = 620;
 	const BH = 112;
@@ -197,10 +191,10 @@ export const MidSubscribe: React.FC<MidSubscribeProps> = ({remaining = 0}) => {
 			<AbsoluteFill style={{background: 'radial-gradient(ellipse at center, rgba(0,0,0,0) 50%, rgba(0,0,0,0.75) 100%)'}} />
 			<AbsoluteFill style={{backgroundColor: '#000', opacity: black}} />
 			{/* Мягкий звук: шорох появления и звонок колокольчика на «нажатии» (звук глав в film.sh выравнивается отдельно). */}
-			<Sequence from={10} layout="none">
+			<Sequence from={1} layout="none">
 				<Audio src={staticFile('sfx/swish.wav')} volume={0.25} />
 			</Sequence>
-			<Sequence from={68} layout="none">
+			<Sequence from={26} layout="none">
 				<Audio src={staticFile('sfx/ding.wav')} volume={0.45} />
 			</Sequence>
 		</AbsoluteFill>
