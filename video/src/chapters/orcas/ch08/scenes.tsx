@@ -170,38 +170,70 @@ export const Scene03: React.FC<P> = ({tz}) => {
 };
 
 // ─── Сцена 04 — Осталось менее 75 (80–110) ────────────────────────
-const N = 73;
-const FADING = [7, 19, 33, 48, 61];
+/** Южные резиденты по переписям Center for Whale Research: пик 98 (1995) → 76 (1 июля 2026). */
+const PEAK = 98;
+const NOW = 76;
+const COLS = 14;
+// Какие значки «гаснут» (22 из 98): равномерно по сетке, детерминированно.
+const LOST = new Set(Array.from({length: PEAK - NOW}, (_, k) => Math.round(((k + 0.5) * PEAK) / (PEAK - NOW)) % PEAK));
+const ORCA_D =
+	'M1000,10 C995,-20 960,-50 900,-70 C800,-98 680,-108 570,-106 C548,-170 528,-250 505,-290 C494,-230 478,-160 455,-102 C340,-80 220,-48 112,-14 C84,-12 62,-32 34,-72 C24,-86 8,-90 0,-86 C18,-50 38,-22 56,0 C38,22 18,50 0,86 C8,90 24,86 34,72 C62,32 84,12 112,14 C220,44 360,82 520,90 C700,96 860,80 950,50 C985,38 1000,25 1000,10 Z';
+const BELLY_D = 'M990,30 C940,60 840,80 700,84 C600,86 520,78 470,70 C560,96 720,100 860,82 C930,72 975,52 990,30 Z';
+
 export const Scene04: React.FC<P> = ({tz}) => {
 	const t = useT(tz);
-	const enter = p(t, 86, 87, ease.outCubic);
-	const count = Math.min(N, Math.floor(p(t, 81, 84) * N + 0.0001));
+	const appear = p(t, 80.8, 82.8);
+	const fall = p(t, 83.2, 85, ease.inOutCubic);
+	const shown = Math.floor(appear * PEAK + 0.0001);
+	const count = t < 83.2 ? shown : Math.round(mix(PEAK, NOW, fall));
 	const styles: Record<string, ElStyle> = {
 		bg: fade(t, 80, 80.6),
-		population: {transform: `translateY(${wave(t, 4, 4)}px)`},
-		// Счётчик 0→73, на «менее 75» — полный заголовок.
-		title: t < 84 ? {opacity: p(t, 81, 81.3), text: String(count)} : {opacity: 1, transform: `scale(${mix(1.06, 1, p(t, 84, 84.6, ease.outCubic))})`, origin: [960, 135]},
-		bus: {opacity: p(t, 86, 86.3), transform: `translateX(${-900 * (1 - enter)}px) translateY(${t > 87 ? wave(t, 0.9, 2) : 0}px)`},
-		'label-bus': {opacity: p(t, 86.6, 87.4), transform: `translateY(${mix(10, 0, p(t, 86.6, 87.4, ease.outCubic))}px)`},
+		population: HIDE,
+		bus: HIDE,
+		title: HIDE,
+		'label-bus': HIDE,
+		'label-causes': HIDE,
 		'cause-salmon': {transform: `scale(${p(t, 87.4, 88.0, ease.outBack(1.6))})`, origin: [1480, 820]},
 		'cause-noise': {transform: `scale(${p(t, 88.4, 89.0, ease.outBack(1.6))})`, origin: [1700, 820]},
-		'label-causes': HIDE,
 	};
-	for (let i = 1; i <= N; i++) {
-		const t0 = 81 + (i - 1) * 0.04;
-		const dim = FADING.includes(i) ? mix(1, 0.3, p(t, 90, 110, ease.inOutSine)) : 1;
-		styles[`#population > g:nth-of-type(${i})`] = {opacity: p(t, t0, t0 + 0.25) * dim};
-	}
 	for (let k = 1; k <= 3; k++) {
 		styles[`#cause-noise path:nth-of-type(${k})`] = {opacity: 0.45 + 0.55 * Math.max(0, Math.sin(2 * Math.PI * ((t - 89) / 1.2 - k * 0.18)))};
 	}
+	const icons = [];
+	for (let i = 0; i < PEAK; i++) {
+		const col = i % COLS;
+		const row = Math.floor(i / COLS);
+		const x = 205 + col * 112;
+		const y = 300 + row * 64;
+		const on = p(t, 80.8 + i * 0.02, 81.05 + i * 0.02);
+		const lost = LOST.has(i) ? fall : 0;
+		icons.push(
+			<g key={i} transform={`translate(${x},${y + wave(t, 3 + (i % 5) * 0.3, 3, i * 0.07)}) scale(0.075)`} opacity={on * mix(1, 0.18, lost)}>
+				<path d={ORCA_D} fill={lost > 0.5 ? '#3d4a55' : '#101215'} />
+				<path d={BELLY_D} fill="#f2f4f5" opacity={1 - lost} />
+			</g>,
+		);
+	}
+	const year = t < 83.6 ? '1995' : '2026';
 	return (
 		<SvgScene
 			dir={`${DIR}/scene-04_last-75`}
 			layers={['00_background', '10_population', '20_bus', '30_causes', '90_labels']}
 			camera={(tt) => ({scale: 1.01 + 0.03 * p(tz(tt), 80, 100), focus: [960, 560]})}
 			animate={() => styles}
-		/>
+		>
+			<svg width={1920} height={1080} viewBox="0 0 1920 1080" style={{position: 'absolute', inset: 0}}>
+				<rect x={150} y={250} width={1620} height={500} rx={24} fill="#3a8fbf" opacity={0.45 * p(t, 80.4, 81)} />
+				{icons}
+				<g opacity={p(t, 80.8, 81.2)} fontFamily="Manrope, sans-serif" textAnchor="middle">
+					<text x={960} y={140} fontSize={44} fontWeight={800} fill="#cfe3f1">Южные резиденты</text>
+					<text x={960} y={222} fontSize={76} fontWeight={900} fill={t < 83.2 ? '#ffffff' : '#ffb547'}>{`${year}: ${count}`}</text>
+				</g>
+				<text x={960} y={810} fontFamily="Manrope, sans-serif" fontSize={26} fontWeight={700} fill="#9fc3dc" textAnchor="middle" opacity={p(t, 85, 85.8)}>
+					пик — 98 косаток (1995) · перепись 1 июля 2026 — 76
+				</text>
+			</svg>
+		</SvgScene>
 	);
 };
 
