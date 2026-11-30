@@ -198,7 +198,17 @@ export const SceneScars: React.FC<P> = ({tz}) => {
 	const CM = 10;
 	return (
 		<AbsoluteFill style={{overflow: 'hidden', background: 'radial-gradient(ellipse at 50% 40%, #0d2d44 0%, #061b2c 55%, #020a14 100%)'}}>
-			<svg width={1920} height={1080} style={{position: 'absolute', inset: 0, transform: `scale(${1.02 + 0.03 * p(t, 0, 16)})`}}>
+			<svg
+				width={1920}
+				height={1080}
+				style={{
+					position: 'absolute',
+					inset: 0,
+					// крупный план обычного шрама, на «блюдце» — отъезд к обоим шрамам
+					transform: `translate(${400 * (1 - p(t, 2.6, 3.6, ease.inOutCubic))}px, ${40 * (1 - p(t, 2.6, 3.6, ease.inOutCubic))}px) scale(${mix(2.3 + 0.15 * p(t, 0, 2.8), 1, p(t, 2.6, 3.6, ease.inOutCubic)) * (1.02 + 0.03 * p(t, 0, 16))})`,
+					transformOrigin: '560px 500px',
+				}}
+			>
 				{/* фаза 1–2: два шрама и линейка */}
 				<g opacity={1 - phase3}>
 					<g opacity={1 - 0.7 * naive}>
