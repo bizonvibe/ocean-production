@@ -61,7 +61,10 @@ const Fish: React.FC<{t: number; color?: string; eye?: number; line?: (i: number
 			<path d="M-80,-92 C-40,-150 40,-150 70,-108 Z" fill={color} opacity={0.9} />
 			<path d="M-60,80 C-30,130 20,128 40,96 Z" fill={color} opacity={0.9} />
 			<path d={FISH_BODY} fill={color} />
-			<path d="M215,30 C250,52 290,40 306,6" fill="none" stroke="#0b1a26" strokeWidth={5} />
+			<path d="M200,48 L308,4" fill="none" stroke="#0b1a26" strokeWidth={5} strokeLinecap="round" />
+			{[0, 1, 2, 3].map((k) => (
+				<path key={k} d={`M${218 + k * 22},${41 - k * 9} l4,-14 l5,12`} fill="#dfe9ef" opacity={0.85} />
+			))}
 			{/* боковая линия: ряд невромастов от жабр до хвоста */}
 			{Array.from({length: 18}, (_, i) => {
 				const x = 150 - i * 25;
@@ -183,10 +186,10 @@ const CardIcon: React.FC<{kind: string; t: number}> = ({kind, t}) => {
 };
 export const SceneCatalog: React.FC<P> = ({tz}) => {
 	const t = useT(tz);
-	const draw = p(t, 0.6, 4.2, ease.inOutCubic);
+	const draw = p(t, 2.0, 4.6, ease.inOutCubic);
 	const year = Math.round(mix(1872, 2026, draw));
 	const pulse = p(t, 4.8, 6);
-	const sweep = p(t, 7.5, 11.5, ease.inOutSine);
+	const sweep = p(t, 6.4, 10, ease.inOutSine);
 	const beamX = mix(-200, 2100, sweep);
 	return (
 		<AbsoluteFill style={{overflow: 'hidden', background: 'radial-gradient(ellipse at 50% 40%, #0d2d44 0%, #061b2c 55%, #020a14 100%)'}}>
@@ -227,7 +230,7 @@ export const SceneCatalog: React.FC<P> = ({tz}) => {
 					<Txt x={300} y={920} o={1} size={34} display color="#9fc3dc">
 						1872
 					</Txt>
-					<Txt x={mix(300, 1620, draw)} y={815} o={p(t, 0.8, 1.2)} size={44} display>
+					<Txt x={mix(300, 1620, draw)} y={815} o={p(t, 2.0, 2.4)} size={44} display>
 						{year}
 					</Txt>
 				</g>
@@ -240,15 +243,18 @@ export const SceneCatalog: React.FC<P> = ({tz}) => {
 	);
 };
 
-// ─── Сцена 2 — органы чувств: глаз ловит фотоны, боковая линия — колебания (0–16) ──
+// ─── Сцена 2 — органы чувств: глаз ловит фотоны, боковая линия — колебания (0–18) ──
 const FX = 860;
 const FY = 560;
 const FS = 1.4;
 const EYE = {x: FX + 220 * FS, y: FY - 30 * FS};
 export const SceneSenses: React.FC<P> = ({tz}) => {
-	const t = useT(tz);
+	// 0–2: общий план рыбы и наезд на глаз; дальше прежняя шкала со сдвигом на 2 с
+	const raw = useT(tz);
+	const t = raw - 2;
+	const zin = p(raw, 0.2, 2, ease.inOutCubic);
 	const zoomOut = p(t, 5, 7.2, ease.inOutCubic);
-	const z = mix(1.9 + 0.12 * p(t, 0, 5), 1, zoomOut) * (1 + 0.04 * p(t, 7, 16));
+	const z = mix(1.02, mix(1.9 + 0.12 * p(t, 0, 5), 1, zoomOut), zin) * (1 + 0.04 * p(t, 7, 16));
 	// фотоны: по одному летят в глаз
 	const photons = Array.from({length: 6}, (_, k) => {
 		const t0 = 0.6 + k * 0.7;
@@ -383,15 +389,16 @@ type Critter = {x: number; y: number; kind: 'fish' | 'squid' | 'jelly'; s: numbe
 const CRITTERS: Critter[] = Array.from({length: 18}, (_, i) => {
 	const ang = rand(i + 1200) * Math.PI * 2;
 	const d = 260 + rand(i + 1210) * 520;
-	return {x: 960 + Math.cos(ang) * d * 1.5, y: 600 + Math.sin(ang) * d * 0.75, kind: i % 5 === 0 ? 'squid' : i % 3 === 0 ? 'jelly' : 'fish', s: 0.08 + rand(i + 1220) * 0.07};
+	return {x: 960 + Math.cos(ang) * d * 1.5, y: 600 + Math.sin(ang) * d * 0.75, kind: i % 5 === 0 ? 'squid' : i % 3 === 0 ? 'jelly' : 'fish', s: 0.13 + rand(i + 1220) * 0.1};
 });
 export const SceneFlee: React.FC<P> = ({tz}) => {
 	const t = useT(tz);
-	const fall = p(t, 0.5, 8, ease.inOutSine);
+	const fall = p(t, 0.5, 10, ease.inOutSine);
 	const sx = 960;
 	const sy = mix(-80, 420, fall);
-	const pr = (t - 1) * 230; // фронт звука
-	const giant = p(t, 11, 15, ease.inOutSine);
+	const pr = (t - 1) * 160; // фронт звука
+	const giantIn = p(t, 7, 9, ease.inOutSine);
+	const giantOut = p(t, 11.6, 14.2, ease.inOutSine);
 	return (
 		<AbsoluteFill style={{overflow: 'hidden', background: 'radial-gradient(ellipse at 50% 50%, #072036 0%, #03111f 55%, #010307 100%)'}}>
 			<Snow t={t} o={0.35} seed={1500} />
@@ -400,13 +407,13 @@ export const SceneFlee: React.FC<P> = ({tz}) => {
 				{/* обитатели: спокойно дрейфуют, пока до них не дойдёт шум, потом уходят прочь и тают */}
 				{CRITTERS.map((c, i) => {
 					const dist = Math.hypot(c.x - sx, c.y - sy);
-					const reach = pr > dist ? (pr - dist) / 230 : 0; // секунд с момента, как услышал
-					const go = p(reach, 0.15, 2.4, ease.inCubic);
+					const reach = pr > dist ? (pr - dist) / 160 : 0; // секунд с момента, как услышал
+					const go = p(reach, 0.2, 3.6, ease.inCubic);
 					const ang = Math.atan2(c.y - sy, c.x - sx);
 					const x = c.x + Math.cos(ang) * 520 * go + wave(t, 5 + rand(i) * 3, 12, rand(i + 5));
 					const y = c.y + Math.sin(ang) * 520 * go + wave(t, 4 + rand(i + 2) * 3, 8, rand(i + 9));
 					const facing = Math.cos(ang) >= 0 ? 1 : -1;
-					const o = (0.75 - 0.75 * p(reach, 0.6, 2.4)) * p(t, 0, 0.8);
+					const o = (0.8 - 0.8 * p(reach, 1, 3.6)) * p(t, 0, 0.8);
 					return (
 						<g key={i} opacity={o} transform={`translate(${x} ${y}) scale(${c.s * facing * (c.kind === 'fish' ? 1 : -1)} ${c.s})`}>
 							{c.kind === 'fish' ? (
@@ -425,15 +432,15 @@ export const SceneFlee: React.FC<P> = ({tz}) => {
 				})}
 				{/* фронт шума */}
 				{[0, 0.5, 1].map((d) => {
-					const r = pr - d * 230;
+					const r = pr - d * 160;
 					return r > 0 && r < 1500 ? <circle key={d} cx={sx} cy={sy} r={r} fill="none" stroke={CORAL} strokeWidth={3} opacity={0.5 * (1 - r / 1500)} /> : null;
 				})}
-				{/* гигант на краю света растворяется во тьме */}
-				<g opacity={0.55 * Math.sin(Math.PI * giant)} transform={`translate(${mix(1420, 1760, giant)} ${mix(880, 960, giant)}) scale(${-0.5} 0.5)`}>
-					<Squid t={t} color="#2a4a60" />
+				{/* гигант на краю света: появляется на «гигантов», растворяется во тьме */}
+				<g opacity={0.8 * giantIn * (1 - giantOut)} transform={`translate(${mix(560, 260, p(t, 7, 15.5, ease.inOutSine))} ${760 + wave(t, 5, 12)}) scale(0.5)`}>
+					<Squid t={t} color="#3d6a86" />
 				</g>
 				{/* аппарат с прожекторами */}
-				<g transform={`translate(${sx} ${sy}) scale(0.32)`}>
+				<g transform={`translate(${sx} ${sy}) rotate(${wave(t, 5, 9) * p(t, 8, 10)}) scale(0.32)`}>
 					<Sub t={t} lights={1} spin={1} bubbles={1} />
 				</g>
 			</svg>
