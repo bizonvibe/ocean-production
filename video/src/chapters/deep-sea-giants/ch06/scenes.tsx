@@ -61,13 +61,13 @@ const Helix: React.FC<{len: number; amp: number; turn: number; o?: number; draw?
 };
 
 // ─── Сцена 1 — след невидимки: клетки, слизь, ДНК оседают в воде (0–20) ──────
-const TRAIL = Array.from({length: 90}, (_, i) => ({s: rand(i + 40), dy: (rand(i + 70) - 0.5) * 160, r: 2 + rand(i + 90) * 4, d: rand(i + 110)}));
+const TRAIL = Array.from({length: 90}, (_, i) => ({s: rand(i + 40), dy: (rand(i + 70) - 0.5) * 160, r: 3 + rand(i + 90) * 6, d: rand(i + 110)}));
 const CELLS = Array.from({length: 14}, (_, i) => ({x: 180 + rand(i + 200) * 1560, y: 160 + rand(i + 220) * 760, r: 26 + rand(i + 240) * 34, k: i % 3}));
 export const SceneTrace: React.FC<P> = ({tz}) => {
 	const t = useT(tz);
 	// фаза 1: силуэт кальмара проходит справа налево и растворяется, за ним — светящийся след
 	const pass = p(t, 0, 6.5, ease.inOutSine);
-	const sx = mix(1350, -300, pass);
+	const sx = mix(1250, -900, pass);
 	const ghost = 0.8 * p(t, 0, 0.6) * (1 - p(t, 3.2, 5.6, ease.inOutSine));
 	const trail = p(t, 0.5, 5);
 	// фаза 2: наезд в облако следа — клетки, слизь, комочки
@@ -82,16 +82,16 @@ export const SceneTrace: React.FC<P> = ({tz}) => {
 		<AbsoluteFill style={{overflow: 'hidden', background: BG}}>
 			<Snow t={t} o={0.35} />
 			{/* фаза 1 */}
-			<svg width={1920} height={1080} style={{position: 'absolute', inset: 0, opacity: 1 - zoomIn, transform: `scale(${1.02 + 0.04 * p(t, 0, 7) + 1.5 * zoomIn})`, transformOrigin: '50% 55%'}}>
+			<svg width={1920} height={1080} style={{position: 'absolute', inset: 0, opacity: 1 - zoomIn, transform: `translate(${-60 * p(t, 0, 7)}px, 0) scale(${1.02 + 0.1 * p(t, 0, 7, ease.inOutSine) + 1.5 * zoomIn})`, transformOrigin: '50% 55%'}}>
 				{TRAIL.map((q, i) => {
 					const born = q.s; // доля пути, где частица отделилась
 					if (pass < born * 0.85) return null;
 					const age = t - born * 5.5;
-					const x = mix(1350, -300, born * 0.9) + 380 + wave(t, 6 + q.d * 4, 14, q.d);
+					const x = mix(1250, -900, born * 0.9) + 560 + wave(t, 6 + q.d * 4, 14, q.d);
 					const y = 560 + q.dy + age * (6 + q.d * 8);
 					return <circle key={i} cx={x} cy={y} r={q.r} fill={i % 5 === 0 ? CORAL : TURQ} opacity={trail * (0.35 + 0.5 * q.d) * (0.7 + 0.3 * Math.sin(t * 2 + i))} />;
 				})}
-				<g transform={`translate(${sx} ${560 + wave(t, 5, 16)}) scale(0.95)`} opacity={ghost}>
+				<g transform={`translate(${sx} ${540 + wave(t, 5, 16)}) rotate(${wave(t, 6, 3)}) scale(1.35)`} opacity={ghost}>
 					<Squid t={t} color="#8fb6cf" />
 				</g>
 			</svg>
