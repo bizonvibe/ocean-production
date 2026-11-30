@@ -41,7 +41,7 @@ export const deepSeaGiantsCh05 = buildChapter({
 	],
 	plans: ({at, END}) => {
 		const b = {
-			void: at('ботипилогиале') - 0.4,
+			void: at('устройстве') - 0.3,
 			empty: at('пустыня') - 0.3,
 			reef: at('если') - 0.3,
 			red: at('многие') - 0.3,
@@ -53,7 +53,8 @@ export const deepSeaGiantsCh05 = buildChapter({
 			glass: at('коэффициент') - 0.3,
 			photo: at('заметными') - 0.3,
 			glass2: at('кальмар') - 0.3,
-			search: at('найти') - 0.3,
+			hunt: at('найти') - 0.3,
+			search: at('пространстве') - 0.3,
 		};
 		return [
 			{start: 0, stock: {src: 'ии-солнечный-свет-угасает-с-глубиной.jpg', credit: AI, opts: {zoom: [1.02, 1.16], panX: 0, origin: 'center 30%'}}},
@@ -61,7 +62,7 @@ export const deepSeaGiantsCh05 = buildChapter({
 				start: b.void,
 				xIn: 15,
 				scene: S.SceneVoid,
-				anchors: [[b.void, 0], [at('1'), 1.4], [at('километров'), 4.2], [at('стен'), 7], [at('потолка'), 8.6], [at('дна'), 10], [at('бескрайняя'), 11.5], [b.empty, 13.5]],
+				anchors: [[b.void, 0], [at('ботипилогиале'), 1.2], [at('1'), 2], [at('километров'), 4.2], [at('стен'), 7], [at('потолка'), 8.6], [at('дна'), 10], [at('бескрайняя'), 11.5], [b.empty, 13.5]],
 			},
 			// пустая синяя толща: вдали едва заметный стеклянный кальмар (титр сверху срезан кадрированием)
 			{start: b.empty, xIn: 15, stock: {src: GLASS, credit: GLASS_CREDIT, opts: {startFromSeconds: 0, zoom: [1.18, 1.24], panX: 0, origin: 'center 100%'}}},
@@ -79,9 +80,11 @@ export const deepSeaGiantsCh05 = buildChapter({
 			{start: b.tissue, xIn: 12, stock: {src: 'ии-прозрачные-ткани-стеклянного-кальмара.jpg', credit: AI, opts: {zoom: [1.02, 1.14], panX: -20}}},
 			{start: b.glass, xIn: 12, scene: S.SceneGlass, anchors: [[b.glass, 0.5], [at('коэффициенту'), 4.5], [at('воды', 2), 7.5], [b.photo, 8.4]]},
 			// фото NOAA: видны только глаза и вертикальная пищеварительная железа; логотип в углу срезан
-			{start: b.photo, xIn: 12, stock: {src: 'стеклянный-кальмар-наблюдение.jpg', credit: 'NOAA Ocean Exploration, Seascape Alaska, Public domain', opts: {zoom: [1.3, 1.4], panX: 0, origin: '55% 45%'}}},
-			{start: b.glass2, xIn: 12, scene: S.SceneGlass, anchors: [[b.glass2, 10], [at('вертикально'), 12.6], [at('меньше'), 15], [b.search, 16.6]]},
-			{start: b.search, xIn: 15, scene: S.SceneSearch, anchors: [[b.search, 0], [at('фонаря'), 6], [at('вероятностью'), 10.5], [END, 13]]},
+			{start: b.photo, xIn: 12, stock: {src: 'стеклянный-кальмар-наблюдение.jpg', credit: 'NOAA Ocean Exploration, Seascape Alaska, Public domain', opts: {zoom: [1.45, 1.55], panX: 0, origin: '40% 35%'}}},
+			{start: b.glass2, xIn: 12, scene: S.SceneGlass, anchors: [[b.glass2, 10], [at('вертикально'), 12.6], [at('меньше'), 15], [b.hunt, 16.6]]},
+			// крошечный кальмар в огромной синей толще
+			{start: b.hunt, xIn: 15, stock: {src: RED, credit: RED_CREDIT, opts: {startFromSeconds: 27, zoom: [1.0, 1.06], panX: 0}}},
+			{start: b.search, xIn: 15, scene: S.SceneSearch, anchors: [[b.search, 0], [at('фонаря'), 4.5], [at('вероятностью'), 10.5], [END, 13]]},
 		];
 	},
 	extraSfx: ({at}) => [

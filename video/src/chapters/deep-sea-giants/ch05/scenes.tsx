@@ -135,7 +135,7 @@ export const SceneVoid: React.FC<P> = ({tz}) => {
 						.map((k) => ({k, z: FACES[k].reduce((acc, i) => acc + P3[i][2], 0)}))
 						.sort((x, y) => y.z - x.z)
 						.map(({k}) => (
-							<polygon key={k} points={poly(FACES[k])} fill={fill[k]} fillOpacity={0.55 * faceOp[k]} stroke={TURQ} strokeWidth={3} strokeOpacity={0.9 * faceOp[k]} strokeLinejoin="round" />
+							<polygon key={k} points={poly(FACES[k])} fill={fill[k]} fillOpacity={0.8 * faceOp[k]} stroke={TURQ} strokeWidth={3} strokeOpacity={0.9 * faceOp[k]} strokeLinejoin="round" />
 						))}
 				</g>
 				{/* бескрайняя пустота: полёт сквозь частицы во все стороны */}
@@ -183,7 +183,7 @@ export const SceneReef: React.FC<P> = ({tz}) => {
 	const f2y = 520 + wave(t, 4, 14);
 	return (
 		<AbsoluteFill style={{overflow: 'hidden', backgroundColor: '#021120'}}>
-			<svg width={1920} height={1080} style={{position: 'absolute', inset: 0}}>
+			<svg width={1920} height={1080} style={{position: 'absolute', inset: 0, transform: `scale(${1 + 0.08 * p(t, 8, 14, ease.inOutSine)})`}}>
 				<defs>
 					<linearGradient id="dsg5-reef-bg" x1="0" y1="0" x2="1" y2="0">
 						<stop offset="0" stopColor="#1b7da0" />
@@ -225,6 +225,12 @@ export const SceneReef: React.FC<P> = ({tz}) => {
 						<g opacity={ghost}>
 							<Fish t={t} color="#bfe9ff" stroke="#bfe9ff" fillO={0.08} />
 						</g>
+					</g>
+					{/* хищник проплывает мимо: укрыться негде */}
+					<g transform={`translate(${1920 + mix(2400, 300, p(t, 6.8, 12.5, ease.inOutSine))} ${330 + wave(t, 5, 20)}) scale(2.6)`} opacity={0.75 * p(t, 6.8, 7.6) * (1 - p(t, 11.8, 12.5))}>
+						<path d={`M-160,0 C-120,-40 0,-60 120,-30 L170,${-60 + wave(t, 1.2, 8)} L150,0 L170,${60 + wave(t, 1.2, 8)} L120,30 C0,60 -120,40 -160,0 Z`} fill="#06182a" />
+						<path d="M-20,-44 L20,-100 L40,-46 Z" fill="#06182a" />
+						<circle cx={-120} cy={-6} r={4} fill="#9fe8ff" opacity={0.8} />
 					</g>
 					{/* «нигде не спрятаться»: круги поиска вокруг рыбы */}
 					{[0, 1].map((k) => {
@@ -450,7 +456,7 @@ export const SceneGlass: React.FC<P> = ({tz}) => {
 						<Txt x={70} y={-80} o={1} size={44}>
 							n
 						</Txt>
-						<Txt x={460} y={-14} o={match} size={56} anchor="start" color={TURQ}>
+						<Txt x={200} y={-12} o={match} size={56} color={TURQ}>
 							=
 						</Txt>
 					</g>
