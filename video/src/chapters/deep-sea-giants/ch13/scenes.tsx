@@ -197,8 +197,8 @@ const HAWAII: [number, number, number][] = [
 export const SceneMap: React.FC<P> = ({tz}) => {
 	const t = useT(tz);
 	const grid = p(t, 0, 2.2, ease.outCubic);
-	const coast = p(t, 0.4, 3.2, ease.inOutCubic);
-	const land = p(t, 1.6, 3.2);
+	const coast = p(t, 0, 2.4, ease.outCubic);
+	const land = p(t, 0.6, 2.4);
 	const hawaii = p(t, 2.8, 3.6, ease.outBack(1.4));
 	const zone = p(t, 4.2, 6.4, ease.inOutCubic);
 	const zoneFill = p(t, 5.4, 7);
@@ -368,7 +368,7 @@ export const SceneNodule: React.FC<P> = ({tz}) => {
 // ─── Сцена 3 — коллектор рядом с автобусом, сбор конкреций, шлейф у дна (0–26) ──
 const MPX = 60; // px на метр
 const GROUND = 880;
-const NODS = Array.from({length: 90}, (_, i) => ({x: -400 + i * 32 + rand(i + 800) * 18, r: 6 + rand(i + 900) * 9}));
+const NODS = Array.from({length: 80}, (_, i) => ({x: -400 + i * 36 + rand(i + 800) * 20, r: 10 + rand(i + 900) * 9}));
 const CRITTERS = [
 	{x: 1380, kind: 0},
 	{x: 1620, kind: 1},
@@ -396,8 +396,8 @@ export const SceneCollector: React.FC<P> = ({tz}) => {
 			<svg width={1920} height={1080} style={{position: 'absolute', inset: 0}}>
 				<g transform={`translate(${camX + wave(t, 9, 6)} 0)`}>
 					{/* грунт */}
-					<rect x={-600} y={GROUND} width={3200} height={260} fill="#4d4434" />
-					<rect x={-600} y={GROUND} width={3200} height={8} fill="#7a6a50" />
+					<rect x={-600} y={GROUND} width={3200} height={260} fill="#6b5d45" />
+					<rect x={-600} y={GROUND} width={3200} height={8} fill="#9a8664" />
 					{/* след коллектора: голый перепаханный грунт */}
 					{land >= 1 && <rect x={cx + 10} y={GROUND - 2} width={Math.max(0, startFront - cx)} height={16} fill="#2e2820" opacity={0.9} />}
 					{/* конкреции на грунте; под головкой исчезают и уходят вверх по шлангу */}
@@ -407,7 +407,7 @@ export const SceneCollector: React.FC<P> = ({tz}) => {
 						if (since >= 1) return null;
 						const x = mix(n.x, cx + 50, since);
 						const y = mix(GROUND - n.r * 0.6, GROUND - 120, since);
-						return <ellipse key={i} cx={x} cy={y} rx={n.r} ry={n.r * 0.7} fill={NODULE} stroke="#4a443d" strokeWidth={1.5} opacity={1 - since} />;
+						return <ellipse key={i} cx={x} cy={y} rx={n.r} ry={n.r * 0.7} fill="#1a1612" stroke="#3c352d" strokeWidth={2} opacity={1 - since} />;
 					})}
 					{/* обитатели грунта: голотурия, губка на стебле, ксенофиофора */}
 					{CRITTERS.map((c, i) => {
