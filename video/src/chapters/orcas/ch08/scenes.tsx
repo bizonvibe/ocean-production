@@ -208,8 +208,8 @@ export const Scene04: React.FC<P> = ({tz}) => {
 		const on = p(t, 80.8 + i * 0.02, 81.05 + i * 0.02);
 		const lost = LOST.has(i) ? fall : 0;
 		icons.push(
-			<g key={i} transform={`translate(${x},${y + wave(t, 3 + (i % 5) * 0.3, 3, i * 0.07)}) scale(0.075)`} opacity={on * mix(1, 0.18, lost)}>
-				<path d={ORCA_D} fill={lost > 0.5 ? '#3d4a55' : '#101215'} />
+			<g key={i} transform={`translate(${x},${y + wave(t, 3 + (i % 5) * 0.3, 3, i * 0.07)}) scale(0.085)`} opacity={on * mix(1, 0.4, lost)}>
+				<path d={ORCA_D} fill={lost > 0.5 ? '#6f8494' : '#101215'} />
 				<path d={BELLY_D} fill="#f2f4f5" opacity={1 - lost} />
 			</g>,
 		);
@@ -229,7 +229,7 @@ export const Scene04: React.FC<P> = ({tz}) => {
 					<text x={960} y={140} fontSize={44} fontWeight={800} fill="#cfe3f1">Южные резиденты</text>
 					<text x={960} y={222} fontSize={76} fontWeight={900} fill={t < 83.2 ? '#ffffff' : '#ffb547'}>{`${year}: ${count}`}</text>
 				</g>
-				<text x={960} y={810} fontFamily="Manrope, sans-serif" fontSize={26} fontWeight={700} fill="#9fc3dc" textAnchor="middle" opacity={p(t, 85, 85.8)}>
+				<text x={960} y={810} fontFamily="Manrope, sans-serif" fontSize={30} fontWeight={700} fill="#9fc3dc" textAnchor="middle" opacity={p(t, 85, 85.8)}>
 					пик — 98 косаток (1995) · перепись 1 июля 2026 — 76
 				</text>
 			</svg>
