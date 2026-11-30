@@ -8,10 +8,14 @@
 #
 #   scripts/film.sh <имя-фильма> <prefix-файлов> <prefix-композиций> <число глав>
 #   scripts/film.sh sperm-whale-film sperm-whale SpermWhale 7
+#   CARD=Card-orcas-ch MID_AFTER=4 scripts/film.sh orcas-film orcas Orcas 8
+# Переменные: CARD — префикс композиций слайдов глав (по умолчанию Card-ch);
+#   MID_AFTER — после какой главы вставить «Подпишись» (Mid-Subscribe), пусто — без вставки.
 set -euo pipefail
 cd "$(dirname "$0")/.."
 NAME="${1:?имя}"; FILE="${2:?prefix файлов}"; COMP="${3:?prefix композиций}"; N="${4:?число глав}"
 INTRO_LUFS=-17
+CARD="${CARD:-Card-ch}"; MID_AFTER="${MID_AFTER:-}"
 T=out/film-tmp; rm -rf "$T"; mkdir -p "$T"
 CLOUD_SHELL=/opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell
 if [[ -z "${REMOTION_BROWSER:-}" && -x "$CLOUD_SHELL" ]]; then export REMOTION_BROWSER="$CLOUD_SHELL"; fi
@@ -33,10 +37,11 @@ deco() { # <composition> <id> <target LUFS>
 echo "Заставка, слайды, концовка…"
 deco Intro-KokoCrabs intro $INTRO_LUFS
 deco Outro-Subscribe outro $INTRO_LUFS
+if [[ -n "$MID_AFTER" ]]; then deco Mid-Subscribe mid $INTRO_LUFS; fi
 SEG=(intro)
 for i in $(seq -f "%02g" 1 "$N"); do
 	# Слайд главы — без звука: тишина ровно по длине картинки.
-	npx remotion render src/index.ts "Card-ch$i" "$T/card$i.mp4" --log=error --muted
+	npx remotion render src/index.ts "$CARD$i" "$T/card$i.mp4" --log=error --muted
 	ffmpeg -v error -y -i "$T/card$i.mp4" -map 0:v -c copy "$T/card$i.v.mp4"
 	cd_=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$T/card$i.v.mp4")
 	ffmpeg -v error -y -f lavfi -i "anullsrc=r=48000:cl=stereo" -t "$cd_" -c:a pcm_s16le "$T/card$i.wav"
@@ -45,6 +50,7 @@ for i in $(seq -f "%02g" 1 "$N"); do
 	ffmpeg -v error -y -i "$T/ch$i.wav" -ar 48000 -ac 2 -c:a pcm_s16le "$T/ch$i.n.wav" && mv "$T/ch$i.n.wav" "$T/ch$i.wav"
 	ffmpeg -v error -y -i "out/$FILE-ch$i.mp4" -map 0:v -c copy "$T/ch$i.v.mp4"
 	SEG+=("card$i" "ch$i")
+	if [[ -n "$MID_AFTER" && "$((10#$i))" == "$MID_AFTER" ]]; then SEG+=(mid); fi
 done
 SEG+=(outro)
 

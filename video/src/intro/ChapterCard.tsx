@@ -22,9 +22,22 @@ export const CHAPTER_CARDS: CardProps[] = [
 	{n: 7, title: 'Застывшие монолиты и двигатель планеты', subtitle: 'Сон, оборона от косаток и роль кашалотов в жизни океана'},
 ];
 
+/** Слайды глав фильма «Загадка косаток» — 2 с (60 кадров), без звука. */
+export const ORCA_CARDS: CardProps[] = [
+	{n: 1, title: 'Парадокс цифры ноль', subtitle: 'Почему суперхищник не трогает человека'},
+	{n: 2, title: 'Механика идеального убийцы', subtitle: 'От синих китов до «хирургии» белых акул'},
+	{n: 3, title: 'Калорийный расчёт', subtitle: 'Почему мы невыгодная добыча'},
+	{n: 4, title: 'Законы матриархата', subtitle: 'Культура, диалекты и запретная еда'},
+	{n: 5, title: 'Акустический пришелец', subtitle: 'Как сонар косатки «слышит» человека'},
+	{n: 6, title: 'Мозг суперхищника', subtitle: 'Самоконтроль и трагедия Тиликума'},
+	{n: 7, title: 'Таран яхт в Гибралтаре', subtitle: 'Агрессия без единой жертвы'},
+	{n: 8, title: 'Историческая память', subtitle: 'Последние южные резиденты и великое благородство'},
+];
+
 export const ChapterCard: React.FC<CardProps> = ({n, title, subtitle}) => {
-	const f = useCurrentFrame();
-	const {fps, width, height} = useVideoConfig();
+	// Тайминги рассчитаны на 90 кадров; при другой длине слайда (например, 60) время масштабируется.
+	const {fps, width, height, durationInFrames} = useVideoConfig();
+	const f = (useCurrentFrame() * 90) / durationInFrames;
 	const head = spring({frame: f - 4, fps, config: {damping: 18, stiffness: 140}});
 	const ti = spring({frame: f - 9, fps, config: {damping: 16, stiffness: 120}});
 	const sub = p(f, 18, 30);

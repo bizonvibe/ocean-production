@@ -5,7 +5,7 @@ import {OutroSubscribe} from './intro/OutroSubscribe';
 import {MidSubscribe} from './intro/MidSubscribe';
 import {ChannelBanner} from './intro/ChannelBanner';
 import {Still} from 'remotion';
-import {CHAPTER_CARDS, ChapterCard} from './intro/ChapterCard';
+import {CHAPTER_CARDS, ChapterCard, ORCA_CARDS} from './intro/ChapterCard';
 import {chapterDuration, checkChapter} from './chapter/timing';
 import type {ChapterConfig} from './chapter/types';
 import {exampleCh01} from './chapters/_example/ch01.config';
@@ -49,6 +49,9 @@ export const RemotionRoot: React.FC = () => (
 		{/* Слайды перед главами (3 с) */}
 		{CHAPTER_CARDS.map((c) => (
 			<Composition key={c.n} id={`Card-ch0${c.n}`} component={() => <ChapterCard {...c} />} durationInFrames={90} {...VIDEO} />
+		))}
+		{ORCA_CARDS.map((c) => (
+			<Composition key={`o${c.n}`} id={`Card-orcas-ch0${c.n}`} component={() => <ChapterCard {...c} />} durationInFrames={60} {...VIDEO} />
 		))}
 		{/* Шапка YouTube-канала 2560×1440 (Still) и вариант с разметкой безопасной зоны */}
 		<Still id="Banner-KokoCrabs" component={ChannelBanner} width={2560} height={1440} />
