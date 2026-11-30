@@ -13,7 +13,7 @@ import silences from './voice.silences.json';
  * (настоящих записей в материалах нет). Не взяты: охота на тюленя (CC BY-SA «без переработки»),
  * чавыча в банке (музейный препарат), фото двух резидентов 550 px (слишком мелкое).
  */
-const MUSIC = musicVolumeFor(-25.4); // «Atlantean Twilight»
+const MUSIC = musicVolumeFor(-10.9); // «Pulsar» — The Grey Room / Density & Time (выбран пользователем)
 const AI = 'AI-generated reconstruction (OpenAI ImageGen)';
 const VIDEO = 'южные-резидентные-косатки-пьюджет-саунд.mp4';
 const NOAA = 'Paul B. Hillman / NOAA Fisheries, Public domain (NMFS Permit #16163)';
@@ -83,7 +83,7 @@ export const orcasCh04 = buildChapter({
 			{src: 'sfx/orca-calls-b.wav', atMs: Math.round((s + 3.4) * 1000), durationSeconds: 2.8, volume: 0.5},
 		];
 	},
-	music: {src: `${BASE}/music/Atlantean Twilight.mp3`, volume: MUSIC, boostInPauses: false, once: true},
+	music: {src: `${BASE}/music/Pulsar - The Grey Room, Density & Time.mp3`, volume: MUSIC, boostInPauses: false, once: true},
 	accents: [],
 	stockTarget: 0.4,
 });
@@ -92,6 +92,6 @@ export const CREDITS_ORCAS_CH04 = [
 	'Southern Resident killer whales in Puget Sound — Paul B. Hillman / NOAA Fisheries, Public domain (NMFS ESA/MMPA Permit #16163)',
 	'AI-generated reconstructions (pod near a forested shore, chinook salmon school, seal on a rock with orcas) — OpenAI ImageGen',
 	'Orca calls in the «dialects» scene — synthesized imitation (Ocean Production)',
-	'Music: «Atlantean Twilight» — Kevin MacLeod (incompetech.com), CC BY 4.0',
+	'Music: «Pulsar» — The Grey Room / Density & Time',
 	'Voice: Google Gemini TTS (Orus)',
 ];

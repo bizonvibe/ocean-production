@@ -31,7 +31,7 @@
 - Southern Resident killer whales in Puget Sound: Paul B. Hillman / NOAA Fisheries, Public domain (NMFS ESA/MMPA Permit #16163)
 - ИИ-реконструкции (стая у лесистого берега, косяк чавычи, тюлень на скале с косатками): OpenAI ImageGen
 - Позывки косаток в сцене «Диалекты»: синтезированная имитация (Ocean Production)
-- Музыка «Atlantean Twilight»: Kevin MacLeod (incompetech.com), CC BY 4.0
+- Музыка «Pulsar»: The Grey Room / Density & Time (выбрана пользователем)
 
 ## Глава 5
 - Woman swims with killer whales in the wild (fragments): Fair Projects, Wikimedia Commons, CC BY 3.0
