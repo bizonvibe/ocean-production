@@ -56,6 +56,12 @@
 - ИИ-реконструкции (камера «Медуза», кальмар в дальнем красном свете, кольцо E-jelly, кальмар у синего кольца): OpenAI ImageGen
 - Музыка «Almost New», «Heart of Nowhere»: Kevin MacLeod (incompetech.com), CC BY 4.0
 
+## Глава 9
+- Спуск лендера с приманкой и подготовка приманки (фото): DEEP SEARCH 2019, BOEM, USGS, NOAA / NOAA Ocean Exploration, Public domain
+- ИИ-реконструкции (донная станция размером с контейнер, световые панели, станция в жёлобе, станция и неясные силуэты; камера «Медуза» из главы 8): OpenAI ImageGen
+- Музыка «Digital Bark», «Ossuary 5 - Rest»: Kevin MacLeod (incompetech.com), CC BY 4.0
+- Научные источники: UWA / Minderoo (рыба-слизень на 8 336 м, 2022); Frontiers in Marine Science 2022 (шлейф запаха приманки); Priede et al. 2006, Proc. R. Soc. B (акулы почти не встречаются глубже 3 км)
+
 ## Глава 10
 - Зуб мегалодона внутри полиметаллической конкреции (фото): Lucie Lautredou / IFREMER, Wikimedia Commons, CC BY 4.0 (повёрнуто, обрезано до 16:9)
 - Морской снег в толще воды (видео): NOAA Ocean Exploration / UAF / Oceaneering (Seascape Alaska 2019), Public domain
