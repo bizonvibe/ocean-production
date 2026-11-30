@@ -156,13 +156,13 @@ export const SceneSpeed: React.FC<P> = ({tz}) => {
 						</Txt>
 					</g>
 				</g>
-				{/* Фаза B: скорости в одном масштабе (1500 м/с = 1300 px) */}
+				{/* Фаза B: скорости в одном масштабе (1500 м/с = 1100 px) */}
 				<g opacity={p(t, 8.8, 9.4)} transform={`translate(0 ${wave(t, 6, 4)})`}>
 					{[
 						{y: 430, v: 340, c: '#bcd9ea', l: 'воздух'},
 						{y: 650, v: 1500, c: TURQ, l: 'вода'},
 					].map((b, i) => {
-						const w = (b.v / 1500) * 1300 * p(bars, i * 0.15, 0.7 + i * 0.3);
+						const w = (b.v / 1500) * 1100 * p(bars, i * 0.15, 0.7 + i * 0.3);
 						return (
 							<g key={b.l}>
 								<Txt x={290} y={b.y + 14} o={1} size={34} anchor="end" color="#cfe6f2">
@@ -178,9 +178,9 @@ export const SceneSpeed: React.FC<P> = ({tz}) => {
 					})}
 					{/* мерка: сколько «воздушных» полосок укладывается в «водную» */}
 					{[0, 1, 2, 3].map((k) => (
-						<rect key={k} x={320 + k * (340 / 1500) * 1300} y={760} width={(340 / 1500) * 1300 - 6} height={16} rx={6} fill="#bcd9ea" opacity={0.6 * p(t, 11.8 + k * 0.4, 12.2 + k * 0.4)} />
+						<rect key={k} x={320 + k * (340 / 1500) * 1100} y={760} width={(340 / 1500) * 1100 - 6} height={16} rx={6} fill="#bcd9ea" opacity={0.6 * p(t, 11.8 + k * 0.4, 12.2 + k * 0.4)} />
 					))}
-					<Txt x={320 + 4.41 * (340 / 1500) * 1300 + 30} y={782} o={p(t, 13.4, 14)} size={36} anchor="start" color={CORAL}>
+					<Txt x={320 + 4.41 * (340 / 1500) * 1100 + 30} y={782} o={p(t, 13.4, 14)} size={48} anchor="start" color={CORAL}>
 						×4,4
 					</Txt>
 				</g>
@@ -222,14 +222,14 @@ export const SceneSofar: React.FC<P> = ({tz}) => {
 	];
 	const reach = SRC + rays * 4200;
 	const rx = (k: number) => Array.from({length: 240}, (_, i) => SRC + i * 18).filter((x) => x <= reach);
-	const rcv = SRC + 4100;
+	const rcv = SRC + 2200;
 	const hit = p(t, 13.2, 13.8);
 	return (
 		<AbsoluteFill style={{overflow: 'hidden', background: 'linear-gradient(180deg, #0d3a5c 0%, #06223b 30%, #031426 70%, #01070f 100%)'}}>
 			<Snow t={t} n={70} o={0.3} />
 			<svg width={1920} height={1080} style={{position: 'absolute', inset: 0}}>
 				{/* поверхность */}
-				<path d={`M0,${SURF} ${Array.from({length: 49}, (_, i) => `L${i * 40},${SURF + wave(t + i * 0.3, 4, 4)}`).join(' ')}`} stroke="#9fd8f0" strokeWidth={3} fill="none" opacity={0.7} />
+				<path d={`M0,${SURF} ${Array.from({length: 49}, (_, i) => `L${i * 40},${SURF + wave(t + i * 0.3, 4, 4)}`).join(' ')}`} stroke="#9fd8f0" strokeWidth={3} fill="none" opacity={0.7 * (1 - out)} />
 				{/* профиль скорости звука */}
 				<g opacity={1 - p(t, 10.4, 11.4)}>
 					<line x1={60} x2={60} y1={SURF} y2={SURF + 5 * KM} stroke="#cfe6f2" strokeWidth={2} opacity={0.4} />
@@ -245,7 +245,7 @@ export const SceneSofar: React.FC<P> = ({tz}) => {
 					{/* дно */}
 					<path d={`M-3000,${SURF + 5 * KM} ${Array.from({length: 60}, (_, i) => `L${-3000 + i * 150},${SURF + 5 * KM - 30 * rand(i + 4)}`).join(' ')} L6000,1600 L-3000,1600 Z`} fill="#071a2a" />
 					{/* поверхность далеко за кадром при отъезде */}
-					<line x1={-3000} x2={6000} y1={SURF} y2={SURF} stroke="#9fd8f0" strokeWidth={3 / camS} opacity={0.5 * out} />
+					<line x1={-3000} x2={6000} y1={SURF} y2={SURF} stroke="#9fd8f0" strokeWidth={3 / camS} opacity={0.7 * out} />
 					{/* лучи внутри канала */}
 					{RAYS.map((r, k) => {
 						const xs = rx(k);
@@ -283,7 +283,7 @@ export const SceneSofar: React.FC<P> = ({tz}) => {
 					<g opacity={p(t, 11.5, 12.5)}>
 						<line x1={rcv} x2={rcv} y1={AX + 20} y2={SURF + 5 * KM} stroke="#9fb8c8" strokeWidth={4 / camS} />
 						<rect x={rcv - 14 / camS} y={AX - 30 / camS} width={28 / camS} height={60 / camS} rx={10 / camS} fill="#d6e6ef" />
-						<circle cx={rcv} cy={AX} r={(30 + 120 * hit) / camS} fill={TURQ} opacity={0.5 * hit * (0.7 + 0.3 * Math.sin(t * 7))} />
+						<circle cx={rcv} cy={AX} r={(16 + 50 * hit) / camS} fill={TURQ} opacity={0.5 * hit * (0.7 + 0.3 * Math.sin(t * 7))} />
 					</g>
 				</g>
 			</svg>
@@ -405,7 +405,7 @@ export const SceneMap: React.FC<P> = ({tz}) => {
 							/>
 						</g>
 						{/* треск айсберга у Антарктиды */}
-						<g transform={`translate(${lonX(-50)} ${latY(-58)})`} opacity={p(t, 12.8, 13.6)}>
+						<g transform={`translate(${lonX(-50)} ${latY(-54)})`} opacity={p(t, 12.8, 13.6)}>
 							<path d="M-40,10 L-30,-18 L-6,-26 L20,-20 L40,10 Z" fill={ICE} opacity={0.9} />
 							<path d="M2,-24 L-2,-10 L6,0 L0,10" stroke="#5a8aa8" strokeWidth={3} fill="none" pathLength={1} strokeDasharray={1} strokeDashoffset={1 - p(t, 13.4, 14.6)} />
 						</g>
@@ -444,7 +444,7 @@ const cmap = (v: number) => {
 
 /** Время сцены = реальное время: запись (10,3 с) стартует с плана в sAt (с). */
 export const BLOOP_REC_S = 10.34;
-export const BLOOP_SCENE_AT = 0.6;
+export const BLOOP_SCENE_AT = 4.0;
 
 export const SceneSpectro: React.FC<P> = ({tz}) => {
 	const t = useT(tz);
@@ -461,23 +461,26 @@ export const SceneSpectro: React.FC<P> = ({tz}) => {
 	const frameO = p(t, 0, 0.6, ease.outCubic);
 	const hx = X0 + Math.max(0, Math.min(1, play)) * W;
 	// «Блуп» — восходящая дуга около 3,1–3,7 с записи
-	const mark = p(play * BLOOP_REC_S, 3.0, 3.6) * (1 - p(t, 11.2, 12));
-	const camZ = 1 + 0.05 * p(t, 0, 12);
+	const mark = p(play * BLOOP_REC_S, 3.0, 3.6) * (1 - p(play, 1.02, 1.1));
+	// до записи: бледный «призрак» всей спектрограммы и мерцающая головка в начале
+	const ghostO = 0.42 * p(t, 0.3, 1.4) * (1 - p(play, 0.95, 1));
+	const camZ = 1 + 0.06 * p(t, 0, 16);
 	return (
 		<AbsoluteFill style={{overflow: 'hidden', background: BG}}>
 			<Snow t={t} n={40} o={0.22} />
 			<svg width={1920} height={1080} style={{position: 'absolute', inset: 0, transform: `scale(${camZ})`, transformOrigin: '960px 520px'}}>
 				<rect x={X0 - 6} y={Y0 - 6} width={W + 12} height={H + 12} rx={10} fill="#020a14" stroke={TURQ} strokeOpacity={0.3} strokeWidth={2} opacity={frameO} />
-				{BLOOP_SPEC.slice(0, shown).map((col, c) =>
+				{BLOOP_SPEC.map((col, c) =>
 					col.map((v, r) => {
 						const vv = Math.pow(v, 1.8);
-						return vv < 0.06 ? null : <rect key={`${c}-${r}`} x={X0 + c * cw} y={Y0 + H - (r + 1) * rh} width={cw + 0.6} height={rh + 0.6} fill={cmap(vv)} opacity={0.35 + 0.65 * vv} />;
+						const o = c < shown ? 0.35 + 0.65 * vv : ghostO * Math.min(1, 0.5 + 2 * vv);
+						return vv < 0.06 || o < 0.01 ? null : <rect key={`${c}-${r}`} x={X0 + c * cw} y={Y0 + H - (r + 1) * rh} width={cw + 0.6} height={rh + 0.6} fill={cmap(c < shown ? vv : Math.max(0.5, vv))} opacity={o} />;
 					}),
 				)}
 				{/* бегущая головка воспроизведения */}
-				{play > 0 && play < 1 ? (
+				{play < 1 ? (
 					<g>
-						<line x1={hx} x2={hx} y1={Y0 - 20} y2={Y0 + H + 20} stroke="#e9fffb" strokeWidth={3} opacity={0.85} />
+						<line x1={hx} x2={hx} y1={Y0 - 20} y2={Y0 + H + 20} stroke="#e9fffb" strokeWidth={3} opacity={play > 0 ? 0.85 : frameO * (0.4 + 0.4 * Math.sin(t * 4))} />
 						<rect x={hx - 40} y={Y0} width={40} height={H} fill="url(#glow12)" />
 					</g>
 				) : null}
@@ -558,7 +561,7 @@ export const SceneHearing: React.FC<P> = ({tz}) => {
 				</g>
 				<g transform={`translate(0 ${drift})`}>
 					{/* слух человека */}
-					<g opacity={human * (1 - 0.5 * phaseC)}>
+					<g opacity={human * (1 - 0.8 * phaseC)}>
 						<rect x={xF(20)} y={yH - 26} width={(xF(20000) - xF(20)) * human} height={52} rx={26} fill={TURQ} opacity={0.35} />
 						<g transform={`translate(${xF(20000) + 40} ${yH + 60})`} fill="#d8e6ef">
 							<circle cx={0} cy={-104} r={11} />
@@ -594,15 +597,15 @@ export const SceneHearing: React.FC<P> = ({tz}) => {
 							Array.from({length: 5}, (_, k) => {
 								const tt = 10.0 + b * 1.0 + k * 0.12;
 								const on = p(t, tt, tt + 0.08);
-								const x = 560 + b * 220 + k * 26;
-								return <rect key={`${b}-${k}`} x={x} y={600 - 120 * on} width={12} height={240 * on} rx={6} fill={TURQ} opacity={0.4 + 0.6 * on * (1 - 0.6 * minke)} />;
+								const x = 520 + b * 220 + k * 26;
+								return <rect key={`${b}-${k}`} x={x} y={520 - 120 * on} width={12} height={240 * on} rx={6} fill={TURQ} opacity={0.4 + 0.6 * on * (1 - 0.6 * minke)} />;
 							}),
 						)}
 						<line x1={xF(50)} x2={xF(300)} y1={AXY - 30} y2={AXY - 30} stroke={TURQ} strokeWidth={8} strokeLinecap="round" opacity={0.7} />
-						<Txt x={1480} y={640} o={(1 - minke) * p(t, 11, 11.8)} size={160} color={CORAL}>
+						<Txt x={1590} y={570} o={(1 - minke) * p(t, 11, 11.8)} size={160} color={CORAL}>
 							?
 						</Txt>
-						<g transform={`translate(${mix(1700, 1330, minke)} ${600 + wave(t, 5, 8)}) scale(3.4)`} opacity={minke}>
+						<g transform={`translate(${mix(1800, 1420, minke)} ${520 + wave(t, 5, 8)}) scale(3.4)`} opacity={minke}>
 							<BaleenWhale t={t} color="#5f7f99" />
 						</g>
 					</g>
