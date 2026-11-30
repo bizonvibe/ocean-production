@@ -283,6 +283,7 @@ export const SceneSenses: React.FC<P> = ({tz}) => {
 		return v * (1 - p(t, 11.5, 12.5));
 	};
 	const calm = p(t, 11.2, 14, ease.inOutSine);
+	const swimIn = mix(-900, 0, p(raw, 0, 1.6, ease.outCubic));
 	return (
 		<AbsoluteFill style={{overflow: 'hidden', background: 'radial-gradient(ellipse at 55% 45%, #0b2a44 0%, #04162a 55%, #01060d 100%)'}}>
 			<Snow t={t} o={0.35} />
@@ -306,7 +307,7 @@ export const SceneSenses: React.FC<P> = ({tz}) => {
 						</g>
 					);
 				})}
-				<g transform={`translate(${FX + wave(t, 6, 10)} ${FY + wave(t, 4.2, 8)}) scale(${FS})`}>
+				<g transform={`translate(${FX + swimIn + wave(t, 6, 10)} ${FY + wave(t, 4.2, 8)}) scale(${FS})`}>
 					<Fish t={t} eye={flash} line={line} />
 				</g>
 				{/* фотоны */}
@@ -344,13 +345,21 @@ export const SceneSub: React.FC<P> = ({tz}) => {
 	const cy = mix(subY, 540, pull);
 	const noise = p(t, 3.5, 4.5);
 	const KM = 150; // 1 км = 150 px на дальнем плане
+	// «ослепительный ревущий танк»: наезд на прожекторы, дрожь и вспышка перед отъездом
+	const tank = p(t, 9.3, 10.8, ease.inOutCubic) * (1 - pull);
+	const shake = tank * 6 * Math.sin(t * 37);
+	const glare = 0.45 * p(t, 9.5, 10.6) * (1 - p(t, 10.8, 11.6));
 	const ringPeriod = 1.6;
 	return (
 		<AbsoluteFill style={{overflow: 'hidden', background: 'radial-gradient(ellipse at 50% 40%, #082238 0%, #031220 55%, #010409 100%)'}}>
 			{/* засветка воды от прожекторов */}
 			<AbsoluteFill style={{background: 'radial-gradient(ellipse at 50% 75%, rgba(220,246,255,0.32) 0%, rgba(220,246,255,0) 60%)', opacity: lights * (1 - pull)}} />
 			<Snow t={t} o={0.35 + 0.4 * lights * (1 - pull)} />
-			<svg width={1920} height={1080} style={{position: 'absolute', inset: 0, transform: `scale(${1.02 + 0.04 * p(t, 0, 20)})`}}>
+			<svg
+				width={1920}
+				height={1080}
+				style={{position: 'absolute', inset: 0, transform: `translate(${shake}px, ${shake * 0.6}px) scale(${(1.02 + 0.04 * p(t, 0, 20)) * (1 + 0.45 * tank)})`, transformOrigin: '960px 640px'}}
+			>
 				<SubDefs />
 				{/* звуковые волны от винтов */}
 				{Array.from({length: 5}, (_, k) => {
@@ -380,6 +389,7 @@ export const SceneSub: React.FC<P> = ({tz}) => {
 					})}
 				</g>
 			</svg>
+			<AbsoluteFill style={{background: 'radial-gradient(ellipse at 50% 60%, rgba(255,255,255,0.95) 0%, rgba(220,246,255,0.4) 35%, rgba(220,246,255,0) 70%)', opacity: glare}} />
 		</AbsoluteFill>
 	);
 };
