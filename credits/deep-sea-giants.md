@@ -10,6 +10,13 @@
 - ИИ-реконструкции (Земля и Тихий океан из космоса, рельеф Марианского желоба): OpenAI ImageGen
 - Музыка «Long Note Two», «Echoes of Time v2»: Kevin MacLeod (incompetech.com), CC BY 4.0
 
+## Глава 2
+- Three sperm whales begin a deep dive (drone): Melissa Cook / NOAA Fisheries SEFSC, Public domain
+- Sperm whale clicks and buzz, spectrogram: M. Bowers, L. Dias, G. Rappucci, L. Hodge / NOAA Fisheries, Public domain (Permit #27867)
+- Sperm whale skin with giant squid sucker scars: J. Murray, J. Hjort, The Depths of the Ocean (1912), Biodiversity Heritage Library, Public domain
+- ИИ-реконструкции (кашалот ныряет, круглые рубцы на коже, клювы кальмаров): OpenAI ImageGen
+- Музыка «Spacial Winds», «Dark Walk»: Kevin MacLeod (incompetech.com), CC BY 4.0
+
 ## Озвучка
 - Google Gemini TTS (голос Orus)
 
