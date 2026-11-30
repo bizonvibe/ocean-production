@@ -1,8 +1,9 @@
 {
- "durationMs": 70091,
+ "durationMs": 71741,
  "voice": "Orus",
  "model": "gemini-2.5-flash-preview-tts",
  "paragraphs": 1,
  "centroidStartHz": 2818.009196162047,
- "centroidEndHz": 2697.0442643923243
+ "centroidEndHz": 2697.0442643923243,
+ "note": "фраза «Сегодня южные резиденты…кораблей» перезаписана (вымирания, 76 особей), вклеена 27.6–38.65 с"
 }
