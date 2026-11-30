@@ -249,6 +249,8 @@ export const SceneReef: React.FC<P> = ({tz}) => {
 				</g>
 			</svg>
 			<Snow t={t} o={0.25 + 0.2 * pan} n={70} />
+			{/* уходим глубже: толща темнеет, видны только «невидимки» */}
+			<AbsoluteFill style={{background: 'radial-gradient(ellipse at 50% 62%, rgba(1,4,9,0) 0%, rgba(1,4,9,0.55) 45%, rgba(1,4,9,0.9) 100%)', opacity: p(t, 9.5, 13.5, ease.inOutSine)}} />
 		</AbsoluteFill>
 	);
 };
