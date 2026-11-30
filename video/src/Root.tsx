@@ -2,6 +2,7 @@ import {Composition} from 'remotion';
 import {ChapterVideo} from './chapter/ChapterVideo';
 import {ChannelIntro} from './intro/ChannelIntro';
 import {OutroSubscribe} from './intro/OutroSubscribe';
+import {MidSubscribe} from './intro/MidSubscribe';
 import {ChannelBanner} from './intro/ChannelBanner';
 import {Still} from 'remotion';
 import {CHAPTER_CARDS, ChapterCard} from './intro/ChapterCard';
@@ -54,5 +55,7 @@ export const RemotionRoot: React.FC = () => (
 		<Still id="Banner-KokoCrabs-safe" component={() => <ChannelBanner showSafe />} width={2560} height={1440} />
 		{/* Концовка «Подпишись» (4 с) */}
 		<Composition id="Outro-Subscribe" component={OutroSubscribe} durationInFrames={120} {...VIDEO} />
+		{/* «Подпишись» в середине фильма: remaining — сколько глав впереди. */}
+		<Composition id="Mid-Subscribe" component={MidSubscribe} durationInFrames={150} defaultProps={{remaining: 4}} {...VIDEO} />
 	</>
 );
