@@ -23,6 +23,13 @@
 - ИИ-реконструкции (судно ВМС США у Гавайев 1976, плавучий якорь под водой, большеротая акула, большепёрый кальмар): OpenAI ImageGen
 - Музыка «Investigations», «Unseen Horrors»: Kevin MacLeod (incompetech.com), CC BY 4.0
 
+## Глава 5
+- Mastigoteuthid squid at 900 m (видео): NOAA Ocean Exploration, Windows to the Deep 2021, Public domain
+- Glass squid at 500 m, Central Pacific (видео): NOAA Ocean Exploration, Deep-Sea Symphony: Exploring the Musicians Seamounts (2017), Public domain
+- Glass squid (фото): NOAA Ocean Exploration, Seascape Alaska, Public domain
+- ИИ-реконструкции (солнечный свет гаснет с глубиной, тёмный силуэт кальмара, прозрачные ткани стеклянного кальмара): OpenAI ImageGen
+- Музыка «Floating Cities», «Mesmerize»: Kevin MacLeod (incompetech.com), CC BY 4.0
+
 ## Озвучка
 - Google Gemini TTS (голос Orus)
 
