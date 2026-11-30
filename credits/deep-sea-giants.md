@@ -56,6 +56,18 @@
 - ИИ-реконструкции (камера «Медуза», кальмар в дальнем красном свете, кольцо E-jelly, кальмар у синего кольца): OpenAI ImageGen
 - Музыка «Almost New», «Heart of Nowhere»: Kevin MacLeod (incompetech.com), CC BY 4.0
 
+## Глава 10
+- Зуб мегалодона внутри полиметаллической конкреции (фото): Lucie Lautredou / IFREMER, Wikimedia Commons, CC BY 4.0 (повёрнуто, обрезано до 16:9)
+- Морской снег в толще воды (видео): NOAA Ocean Exploration / UAF / Oceaneering (Seascape Alaska 2019), Public domain
+- ИИ-реконструкции (мегалодон, ископаемый зуб, кальмар в темноте, морской снег в луче): OpenAI ImageGen
+- Музыка «Unanswered Questions», «Clean Soul»: Kevin MacLeod (incompetech.com), CC BY 4.0
+- Научные источники: Cooper et al. 2022, Science Advances; Griffiths et al. 2023, PNAS; Boessenecker et al. 2019, PeerJ; аквариум Тоба (гигантская мокрица, 2009–2014)
+
+## Глава 11
+- ИИ-реконструкции (булава щупальца колоссального кальмара, поворотный крючок, щупальца сифонофоры, стрекательная капсула): OpenAI ImageGen
+- Музыка «Lightless Dawn», «Darkest Child»: Kevin MacLeod (incompetech.com), CC BY 4.0
+- Научные источники: музей Те Папа (крючья колоссального кальмара); Nüchter et al. 2006, Current Biology 16:R316; Книга рекордов Гиннесса (Praya dubia 40–50 м)
+
 ## Озвучка
 - Google Gemini TTS (голос Orus)
 
