@@ -44,6 +44,12 @@
 - Доля неопознанной eDNA: Barrenechea Angeles et al., PLOS ONE 19(2): e0298440 (2024); Hestetun et al., Environmental DNA (2026), doi:10.1002/edn3.70392
 - Музыка «Cipher», «Concentration»: Kevin MacLeod (incompetech.com), CC BY 4.0
 
+## Глава 8
+- Гигантский кальмар у камеры «Медуза» и приманки E-jelly, Мексиканский залив 2019 (видео): Edie Widder & Nathan Robinson, NOAA Ocean Exploration (Journey into Midnight)
+- Электронная приманка E-jelly (фото): NOAA Ocean Exploration, Bioluminescence and Vision on the Deep Seafloor 2015, Public domain
+- ИИ-реконструкции (камера «Медуза», кальмар в дальнем красном свете, кольцо E-jelly, кальмар у синего кольца): OpenAI ImageGen
+- Музыка «Almost New», «Heart of Nowhere»: Kevin MacLeod (incompetech.com), CC BY 4.0
+
 ## Озвучка
 - Google Gemini TTS (голос Orus)
 
