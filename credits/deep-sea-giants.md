@@ -74,6 +74,14 @@
 - Музыка «Lightless Dawn», «Darkest Child»: Kevin MacLeod (incompetech.com), CC BY 4.0
 - Научные источники: музей Те Папа (крючья колоссального кальмара); Nüchter et al. 2006, Current Biology 16:R316; Книга рекордов Гиннесса (Praya dubia 40–50 м)
 
+## Глава 13
+- Поле полиметаллических конкреций (фото), экспедиция 2026 Cook Islands ROV Exploration: NOAA Ocean Exploration, Public domain
+- Крупные конкреции (видео и фото), сбор конкреции манипулятором ROV, экспедиция 2026 American Samoa ROV + Mapping Exploration: NOAA Ocean Exploration, Public domain
+- Осадки на континентальном склоне, Seascape Alaska: NOAA Ocean Exploration, Public domain
+- ИИ-реконструкции (добычное судно, гусеничный коллектор, шлейф взвеси, конкреции на грунте): OpenAI ImageGen
+- Музыка «Industrial Music Box», «Consequence»: Kevin MacLeod (incompetech.com), CC BY 4.0
+- Научные источники: 31-я сессия Совета ISA (ENB/IISD, июль 2026); NOAA (заявка TMC USA, 2026); Muñoz-Royo et al. 2022, Science Advances 8:eabn1219; Williams et al. 2022, Science 377:157; USGS / ISA (рост конкреций); DEME/GSR Patania II
+
 ## Озвучка
 - Google Gemini TTS (голос Orus)
 
