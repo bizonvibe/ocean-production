@@ -12,10 +12,10 @@ import silences from './voice.silences.json';
  * фото NOAA Ocean Exploration (подъём батометров, фильтрация проб), ИИ-реконструкции
  * (батометр на палубе, фильтрация, секвенатор, экран с данными eDNA).
  * Не взято фото NOAA «обработка проб» (крупные улыбающиеся лица; при кадрировании до рук — мутно и мыльно).
- * Музыка: «Cipher» (с 14-й секунды, чтобы её затухание пришлось на диаграмму) → «Concentration» (на диаграмме), обе Kevin MacLeod.
+ * Музыка: «Somnia Variation 8 (relax and sleep)» — Reed Mathis (выбрана пользователем, вместо «Cipher» и «Concentration»).
  */
-const MUSIC_1 = musicVolumeFor(-18.9); // «Cipher»
-const MUSIC_2 = musicVolumeFor(-20.6); // «Concentration»
+// Музыка выбрана пользователем: «Somnia Variation 8 (relax and sleep)» — Reed Mathis (170 с, длиннее главы).
+const MUSIC = musicVolumeFor(-20.6);
 const AI = 'AI-generated reconstruction (OpenAI ImageGen)';
 const NOAA_ROSETTE = 'NOAA Ocean Exploration, 2026 American Samoa ROV + Mapping Exploration, Public domain';
 const SCREEN = 'ии-экран-с-данными-анализа-edna.jpg';
@@ -91,12 +91,9 @@ export const deepSeaGiantsCh06 = buildChapter({
 			},
 		];
 	},
-	extraSfx: ({at}) => [
-		// Вторая часть музыки входит на диаграмме; «Cipher» к этому времени затухает.
-		{src: `${BASE}/music/02 Concentration.mp3`, atMs: Math.round((at('глубоководных') - 1.5) * 1000), volume: MUSIC_2},
-	],
+	extraSfx: () => [],
 	sceneSfx: [],
-	music: {src: `${BASE}/music/01 Cipher.mp3`, volume: MUSIC_1, boostInPauses: false, once: true, startFromSeconds: 14},
+	music: {src: `${BASE}/music/Somnia Variation 8 - Reed Mathis.mp3`, volume: MUSIC, boostInPauses: false, once: true},
 	accents: [],
 	stockTarget: 0.4,
 });
@@ -106,6 +103,6 @@ export const CREDITS_DSG_CH06 = [
 	'Filtering water samples, Seascape Alaska — NOAA Ocean Exploration, Public domain (https://oceanexplorer.noaa.gov/multimedia/filtering-water-samples/)',
 	'AI-generated reconstructions (sampling bottle on deck, lab filtration, DNA sequencer, eDNA data screen) — OpenAI ImageGen',
 	'Unassigned eDNA share: Barrenechea Angeles et al., PLOS ONE 19(2): e0298440 (2024); Hestetun et al., Environmental DNA (2026), doi:10.1002/edn3.70392',
-	'Music: «Cipher», «Concentration» — Kevin MacLeod (incompetech.com), CC BY 4.0',
+	'Music: «Somnia Variation 8 (relax and sleep)» — Reed Mathis (chosen by the user)',
 	'Voice: Google Gemini TTS (Orus)',
 ];

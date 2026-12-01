@@ -41,7 +41,7 @@
 - Фильтрация проб воды, Seascape Alaska: NOAA Ocean Exploration, Public domain
 - ИИ-реконструкции (батометр на палубе, фильтрация в лаборатории, секвенатор ДНК, экран с данными eDNA): OpenAI ImageGen
 - Доля неопознанной eDNA: Barrenechea Angeles et al., PLOS ONE 19(2): e0298440 (2024); Hestetun et al., Environmental DNA (2026), doi:10.1002/edn3.70392
-- Музыка «Cipher», «Concentration»: Kevin MacLeod (incompetech.com), CC BY 4.0
+- Музыка «Somnia Variation 8 (relax and sleep)»: Reed Mathis (выбрана пользователем)
 
 ## Глава 7
 - Сифонофора в толще воды, Центральная Пацифика (видео и кадр): NOAA Ocean Exploration, Deep-Sea Symphony: Exploring the Musicians Seamounts (2017), Public domain
