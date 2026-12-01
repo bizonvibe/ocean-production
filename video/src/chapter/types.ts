@@ -101,6 +101,8 @@ export type ChapterConfig = {
 	music?: MusicSpec;
 	sfx?: SfxSpec[];
 	accents?: Accent[];
+	/** Пуш-уведомление «Подпишись» поверх главы: момент начала, мс от начала главы (docs/10-subscribe-push.md). */
+	subscribePushAtMs?: number;
 	/** Целевая доля стоков, 0–1 (по умолчанию 0.4: 60 % анимации, 40 % стоков). */
 	stockTarget?: number;
 	/** Затемнение в начале и в конце главы (для финальной склейки глав). По умолчанию true. */

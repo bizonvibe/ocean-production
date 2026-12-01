@@ -38,6 +38,8 @@ export type ChapterInput = {
 	music: MusicSpec;
 	accents?: Accent[];
 	stockTarget?: number;
+	/** Пуш-уведомление «Подпишись» (3 раза за фильм): время начала, с на шкале главы — обычно at('слово') + сдвиг. */
+	subscribePush?: (h: Helpers) => number;
 };
 
 export type Helpers = {
@@ -128,6 +130,7 @@ export const buildChapter = (c: ChapterInput): ChapterConfig => {
 		music,
 		sfx,
 		accents: c.accents,
+		subscribePushAtMs: c.subscribePush ? Math.round(c.subscribePush(h) * 1000) : undefined,
 		stockTarget: c.stockTarget,
 	};
 };

@@ -8,6 +8,7 @@ import {BarsScene, EndCardScene, FootageScene, StatScene, StatsScene, TitleScene
 import type {SceneSpec} from '../templates/types';
 import {colors} from '../theme';
 import {AccentWord} from './AccentWord';
+import {PUSH_FRAMES, SubscribePush} from '../intro/SubscribePush';
 import {
 	accentTimeMs,
 	chapterDuration,
@@ -156,6 +157,12 @@ export const ChapterVideo: React.FC<{config: ChapterConfig}> = ({config}) => {
 					</Sequence>
 				);
 			})}
+
+			{config.subscribePushAtMs !== undefined ? (
+				<Sequence from={msToFrames(config.subscribePushAtMs)} durationInFrames={PUSH_FRAMES}>
+					<SubscribePush />
+				</Sequence>
+			) : null}
 
 			{config.fadeEdges === false ? null : <EdgeFade total={total} />}
 

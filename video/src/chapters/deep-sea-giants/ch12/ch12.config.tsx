@@ -143,6 +143,8 @@ export const deepSeaGiantsCh12 = buildChapter({
 	music: {src: `${BASE}/music/01 Deep Noise.mp3`, volume: MUSIC_1, boostInPauses: false, once: true, startFromSeconds: Math.max(0, DEEP_NOISE_S - (BLOOP_AT - 0.4))},
 	accents: [],
 	stockTarget: 0.4,
+	// Пуш-уведомление «Подпишись» (одно из трёх за фильм) — на спокойных стоковых планах.
+	subscribePush: ({at}) => at('звук', 3) + 0.3,
 });
 
 export const CREDITS_DSG_CH12 = [

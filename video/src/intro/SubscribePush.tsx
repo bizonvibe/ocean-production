@@ -178,16 +178,16 @@ export const SubscribePush: React.FC = () => {
 
 			{/* Звуки: выезд, клик по кнопке, клик и звон колокольчика */}
 			<Sequence from={0} durationInFrames={20}>
-				<Audio src={staticFile('sfx/swish.wav')} volume={0.35} />
+				<Audio src={staticFile('sfx/swish.wav')} volume={0.12} />
 			</Sequence>
 			<Sequence from={32} durationInFrames={15}>
-				<Audio src={staticFile('sfx/click.wav')} volume={0.6} />
+				<Audio src={staticFile('sfx/click.wav')} volume={0.2} />
 			</Sequence>
 			<Sequence from={58} durationInFrames={15}>
-				<Audio src={staticFile('sfx/click.wav')} volume={0.6} />
+				<Audio src={staticFile('sfx/click.wav')} volume={0.2} />
 			</Sequence>
 			<Sequence from={60} durationInFrames={60}>
-				<Audio src={staticFile('sfx/ding.wav')} volume={0.45} />
+				<Audio src={staticFile('sfx/ding.wav')} volume={0.15} />
 			</Sequence>
 		</AbsoluteFill>
 	);

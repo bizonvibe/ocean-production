@@ -94,6 +94,8 @@ export const deepSeaGiantsCh02 = buildChapter({
 	music: {src: `${BASE}/music/01 Spacial Winds.mp3`, volume: MUSIC_1, boostInPauses: false, once: true},
 	accents: [],
 	stockTarget: 0.4,
+	// Пуш-уведомление «Подпишись» (одно из трёх за фильм) — на спокойных стоковых планах.
+	subscribePush: ({at}) => at('достаточно') + 0.1,
 });
 
 export const CREDITS_DSG_CH02 = [

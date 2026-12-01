@@ -89,6 +89,8 @@ export const deepSeaGiantsCh07 = buildChapter({
 	music: {src: `${BASE}/music/Moonlight Magic - Asher Fulero.mp3`, volume: MUSIC, boostInPauses: false, once: true},
 	accents: [],
 	stockTarget: 0.4,
+	// Пуш-уведомление «Подпишись» (одно из трёх за фильм) — на спокойных стоковых планах.
+	subscribePush: ({at}) => at('сифонофору') + 0.2,
 });
 
 export const CREDITS_DSG_CH07 = [
