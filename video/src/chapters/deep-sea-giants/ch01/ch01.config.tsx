@@ -9,7 +9,7 @@ import silences from './voice.silences.json';
 /**
  * Глава 1 «Проклятие трёхмерной пустоты» (сценарий «Тайны глубоководных гигантов», 00:00–02:00).
  * Анимации нарисованы в Ocean Production по раскадровке ocean-animations (storyboard.png): 4 сцены, 7 планов.
- * Стоки ≈ 38 %: Земля (NASA, Artemis II), ИИ-реконструкции, батиметрическая карта (USGS/NOAA), видео NOAA (глубоководные животные).
+ * Стоки ≈ 38 %: начало — видео NOAA (погружение аппарата), ИИ-реконструкции, батиметрическая карта (USGS/NOAA), видео NOAA (глубоководные животные).
  * Не взята карта Марианского желоба (CC BY-SA «без переработки») и рисунок GEBCO с подписями.
  * Музыка: «Long Note Two» (первая минута) → «Echoes of Time v2» (с середины главы), обе Kevin MacLeod.
  */
@@ -26,7 +26,7 @@ export const deepSeaGiantsCh01 = buildChapter({
 	silences: silences as [number, number][],
 	durationMs: meta.durationMs,
 	base: BASE,
-	leadS: 3.0, // Земля из космоса под музыку до первых слов
+	leadS: 3.0, // погружение аппарата (видео) под музыку до первых слов
 	gaps: [
 		['фразу', 400],
 		['так', 600, 2],
@@ -55,7 +55,8 @@ export const deepSeaGiantsCh01 = buildChapter({
 			end: at('мы', 3) - 0.3,
 		};
 		return [
-			{start: 0, stock: {src: 'земля-из-космоса-артемида-2.jpg', credit: 'NASA / Artemis II crew', opts: {zoom: [1.0, 1.3], panX: 0, dim: 0}}},
+			// Начало ролика — только живое видео: аппарат с палубы уходит под воду, сквозь пузыри в синюю толщу.
+			{start: 0, stock: {src: VIDEO, credit: NOAA_VIDEO, opts: {startFromSeconds: 7.2, zoom: [1.0, 1.06], panX: 0, dim: 0}}},
 			{start: b.moon, xIn: 15, scene: S.SceneMoonOcean, anchors: [[b.moon, 0], [at('луны'), 0.6], [at('океана'), 2.0], [at('так', 2), 3.4], [at('совсем'), 4.6], [b.earth, 5.6]]},
 			{start: b.earth, xIn: 15, stock: {src: 'ии-земля-и-тихий-океан-из-космоса.jpg', credit: AI, opts: {zoom: [1.02, 1.14], panX: 0}}},
 			{start: b.alt, xIn: 12, scene: S.SceneAltimetry, anchors: [[b.alt, 1.0], [at('горбы'), 4], [at('притяжение'), 6.6], [b.relief, 10]]},
@@ -95,7 +96,6 @@ export const deepSeaGiantsCh01 = buildChapter({
 });
 
 export const CREDITS_DSG_CH01 = [
-	'Earth from Orion (art002e000192) — NASA / Artemis II crew, NASA Image and Video Library',
 	'Full Moon (as11-44-6667) — NASA / Apollo 11 crew, NASA Image and Video Library',
 	'Blake Plateau bathymetry — Jason Chaytor, U.S. Geological Survey / NOAA Ocean Exploration, Public domain',
 	'Seascape Alaska: deep-sea animals (video fragments) — NOAA Ocean Exploration, Public domain',

@@ -74,6 +74,13 @@ export const stockShare = (c: ChapterConfig) => {
 
 /** Проверки при регистрации главы: пишутся в лог рендера/студии. */
 export const checkChapter = (c: ChapterConfig) => {
+	// Начало ролика (глава 1) — только живое видео, не фото, не ИИ-картинка, не анимация.
+	if (/-ch0?1$/.test(c.id)) {
+		const first = c.shots[0] as {type: string; footage?: {kind?: string}};
+		if (first?.type !== 'footage' || first.footage?.kind !== 'video') {
+			console.warn(`[${c.id}] начало ролика должно быть видеостоком (сейчас — не видео).`);
+		}
+	}
 	const share = stockShare(c);
 	const target = c.stockTarget ?? 0.4;
 	if (Math.abs(share - target) > 0.07) {
