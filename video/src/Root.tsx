@@ -3,6 +3,7 @@ import {ChapterVideo} from './chapter/ChapterVideo';
 import {ChannelIntro} from './intro/ChannelIntro';
 import {OutroSubscribe} from './intro/OutroSubscribe';
 import {MidSubscribe} from './intro/MidSubscribe';
+import {PUSH_FRAMES, SubscribePush, SubscribePushPreview} from './intro/SubscribePush';
 import {ChannelBanner} from './intro/ChannelBanner';
 import {Still} from 'remotion';
 import {CHAPTER_CARDS, ChapterCard, ORCA_CARDS} from './intro/ChapterCard';
@@ -74,5 +75,14 @@ export const RemotionRoot: React.FC = () => (
 		<Composition id="Outro-Subscribe" component={OutroSubscribe} durationInFrames={120} {...VIDEO} />
 		{/* «Подпишись» в середине фильма: remaining — сколько глав впереди. */}
 		<Composition id="Mid-Subscribe" component={MidSubscribe} durationInFrames={60} defaultProps={{remaining: 4}} {...VIDEO} />
+		{/* Пуш-уведомление «Подпишись» поверх главы (прозрачный фон) и пример на видео. */}
+		<Composition id="Subscribe-Push" component={SubscribePush} durationInFrames={PUSH_FRAMES} {...VIDEO} />
+		<Composition
+			id="Subscribe-Push-Preview"
+			component={SubscribePushPreview}
+			durationInFrames={PUSH_FRAMES}
+			defaultProps={{bg: 'projects/deep-sea-giants/ch01/stock/глубоководная-экспедиция-на-аляске.mp4', from: 20}}
+			{...VIDEO}
+		/>
 	</>
 );
