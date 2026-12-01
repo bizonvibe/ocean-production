@@ -11,10 +11,10 @@ import silences from './voice.silences.json';
  * 5 анимационных сцен (нарисованы здесь, раскадровки в ocean-animations нет) + стоки ≈ 36 %:
  * видео и стоп-кадр NOAA (сифонофора в толще воды, 2017), фото синего кита NOAA, ИИ-реконструкции.
  * Не взяты: участок видео с титрами (≈3,5–8 с) и концевая заставка NOAA; ИИ-кит сверху (дублирует фото NOAA).
- * Музыка: «Atlantean Twilight» → «Dreams Become Real» (на пролёте вдоль спирали), обе Kevin MacLeod.
+ * Музыка: «Moonlight Magic» — Asher Fulero (выбрана пользователем, вместо «Atlantean Twilight» и «Dreams Become Real»).
  */
-const MUSIC_1 = musicVolumeFor(-27.4); // «Atlantean Twilight»
-const MUSIC_2 = musicVolumeFor(-24.9); // «Dreams Become Real»
+// Музыка выбрана пользователем: «Moonlight Magic» — Asher Fulero (157 с, длиннее главы).
+const MUSIC = musicVolumeFor(-13.0);
 const AI = 'AI-generated reconstruction (OpenAI ImageGen)';
 const SIPH = 'сифонофора-в-толще-воды.mp4';
 const SIPH_CREDIT = 'NOAA Ocean Exploration, Deep-Sea Symphony 2017, Public domain';
@@ -84,12 +84,9 @@ export const deepSeaGiantsCh07 = buildChapter({
 			{start: b.water, xIn: 15, scene: S.SceneWater, anchors: [[b.water, 3.6], [at('95'), 6.0], [at('если'), 8.6], [at('распадётся'), 10.8], [END, 14]]},
 		];
 	},
-	extraSfx: ({at}) => [
-		// Вторая тема входит на пролёте вдоль спирали, пока первый трек затухает.
-		{src: `${BASE}/music/02 Dreams Become Real.mp3`, atMs: Math.round((at('только') - 2.5) * 1000), volume: MUSIC_2},
-	],
+	extraSfx: () => [],
 	sceneSfx: [],
-	music: {src: `${BASE}/music/01 Atlantean Twilight.mp3`, volume: MUSIC_1, boostInPauses: false, once: true},
+	music: {src: `${BASE}/music/Moonlight Magic - Asher Fulero.mp3`, volume: MUSIC, boostInPauses: false, once: true},
 	accents: [],
 	stockTarget: 0.4,
 });
@@ -98,6 +95,6 @@ export const CREDITS_DSG_CH07 = [
 	'Siphonophore in the water column, Central Pacific (video and still) — NOAA Ocean Exploration, Deep-Sea Symphony: Exploring the Musicians Seamounts (2017), Public domain',
 	'Blue whale (photo) — NOAA Fisheries, Wikimedia Commons (Blue_Whale_001_noaa_body_color.jpg), Public domain',
 	'AI-generated reconstructions (siphonophore chain in a light beam, giant siphonophore spiral, siphonophore zooids close-up) — OpenAI ImageGen',
-	'Music: «Atlantean Twilight», «Dreams Become Real» — Kevin MacLeod (incompetech.com), CC BY 4.0',
+	'Music: «Moonlight Magic» — Asher Fulero (chosen by the user)',
 	'Voice: Google Gemini TTS (Orus)',
 ];

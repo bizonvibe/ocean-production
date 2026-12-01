@@ -47,7 +47,7 @@
 - Сифонофора в толще воды, Центральная Пацифика (видео и кадр): NOAA Ocean Exploration, Deep-Sea Symphony: Exploring the Musicians Seamounts (2017), Public domain
 - Синий кит (фото): NOAA Fisheries, Wikimedia Commons, Public domain
 - ИИ-реконструкции (цепочка сифонофоры в луче, спираль гигантской сифонофоры, зооиды крупным планом): OpenAI ImageGen
-- Музыка «Atlantean Twilight», «Dreams Become Real»: Kevin MacLeod (incompetech.com), CC BY 4.0
+- Музыка «Moonlight Magic»: Asher Fulero (выбрана пользователем)
 
 ## Глава 8
 - Гигантский кальмар у камеры «Медуза» и приманки E-jelly, Мексиканский залив 2019 (видео): Edie Widder & Nathan Robinson, NOAA Ocean Exploration (Journey into Midnight)
