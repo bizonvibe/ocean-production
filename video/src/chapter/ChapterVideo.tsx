@@ -183,7 +183,10 @@ export const ChapterVideo: React.FC<{config: ChapterConfig}> = ({config}) => {
 				>
 					<Audio
 						src={staticFile(s.src)}
-						volume={s.volume ?? 0.5}
+						volume={(f) => {
+							const fi = s.fadeInSeconds ? Math.min(1, f / Math.max(1, s.fadeInSeconds * 30)) : 1;
+							return (s.volume ?? 0.5) * fi * fi;
+						}}
 						trimBefore={s.startFromSeconds ? Math.round(s.startFromSeconds * 30) : undefined}
 					/>
 				</Sequence>

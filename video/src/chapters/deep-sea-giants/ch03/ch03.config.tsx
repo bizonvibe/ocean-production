@@ -88,8 +88,8 @@ export const deepSeaGiantsCh03 = buildChapter({
 	extraSfx: ({at}) => [
 		// Гул винтов в паузе диктора после «люменов» — на крупном плане винта.
 		{src: 'sfx/drone.wav', atMs: Math.round((at('люменов') + 0.5) * 1000), durationSeconds: 3, volume: 0.25},
-		// Вторая часть музыки — механический пульс с включением прожекторов.
-		{src: `${BASE}/music/02 The Machine Thinks.mp3`, atMs: Math.round((at('заливает') - 2.5) * 1000), volume: MUSIC_2},
+		// Вторая часть музыки — механический пульс с включением прожекторов; сведение с первой за 6 с.
+		{src: `${BASE}/music/02 The Machine Thinks.mp3`, atMs: Math.round((at('заливает') - 4.5) * 1000), volume: MUSIC_2, crossfadeMusic: 6},
 	],
 	sceneSfx: [],
 	music: {src: `${BASE}/music/01 Spacial Harvest.mp3`, volume: MUSIC_1, boostInPauses: false, once: true},

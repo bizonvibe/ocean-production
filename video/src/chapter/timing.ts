@@ -156,6 +156,10 @@ export const musicVolume = (c: ChapterConfig, m: MusicSpec) => {
 		}
 		const fadeIn = Math.min(1, f / 20);
 		const fadeOut = Math.min(1, Math.max(0, (total - f) / 40));
-		return v * fadeIn * fadeOut;
+		// Сведение со второй музыкой: плавный уход в тишину к fadeOutAtMs.
+		const xEnd = m.fadeOutAtMs !== undefined ? msToFrames(m.fadeOutAtMs) : Infinity;
+		const xLen = Math.max(1, Math.round((m.fadeOutSeconds ?? 5) * FPS));
+		const xFade = Math.min(1, Math.max(0, (xEnd - f) / xLen));
+		return v * fadeIn * fadeOut * xFade * xFade;
 	};
 };

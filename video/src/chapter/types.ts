@@ -41,6 +41,10 @@ export type MusicSpec = {
 	crossfadeSeconds?: number;
 	/** Не повторять трек: играет один раз (для треков чуть короче главы). */
 	once?: boolean;
+	/** Плавно увести трек в тишину к этому моменту главы, мс (сведение со второй музыкой). */
+	fadeOutAtMs?: number;
+	/** Длина затухания перед fadeOutAtMs, с (по умолчанию 5). */
+	fadeOutSeconds?: number;
 };
 
 export type SfxSpec = {
@@ -52,6 +56,13 @@ export type SfxSpec = {
 	/** Сколько играть, секунды (по умолчанию — до конца файла). */
 	durationSeconds?: number;
 	volume?: number;
+	/** Плавное вступление, с. */
+	fadeInSeconds?: number;
+	/**
+	 * Вторая музыка главы: сведение с первой за столько секунд. Этот трек плавно входит,
+	 * а первый (music) за то же время плавно уходит в тишину — без «каши» из двух треков.
+	 */
+	crossfadeMusic?: number;
 };
 
 /**
