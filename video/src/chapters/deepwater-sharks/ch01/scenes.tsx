@@ -38,12 +38,14 @@ export const OceanAnimation: React.FC<{scene: SceneName}> = ({scene}) => {
 	const shade = tropic ? '#096576' : '#102538';
 	const appetite = Math.max(1, Math.round(17 * (1 - t)));
 	return <AbsoluteFill style={{background: `radial-gradient(ellipse at 47% ${tropic ? '5%' : '36%'}, ${shade}, #020610 82%)`, fontFamily: 'Arial, sans-serif'}}>
-		{scene === 'lens' && <div style={{position: 'absolute', left: 600, width: 720, top: 210, height: 510, perspective: 750}}>
-			<div style={{position: 'absolute', inset: 0, transformStyle: 'preserve-3d', transform: `translateZ(${-240 + 610 * t}px) rotateY(${-38 + t * 19}deg) rotateX(12deg)`, opacity: 1 - .55 * t}}>
-				{[-190, -138, -86, -34, 18, 70, 122, 174].map(depth => {
-					const radius = Math.sqrt(1 - (depth / 235) ** 2);
-					return <div key={depth} style={{position: 'absolute', width: 420 * radius, height: 360 * radius, left: 360 - 210 * radius, top: 250 - 180 * radius, border: `3px solid ${cyan}`, borderRadius: '50%', background: 'radial-gradient(ellipse, #85dfd633, transparent)', boxShadow: '0 0 20px #a4eee755', transform: `translateZ(${depth}px)`}} />;
-				})}
+		{scene === 'lens' && <div style={{position: 'absolute', left: 600, width: 720, top: 210, height: 510, opacity: 1 - .55 * t}}>
+			<div style={{position: 'absolute', inset: 0, perspective: 750}}>
+				<div style={{position: 'absolute', inset: 0, transformStyle: 'preserve-3d', transform: `translateZ(${-240 + 610 * t}px) rotateY(${-38 + t * 19}deg) rotateX(12deg)`}}>
+					{[-190, -138, -86, -34, 18, 70, 122, 174].map(depth => {
+						const radius = Math.sqrt(1 - (depth / 235) ** 2);
+						return <div key={depth} style={{position: 'absolute', width: 420 * radius, height: 360 * radius, left: 360 - 210 * radius, top: 250 - 180 * radius, border: `3px solid ${cyan}`, borderRadius: '50%', background: 'radial-gradient(ellipse, #85dfd633, transparent)', boxShadow: '0 0 20px #a4eee755', transform: `translateZ(${depth}px)`}} />;
+					})}
+				</div>
 			</div>
 		</div>}
 		<svg viewBox="0 0 1920 1080" width="100%" height="100%">
