@@ -1,4 +1,4 @@
-import {OffthreadVideo, staticFile} from 'remotion';
+import {SharkLayers, type SharkScene} from './layers';
 import type {ChapterConfig} from '../../../chapter/types';
 import type {SceneSpec} from '../../../templates/types';
 import {musicVolumeFor} from '../../../chapter/build';
@@ -17,15 +17,15 @@ export const deepwaterSharksCh01: ChapterConfig = {
 	tailFrames,
 	fadeEdges: false,
 	crossfadeFrames: 0,
-	stockTarget: 0.7513,
-	shots: edit.map(({frame, file, kind, credit, start, rate}, index): SceneSpec => {
+	stockTarget: 0.39,
+	shots: edit.map(({frame, file, kind, credit, start, scene}, index): SceneSpec => {
 		const durationInFrames = (edit[index + 1]?.frame ?? Math.round(totalSeconds * 30)) - frame;
-		const src = `${base}/${file}`;
+		const src = `${base}/${file ?? ""}`;
 		if (kind === 'animation') {
 			return {
 				type: 'custom',
 				durationInFrames,
-				component: () => <OffthreadVideo src={staticFile(src)} muted trimBefore={Math.round((start ?? 0) * 30)} playbackRate={rate ?? 1} style={{width: '100%', height: '100%', objectFit: 'cover'}} />,
+				component: () => <SharkLayers scene={scene as SharkScene} />,
 			};
 		}
 		return {

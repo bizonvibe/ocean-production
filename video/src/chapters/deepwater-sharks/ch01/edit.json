@@ -1,32 +1,28 @@
 [
   {
-    "kind": "image",
-    "file": "stock/ии-гренландская-акула-выходит-из-темноты.jpg",
-    "credit": "AI-generated reconstruction",
-    "frame": 0,
-    "anchor": null,
-    "wordMs": 0,
-    "end": 6.5333333
-  },
-  {
-    "kind": "animation",
-    "file": "anim/scene-01_galileo.mp4",
-    "frame": 196,
-    "anchor": "галилео",
-    "wordMs": 7060,
-    "end": 12.8333333,
-    "start": 3.6,
-    "rate": 0.67
-  },
-  {
     "kind": "video",
     "file": "stock/гренландская-акула-в-глубине.mp4",
     "start": 54,
     "credit": "NOAA Ocean Exploration / Northeast U.S. Canyons 2013",
+    "frame": 0,
+    "anchor": null,
+    "end": 6.5333333
+  },
+  {
+    "kind": "animation",
+    "scene": "galileo",
+    "frame": 196,
+    "anchor": "галилео",
+    "end": 12.8333333,
+    "wordMs": 7060
+  },
+  {
+    "kind": "animation",
+    "scene": "slow",
     "frame": 385,
     "anchor": "медленнее",
-    "wordMs": 13376,
-    "end": 17.8
+    "end": 17.8,
+    "wordMs": 13376
   },
   {
     "kind": "image",
@@ -34,16 +30,16 @@
     "credit": "AI-generated reconstruction",
     "frame": 534,
     "anchor": "паразитов",
-    "wordMs": 18319,
-    "end": 22.3
+    "end": 22.3,
+    "wordMs": 18319
   },
   {
     "kind": "animation",
-    "file": "anim/scene-09_eye.mp4",
+    "scene": "eye",
     "frame": 669,
     "anchor": "сотен",
-    "wordMs": 22821,
-    "end": 26.6333333
+    "end": 26.6333333,
+    "wordMs": 22821
   },
   {
     "kind": "image",
@@ -51,110 +47,96 @@
     "credit": "AI-generated reconstruction",
     "frame": 799,
     "anchor": "воображение",
-    "wordMs": 27164,
-    "end": 29.9333333
+    "end": 29.9333333,
+    "wordMs": 27164
   },
   {
     "kind": "animation",
-    "file": "anim/scene-03_reef.mp4",
+    "scene": "reef",
     "frame": 898,
     "anchor": "рифовую",
-    "wordMs": 30466,
     "end": 37.9,
-    "start": 1.8
+    "wordMs": 30466
+  },
+  {
+    "kind": "animation",
+    "scene": "conditions",
+    "frame": 1137,
+    "anchor": "но",
+    "end": 46.0666667,
+    "wordMs": 38417
   },
   {
     "kind": "video",
     "file": "stock/съемка-в-средних-слоях-океана.mp4",
     "start": 12,
     "credit": "NOAA Ocean Exploration / Deep Connections 2019",
-    "frame": 1137,
-    "anchor": "но",
-    "wordMs": 38417,
+    "frame": 1382,
+    "anchor": "еда",
     "end": 50.4666667,
-    "occurrence": 1
+    "wordMs": 46601
   },
   {
-    "kind": "image",
-    "file": "stock/ии-лучи-солнца-гаснут-в-темно-синей-воде.jpg",
-    "credit": "AI-generated reconstruction",
+    "kind": "animation",
+    "scene": "light",
     "frame": 1514,
     "anchor": "ниже",
-    "wordMs": 50983,
-    "end": 56.3333333
+    "end": 58.5333333,
+    "wordMs": 50983
   },
   {
     "kind": "animation",
-    "file": "anim/scene-05_light-depth.mp4",
-    "frame": 1690,
-    "anchor": "исчезает",
-    "wordMs": 56866,
-    "end": 58.5333333
-  },
-  {
-    "kind": "animation",
-    "file": "anim/scene-06_cold-food.mp4",
+    "scene": "cold",
     "frame": 1756,
     "anchor": "тепло",
-    "wordMs": 59067,
-    "end": 60.1666667,
-    "start": 1.4
+    "end": 65.0333333,
+    "wordMs": 59067
   },
   {
     "kind": "video",
     "file": "stock/морской-снег-в-толще-воды.mp4",
     "start": 0.6,
     "credit": "NOAA / UAF / Oceaneering",
-    "frame": 1805,
-    "anchor": "иссякает",
-    "wordMs": 60688,
-    "end": 69.0333333
+    "frame": 1951,
+    "anchor": "еда",
+    "end": 71.0,
+    "occurrence": 2,
+    "wordMs": 63250
+  },
+  {
+    "kind": "animation",
+    "scene": "sleeper",
+    "frame": 2130,
+    "anchor": "выжить",
+    "end": 78.5333333,
+    "wordMs": 71832
+  },
+  {
+    "kind": "animation",
+    "scene": "adaptations",
+    "frame": 2356,
+    "anchor": "аккумуляторы",
+    "end": 86.3333333,
+    "wordMs": 79055
   },
   {
     "kind": "video",
     "file": "stock/глубоководная-акула-отряда-катранообразных.mp4",
     "start": 10,
     "credit": "NOAA Ocean Exploration / Deep Connections 2019",
-    "frame": 2071,
-    "anchor": "вывернуты",
-    "wordMs": 69572,
-    "end": 78.5333333
-  },
-  {
-    "kind": "animation",
-    "file": "anim/scene-08_adaptations.mp4",
-    "frame": 2356,
-    "anchor": "аккумуляторы",
-    "wordMs": 79055,
-    "end": 80.9666667,
-    "start": 1.4
-  },
-  {
-    "kind": "image",
-    "file": "stock/goblin.jpg",
-    "credit": "AI-generated reconstruction",
-    "frame": 2429,
-    "anchor": "челюстями",
-    "wordMs": 81495,
-    "end": 82.7333333
-  },
-  {
-    "kind": "image",
-    "file": "stock/lantern.jpg",
-    "credit": "AI-generated reconstruction",
-    "frame": 2482,
-    "anchor": "мечи",
-    "wordMs": 83276,
-    "end": 84.9666667
+    "frame": 2590,
+    "anchor": "сегодня",
+    "end": 91.4333333,
+    "wordMs": 86852
   },
   {
     "kind": "image",
     "file": "stock/глубоководная-акула-в-луче-аппарата.jpg",
     "credit": "NOAA Ocean Exploration / Beyond the Blue 2025",
-    "frame": 2549,
-    "anchor": "давление",
-    "wordMs": 85497,
-    "end": 96.2
+    "frame": 2743,
+    "anchor": "глубоководные",
+    "end": 96.2,
+    "wordMs": 91950
   },
   {
     "kind": "image",
@@ -162,7 +144,7 @@
     "credit": "NASA / Artemis II",
     "frame": 2886,
     "anchor": "триумф",
-    "wordMs": 96727,
-    "end": 100.0
+    "end": 100.0,
+    "wordMs": 96727
   }
 ]
