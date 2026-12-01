@@ -74,6 +74,14 @@
 - Музыка «Lightless Dawn», «Darkest Child»: Kevin MacLeod (incompetech.com), CC BY 4.0
 - Научные источники: музей Те Папа (крючья колоссального кальмара); Nüchter et al. 2006, Current Biology 16:R316; Книга рекордов Гиннесса (Praya dubia 40–50 м)
 
+## Глава 12
+- Запись «Bloop» (1997, ускорена в 16 раз) и спектрограмма по ней: NOAA Pacific Marine Environmental Laboratory, Public domain
+- Спуск гидрофона (фото): U.S. Coast Guard Petty Officer 2nd Class Tara Molle / NOAA Ocean Exploration, Public domain
+- ИИ-реконструкции (гидрофон на дне, спуск гидрофона за борт, синий кит, трещина в антарктическом айсберге): OpenAI ImageGen
+- Карта: Natural Earth 1:110m (world-atlas 2.0.2), Public domain
+- Музыка «Deep Noise», «Long Note Three»: Kevin MacLeod (incompetech.com), CC BY 4.0
+- Научные источники: NOAA PMEL Acoustics и NOAA Ocean Service (Bloop = ледотрясение); Risch et al. 2014, Biology Letters 10:20140175 («утиное кряканье» = антарктический малый полосатик); Watkins et al. 2004, Deep-Sea Research I 51:1889 (кит 52 Гц); NOAA / US Navy IUSS (SOSUS); NOAA Ocean Explorer (канал SOFAR)
+
 ## Глава 13
 - Поле полиметаллических конкреций (фото), экспедиция 2026 Cook Islands ROV Exploration: NOAA Ocean Exploration, Public domain
 - Крупные конкреции (видео и фото), сбор конкреции манипулятором ROV, экспедиция 2026 American Samoa ROV + Mapping Exploration: NOAA Ocean Exploration, Public domain
@@ -81,6 +89,14 @@
 - ИИ-реконструкции (добычное судно, гусеничный коллектор, шлейф взвеси, конкреции на грунте): OpenAI ImageGen
 - Музыка «Industrial Music Box», «Consequence»: Kevin MacLeod (incompetech.com), CC BY 4.0
 - Научные источники: 31-я сессия Совета ISA (ENB/IISD, июль 2026); NOAA (заявка TMC USA, 2026); Muñoz-Royo et al. 2022, Science Advances 8:eabn1219; Williams et al. 2022, Science 377:157; USGS / ISA (рост конкреций); DEME/GSR Patania II
+
+## Глава 14
+- Панорама кратера Гейл (Curiosity): NASA / JPL-Caltech / MSSS, NASA Science Photojournal
+- Стеклянный кальмар (видео): NOAA Ocean Exploration, Seascape Alaska 3, Public domain
+- Красная медуза (фото): NOAA Ocean Exploration, 2023 Shakedown + EXPRESS West Coast Exploration, Public domain
+- ИИ-изображения (спутник над Землёй, радужка глаза крупно, марсианский пейзаж, спираль сифонофоры): OpenAI ImageGen
+- Музыка «Clear Waters»: Kevin MacLeod (incompetech.com), CC BY 4.0
+- Научные источники: Nippon Foundation–GEBCO Seabed 2030 (27,3 % дна, июнь 2025); Schmidt Ocean Institute / WA Museum (Apolemia, Нингалу 2020, ≈ 47 м); разрешение коммерческих спутников ≈ 30 см (Maxar WorldView Legion)
 
 ## Озвучка
 - Google Gemini TTS (голос Orus)
