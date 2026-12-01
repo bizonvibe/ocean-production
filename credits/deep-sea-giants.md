@@ -34,7 +34,7 @@
 - Glass squid at 500 m, Central Pacific (видео): NOAA Ocean Exploration, Deep-Sea Symphony: Exploring the Musicians Seamounts (2017), Public domain
 - Glass squid (фото): NOAA Ocean Exploration, Seascape Alaska, Public domain
 - ИИ-реконструкции (солнечный свет гаснет с глубиной, тёмный силуэт кальмара, прозрачные ткани стеклянного кальмара): OpenAI ImageGen
-- Музыка «Floating Cities», «Mesmerize»: Kevin MacLeod (incompetech.com), CC BY 4.0
+- Музыка «Whole Tone Limbo»: Godmode (выбрана пользователем)
 
 ## Глава 6
 - Подъём батометров (CTD rosette), 2026 American Samoa ROV + Mapping Exploration: NOAA Ocean Exploration, Public domain

@@ -11,10 +11,10 @@ import silences from './voice.silences.json';
  * 6 анимационных сцен (нарисованы здесь, раскадровки в ocean-animations нет) + стоки ≈ 40 %:
  * видео NOAA (красный кальмар-мастиготеутис на 900 м, стеклянный кальмар на 500 м), фото стеклянного кальмара
  * (NOAA, Seascape Alaska), ИИ-реконструкции. Не взят стоп-кадр красного кальмара (640×360, с титром).
- * Музыка: «Floating Cities» → «Mesmerize» (на стеклянных кальмарах), обе Kevin MacLeod.
+ * Музыка: «Whole Tone Limbo» — Godmode (выбрана пользователем, вместо «Floating Cities» и «Mesmerize»).
  */
-const MUSIC_1 = musicVolumeFor(-20.8); // «Floating Cities»
-const MUSIC_2 = musicVolumeFor(-29.0); // «Mesmerize»
+// Музыка выбрана пользователем: «Whole Tone Limbo» — Godmode (109 с, длиннее главы — один трек на всю главу).
+const MUSIC = musicVolumeFor(-12.9);
 const AI = 'AI-generated reconstruction (OpenAI ImageGen)';
 const RED = 'красный-глубоководный-кальмар.mp4';
 const RED_CREDIT = 'NOAA Ocean Exploration, Windows to the Deep 2021, Public domain';
@@ -87,12 +87,9 @@ export const deepSeaGiantsCh05 = buildChapter({
 			{start: b.search, xIn: 15, scene: S.SceneSearch, anchors: [[b.search, 0], [at('фонаря'), 4.5], [at('вероятностью'), 10.5], [END, 13]]},
 		];
 	},
-	extraSfx: ({at}) => [
-		// Вторая часть музыки входит на стеклянных кальмарах, пока первый трек затухает.
-		{src: `${BASE}/music/02 Mesmerize.mp3`, atMs: Math.round((at('другие') - 2.5) * 1000), volume: MUSIC_2},
-	],
+	extraSfx: () => [],
 	sceneSfx: [],
-	music: {src: `${BASE}/music/01 Floating Cities.mp3`, volume: MUSIC_1, boostInPauses: false, once: true},
+	music: {src: `${BASE}/music/Whole Tone Limbo - Godmode.mp3`, volume: MUSIC, boostInPauses: false, once: true},
 	accents: [],
 	stockTarget: 0.4,
 });
@@ -102,6 +99,6 @@ export const CREDITS_DSG_CH05 = [
 	'Glass squid at 500 m, Central Pacific (video) — NOAA Ocean Exploration, Deep-Sea Symphony: Exploring the Musicians Seamounts (2017), Public domain',
 	'Glass squid (photo) — NOAA Ocean Exploration, Seascape Alaska, Public domain',
 	'AI-generated reconstructions (sunlight fading with depth, dark squid silhouette, transparent glass squid tissues) — OpenAI ImageGen',
-	'Music: «Floating Cities», «Mesmerize» — Kevin MacLeod (incompetech.com), CC BY 4.0',
+	'Music: «Whole Tone Limbo» — Godmode (chosen by the user)',
 	'Voice: Google Gemini TTS (Orus)',
 ];
