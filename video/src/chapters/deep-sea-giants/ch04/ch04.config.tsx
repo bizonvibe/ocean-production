@@ -12,10 +12,10 @@ import silences from './voice.silences.json';
  * видео и фото большеперого кальмара NOAA Ocean Exploration, ИИ-реконструкции (судно 1976 г., плавучий якорь,
  * большеротая акула, кальмар с «локтями»).
  * Не взято фото большеротой акулы opencage (CC BY-SA «без переработки») и музейный образец CSIRO (456×200, слишком мелкий).
- * Музыка: «Investigations» → «Unseen Horrors» (на большепёром кальмаре), обе Kevin MacLeod.
+ * Музыка: «Spring Field» — Godmode (выбрана пользователем, вместо «Investigations» и «Unseen Horrors»).
  */
-const MUSIC_1 = musicVolumeFor(-19.6); // «Investigations»
-const MUSIC_2 = musicVolumeFor(-27.4); // «Unseen Horrors»
+// Музыка выбрана пользователем: «Spring Field» — Godmode (102 с, длиннее главы — один трек на всю главу).
+const MUSIC = musicVolumeFor(-12.6);
 const AI = 'AI-generated reconstruction (OpenAI ImageGen)';
 const SQUID = 'большеперый-кальмар-magnapinna-в-глубине.mp4';
 const SQUID_CREDIT = 'NOAA Ocean Exploration, Windows to the Deep 2021, Public domain';
@@ -107,12 +107,9 @@ export const deepSeaGiantsCh04 = buildChapter({
 			{start: b.end, xIn: 15, stock: {src: SQUID, credit: SQUID_CREDIT, opts: {startFromSeconds: 63, zoom: [1.04, 1.1], panX: 0}}},
 		];
 	},
-	extraSfx: ({at}) => [
-		// Вторая часть музыки — тёмная фактура на большепёром кальмаре; первый трек (75 с) к этому времени затухает.
-		{src: `${BASE}/music/02 Unseen Horrors.mp3`, atMs: Math.round((at('то') - 2) * 1000), volume: MUSIC_2},
-	],
+	extraSfx: () => [],
 	sceneSfx: [],
-	music: {src: `${BASE}/music/01 Investigations.mp3`, volume: MUSIC_1, boostInPauses: false, once: true},
+	music: {src: `${BASE}/music/Spring Field - Godmode.mp3`, volume: MUSIC, boostInPauses: false, once: true},
 	accents: [],
 	stockTarget: 0.4,
 });
@@ -121,6 +118,6 @@ export const CREDITS_DSG_CH04 = [
 	'Bigfin squid (Magnapinna) video, Windows to the Deep 2021 — NOAA Ocean Exploration, Public domain (https://oceanexplorer.noaa.gov/multimedia/video-playlist-ex2107-bigfinsquid/)',
 	'Bigfin squid (Magnapinna) observation, Gulf of Mexico 2012 Expedition — NOAA Ocean Exploration, Public domain',
 	'AI-generated reconstructions (US Navy vessel off Hawaii 1976, sea anchor underwater, megamouth shark, bigfin squid) — OpenAI ImageGen',
-	'Music: «Investigations», «Unseen Horrors» — Kevin MacLeod (incompetech.com), CC BY 4.0',
+	'Music: «Spring Field» — Godmode (chosen by the user)',
 	'Voice: Google Gemini TTS (Orus)',
 ];

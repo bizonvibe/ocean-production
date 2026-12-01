@@ -27,7 +27,7 @@
 - Bigfin squid (Magnapinna), Windows to the Deep 2021 (фрагменты видео): NOAA Ocean Exploration, Public domain
 - Bigfin squid observation, Gulf of Mexico 2012 Expedition: NOAA Ocean Exploration, Public domain
 - ИИ-реконструкции (судно ВМС США у Гавайев 1976, плавучий якорь под водой, большеротая акула, большепёрый кальмар): OpenAI ImageGen
-- Музыка «Investigations», «Unseen Horrors»: Kevin MacLeod (incompetech.com), CC BY 4.0
+- Музыка «Spring Field»: Godmode (выбрана пользователем)
 
 ## Глава 5
 - Mastigoteuthid squid at 900 m (видео): NOAA Ocean Exploration, Windows to the Deep 2021, Public domain
