@@ -1,18 +1,168 @@
 [
-  {"end":4,"kind":"image","file":"stock/ии-рифовая-акула-над-коралловым-рифом.jpg","credit":"AI-generated reconstruction"},
-  {"end":12,"kind":"animation","file":"anim/scene-01_galileo.mp4"},
-  {"end":18,"kind":"video","file":"stock/гренландская-акула-в-глубине.mp4","start":54,"credit":"NOAA Ocean Exploration / Northeast U.S. Canyons 2013"},
-  {"end":23,"kind":"image","file":"stock/ии-глаз-гренландской-акулы-с-веслоногим-рачком.jpg","credit":"AI-generated reconstruction"},
-  {"end":28,"kind":"animation","file":"anim/scene-09_eye.mp4"},
-  {"end":32,"kind":"animation","file":"anim/scene-10_age.mp4"},
-  {"end":40,"kind":"animation","file":"anim/scene-03_reef.mp4"},
-  {"end":47,"kind":"video","file":"stock/съемка-в-средних-слоях-океана.mp4","start":12,"credit":"NOAA Ocean Exploration / Deep Connections 2019"},
-  {"end":53,"kind":"image","file":"stock/ии-лучи-солнца-гаснут-в-темно-синей-воде.jpg","credit":"AI-generated reconstruction"},
-  {"end":60,"kind":"animation","file":"anim/scene-05_light-depth.mp4"},
-  {"end":68,"kind":"animation","file":"anim/scene-06_cold-food.mp4"},
-  {"end":75,"kind":"video","file":"stock/морской-снег-в-толще-воды.mp4","start":1,"credit":"NOAA / UAF / Oceaneering"},
-  {"end":83,"kind":"animation","file":"anim/scene-08_adaptations.mp4"},
-  {"end":91,"kind":"video","file":"stock/глубоководная-акула-отряда-катранообразных.mp4","start":10,"credit":"NOAA Ocean Exploration / Deep Connections 2019"},
-  {"end":94,"kind":"image","file":"stock/глубоководная-акула-в-луче-аппарата.jpg","credit":"NOAA Ocean Exploration / Beyond the Blue 2025"},
-  {"end":100,"kind":"image","file":"stock/земля-из-космоса-артемида-2.jpg","credit":"NASA / Artemis II"}
+  {
+    "kind": "image",
+    "file": "stock/ии-гренландская-акула-выходит-из-темноты.jpg",
+    "credit": "AI-generated reconstruction",
+    "frame": 0,
+    "anchor": null,
+    "wordMs": 0,
+    "end": 6.5333333
+  },
+  {
+    "kind": "animation",
+    "file": "anim/scene-01_galileo.mp4",
+    "frame": 196,
+    "anchor": "галилео",
+    "wordMs": 7060,
+    "end": 12.8333333,
+    "start": 3.6,
+    "rate": 0.67
+  },
+  {
+    "kind": "video",
+    "file": "stock/гренландская-акула-в-глубине.mp4",
+    "start": 54,
+    "credit": "NOAA Ocean Exploration / Northeast U.S. Canyons 2013",
+    "frame": 385,
+    "anchor": "медленнее",
+    "wordMs": 13376,
+    "end": 17.8
+  },
+  {
+    "kind": "image",
+    "file": "stock/ии-глаз-гренландской-акулы-с-веслоногим-рачком.jpg",
+    "credit": "AI-generated reconstruction",
+    "frame": 534,
+    "anchor": "паразитов",
+    "wordMs": 18319,
+    "end": 22.3
+  },
+  {
+    "kind": "animation",
+    "file": "anim/scene-09_eye.mp4",
+    "frame": 669,
+    "anchor": "сотен",
+    "wordMs": 22821,
+    "end": 26.6333333
+  },
+  {
+    "kind": "image",
+    "file": "stock/ии-рифовая-акула-над-коралловым-рифом.jpg",
+    "credit": "AI-generated reconstruction",
+    "frame": 799,
+    "anchor": "воображение",
+    "wordMs": 27164,
+    "end": 29.9333333
+  },
+  {
+    "kind": "animation",
+    "file": "anim/scene-03_reef.mp4",
+    "frame": 898,
+    "anchor": "рифовую",
+    "wordMs": 30466,
+    "end": 37.9,
+    "start": 1.8
+  },
+  {
+    "kind": "video",
+    "file": "stock/съемка-в-средних-слоях-океана.mp4",
+    "start": 12,
+    "credit": "NOAA Ocean Exploration / Deep Connections 2019",
+    "frame": 1137,
+    "anchor": "но",
+    "wordMs": 38417,
+    "end": 50.4666667,
+    "occurrence": 1
+  },
+  {
+    "kind": "image",
+    "file": "stock/ии-лучи-солнца-гаснут-в-темно-синей-воде.jpg",
+    "credit": "AI-generated reconstruction",
+    "frame": 1514,
+    "anchor": "ниже",
+    "wordMs": 50983,
+    "end": 56.3333333
+  },
+  {
+    "kind": "animation",
+    "file": "anim/scene-05_light-depth.mp4",
+    "frame": 1690,
+    "anchor": "исчезает",
+    "wordMs": 56866,
+    "end": 58.5333333
+  },
+  {
+    "kind": "animation",
+    "file": "anim/scene-06_cold-food.mp4",
+    "frame": 1756,
+    "anchor": "тепло",
+    "wordMs": 59067,
+    "end": 60.1666667,
+    "start": 1.4
+  },
+  {
+    "kind": "video",
+    "file": "stock/морской-снег-в-толще-воды.mp4",
+    "start": 0.6,
+    "credit": "NOAA / UAF / Oceaneering",
+    "frame": 1805,
+    "anchor": "иссякает",
+    "wordMs": 60688,
+    "end": 69.0333333
+  },
+  {
+    "kind": "video",
+    "file": "stock/глубоководная-акула-отряда-катранообразных.mp4",
+    "start": 10,
+    "credit": "NOAA Ocean Exploration / Deep Connections 2019",
+    "frame": 2071,
+    "anchor": "вывернуты",
+    "wordMs": 69572,
+    "end": 78.5333333
+  },
+  {
+    "kind": "animation",
+    "file": "anim/scene-08_adaptations.mp4",
+    "frame": 2356,
+    "anchor": "аккумуляторы",
+    "wordMs": 79055,
+    "end": 80.9666667,
+    "start": 1.4
+  },
+  {
+    "kind": "image",
+    "file": "stock/goblin.jpg",
+    "credit": "AI-generated reconstruction",
+    "frame": 2429,
+    "anchor": "челюстями",
+    "wordMs": 81495,
+    "end": 82.7333333
+  },
+  {
+    "kind": "image",
+    "file": "stock/lantern.jpg",
+    "credit": "AI-generated reconstruction",
+    "frame": 2482,
+    "anchor": "мечи",
+    "wordMs": 83276,
+    "end": 84.9666667
+  },
+  {
+    "kind": "image",
+    "file": "stock/глубоководная-акула-в-луче-аппарата.jpg",
+    "credit": "NOAA Ocean Exploration / Beyond the Blue 2025",
+    "frame": 2549,
+    "anchor": "давление",
+    "wordMs": 85497,
+    "end": 96.2
+  },
+  {
+    "kind": "image",
+    "file": "stock/земля-из-космоса-артемида-2.jpg",
+    "credit": "NASA / Artemis II",
+    "frame": 2886,
+    "anchor": "триумф",
+    "wordMs": 96727,
+    "end": 100.0
+  }
 ]

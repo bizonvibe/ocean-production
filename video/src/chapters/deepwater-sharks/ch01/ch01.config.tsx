@@ -17,21 +17,21 @@ export const deepwaterSharksCh01: ChapterConfig = {
 	tailFrames,
 	fadeEdges: false,
 	crossfadeFrames: 0,
-	stockTarget: 0.52,
-	shots: edit.map(({end, file, kind, credit, start}, index): SceneSpec => {
-		const durationInFrames = Math.round((end - (edit[index - 1]?.end ?? 0)) * 30);
+	stockTarget: 0.7513,
+	shots: edit.map(({frame, file, kind, credit, start, rate}, index): SceneSpec => {
+		const durationInFrames = (edit[index + 1]?.frame ?? Math.round(totalSeconds * 30)) - frame;
 		const src = `${base}/${file}`;
 		if (kind === 'animation') {
 			return {
 				type: 'custom',
 				durationInFrames,
-				component: () => <OffthreadVideo src={staticFile(src)} muted style={{width: '100%', height: '100%', objectFit: 'cover'}} />,
+				component: () => <OffthreadVideo src={staticFile(src)} muted trimBefore={Math.round((start ?? 0) * 30)} playbackRate={rate ?? 1} style={{width: '100%', height: '100%', objectFit: 'cover'}} />,
 			};
 		}
 		return {
 			type: 'footage',
 			durationInFrames,
-			footage: {src, kind: kind === 'image' ? 'image' : 'video', credit: credit ?? '', startFromSeconds: start},
+			footage: {src, kind: kind === 'image' ? 'image' : 'video', credit: credit ?? '', startFromSeconds: start, zoom: kind === 'image' ? [1, 1.045] : undefined},
 		};
 	}),
 	music: {
