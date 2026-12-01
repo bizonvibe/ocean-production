@@ -86,7 +86,7 @@
 - Крупные конкреции (видео и фото), сбор конкреции манипулятором ROV, экспедиция 2026 American Samoa ROV + Mapping Exploration: NOAA Ocean Exploration, Public domain
 - Осадки на континентальном склоне, Seascape Alaska: NOAA Ocean Exploration, Public domain
 - ИИ-реконструкции (добычное судно, гусеничный коллектор, шлейф взвеси, конкреции на грунте): OpenAI ImageGen
-- Музыка «Industrial Music Box», «Consequence»: Kevin MacLeod (incompetech.com), CC BY 4.0
+- Музыка «Somnia Variation 2 (relax and sleep)»: Reed Mathis (выбрана пользователем)
 - Научные источники: 31-я сессия Совета ISA (ENB/IISD, июль 2026); NOAA (заявка TMC USA, 2026); Muñoz-Royo et al. 2022, Science Advances 8:eabn1219; Williams et al. 2022, Science 377:157; USGS / ISA (рост конкреций); DEME/GSR Patania II
 
 ## Глава 14

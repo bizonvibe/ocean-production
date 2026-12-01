@@ -13,10 +13,10 @@ import silences from './voice.silences.json';
  * Стоки ≈ 40 %: фото и видео NOAA Ocean Exploration (поля конкреций, осадки, манипулятор ROV),
  * ИИ-реконструкции (судно, коллектор, шлейф, конкреции на грунте).
  * Видео NOAA — 640×360, поэтому только два коротких плана; первые секунды с титрами NOAA не берём.
- * Музыка: «Industrial Music Box» → «Consequence» (на «Для обитателей глубин…»), обе Kevin MacLeod.
+ * Музыка: «Somnia Variation 2 (relax and sleep)» — Reed Mathis (выбрана пользователем, вместо «Industrial Music Box» и «Consequence»).
  */
-const MUSIC_1 = musicVolumeFor(-18.2); // «Industrial Music Box»
-const MUSIC_2 = musicVolumeFor(-25.7); // «Consequence»
+// Музыка выбрана пользователем: «Somnia Variation 2 (relax and sleep)» — Reed Mathis (149 с, длиннее главы).
+const MUSIC = musicVolumeFor(-23.7);
 const AI = 'AI-generated reconstruction (OpenAI ImageGen)';
 const NOAA_VIDEO = 'NOAA Ocean Exploration, 2026 American Samoa ROV + Mapping Exploration, Public domain';
 const VIDEO = 'крупные-полиметаллические-конкреции.mp4';
@@ -157,12 +157,9 @@ export const deepSeaGiantsCh13 = buildChapter({
 			{start: b.end, xIn: 18, stock: {src: VIDEO, credit: NOAA_VIDEO, opts: {startFromSeconds: 96, zoom: [1.04, 1.0], panX: 0}}},
 		];
 	},
-	extraSfx: ({at}) => [
-		// Вторая тема входит на «Для обитателей глубин…», пока первый трек (100 с) затухает.
-		{src: `${BASE}/music/02 Consequence.mp3`, atMs: Math.round((at('для', 2) - 3) * 1000), volume: MUSIC_2},
-	],
+	extraSfx: () => [],
 	sceneSfx: [],
-	music: {src: `${BASE}/music/01 Industrial Music Box.mp3`, volume: MUSIC_1, boostInPauses: false, once: true},
+	music: {src: `${BASE}/music/Somnia Variation 2 - Reed Mathis.mp3`, volume: MUSIC, boostInPauses: false, once: true},
 	accents: [],
 	stockTarget: 0.4,
 });
@@ -172,7 +169,7 @@ export const CREDITS_DSG_CH13 = [
 	'Large polymetallic nodules (video and still), nodule collection by ROV, 2026 American Samoa ROV + Mapping Exploration — NOAA Ocean Exploration, Public domain',
 	'Sediment on the continental slope, Seascape Alaska — NOAA Ocean Exploration, Public domain',
 	'AI-generated reconstructions (mining vessel, tracked seabed collector, sediment plume, nodules on the seabed) — OpenAI ImageGen',
-	'Music: «Industrial Music Box», «Consequence» — Kevin MacLeod (incompetech.com), CC BY 4.0',
+	'Music: «Somnia Variation 2 (relax and sleep)» — Reed Mathis (chosen by the user)',
 	'Voice: Google Gemini TTS (Orus)',
 	'Facts: ISA Council 31st session (ENB/IISD, July 2026); NOAA (TMC USA application, 2026); Muñoz-Royo et al. 2022, Science Advances 8:eabn1219 (near-bed plume); Williams et al. 2022, Science 377:157 (mining noise up to ~500 km); USGS / ISA (nodule growth mm per million years); DEME/GSR Patania II',
 ];
