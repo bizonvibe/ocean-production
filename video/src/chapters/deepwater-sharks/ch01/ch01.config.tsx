@@ -1,3 +1,4 @@
+import {OffthreadVideo, staticFile} from 'remotion';
 import type {ChapterConfig} from '../../../chapter/types';
 import type {SceneSpec} from '../../../templates/types';
 import {musicVolumeFor} from '../../../chapter/build';
@@ -15,6 +16,14 @@ const at = (seconds: number) => Math.round(seconds * 30);
 const animated = (end: number, scene: React.ComponentProps<typeof OceanAnimation>['scene']): Plan => ({
 	category: 'animation', endFrame: at(end), shot: {type: 'custom', component: () => <OceanAnimation scene={scene} />},
 });
+const repositoryAnimation = (end: number, file: string): Plan => ({
+	category: 'animation',
+	endFrame: at(end),
+	shot: {
+		type: 'custom',
+		component: () => <OffthreadVideo src={staticFile(`${base}/anim/${file}`)} muted style={{width: '100%', height: '100%', objectFit: 'cover'}} />,
+	},
+});
 const footage = (end: number, file: string, credit: string, startFromSeconds: number): Plan => ({
 	category: 'video', endFrame: at(end),
 	shot: {type: 'footage', footage: {kind: 'video', src: `${base}/stock/${file}`, credit, startFromSeconds}},
@@ -28,26 +37,25 @@ const leadInFrames = 565;
 const tailFrames = 45;
 const total = leadInFrames + at(voice.durationMs / 1000) + tailFrames;
 
-// The cold open follows the prescribed reef–HUD–descent order before the first spoken line.
 export const plans: Plan[] = [
-	footage(8, 'noaa-hawaii-reef.mp4', noaa, 71),
-	animated(13, 'hud'),
-	animated(leadInFrames / 30, 'dive'),
-	animated(23, 'emerge'),
-	footage(31, 'гренландская-акула-в-глубине.mp4', 'NOAA Ocean Exploration / Northeast U.S. Canyons 2013', 47),
-	photo(37, 'ai/eye.png', reconstruction, 'generated', [1.02, 1.14]),
-	animated(43, 'lens'),
-	footage(51, 'noaa-reef-sharks.mp4', noaa, 33),
-	photo(57, 'ai/reef.png', reconstruction, 'generated', [1.1, 1.02]),
-	photo(63, 'stock/noaa-gray-reef-shark.png', 'NOAA Fisheries / Baker Island, 2023', 'photo', [1.01, 1.1]),
-	animated(68.5, 'light'),
-	animated(73.5, 'warmth'),
-	animated(79, 'energy'),
-	animated(84.5, 'dark'),
-	animated(90, 'cold'),
-	animated(95.5, 'scarcity'),
-	animated(101.5, 'threshold'),
-	animated(109, 'adaptations'),
+	photo(6, 'ai/reef.png', reconstruction, 'generated', [1.1, 1.02]),
+	footage(14, 'noaa-hawaii-reef.mp4', noaa, 71),
+	repositoryAnimation(17, 'scene-03_reef.mp4'),
+	animated(21, 'hud'),
+	animated(25, 'dive'),
+	repositoryAnimation(31, 'scene-01_galileo.mp4'),
+	animated(36, 'emerge'),
+	photo(42, 'ai/eye.png', reconstruction, 'generated', [1.02, 1.14]),
+	repositoryAnimation(47, 'scene-09_eye.mp4'),
+	animated(51, 'lens'),
+	footage(59, 'noaa-reef-sharks.mp4', noaa, 33),
+	photo(65, 'stock/noaa-gray-reef-shark.png', 'NOAA Fisheries / Baker Island, 2023', 'photo', [1.01, 1.1]),
+	animated(71, 'warmth'),
+	repositoryAnimation(78, 'scene-05_light-depth.mp4'),
+	repositoryAnimation(86, 'scene-06_cold-food.mp4'),
+	footage(94, 'гренландская-акула-в-глубине.mp4', 'NOAA Ocean Exploration / Northeast U.S. Canyons 2013', 47),
+	repositoryAnimation(102, 'scene-08_adaptations.mp4'),
+	animated(108, 'threshold'),
 	animated(114, 'abyss'),
 	photo(total / 30, 'stock/земля-из-космоса-артемида-2.jpg', 'NASA / экипаж Artemis II', 'photo', [1.12, 1.02]),
 ];
