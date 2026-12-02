@@ -4,7 +4,7 @@ import cues from './animation-cues.json';
 type Layer = {name: string; cue?: number; drift?: number; scale?: number};
 
 const scenes: Record<number, Layer[]> = {
-	1: [{name: '20_subject', drift: 20}, {name: '40_pressure', cue: 11}],
+	1: [{name: '20_subject', drift: 20, scale: 1.7}, {name: '40_pressure', cue: 11}],
 	2: [{name: '20_area', cue: 26}, {name: '30_loads', cue: 36}, {name: '60_annotation', cue: 36}],
 	3: [{name: '20_protein', cue: 55, drift: 8}, {name: '30_solutes', cue: 68, drift: 12}],
 	4: [{name: '20_protein', cue: 88, drift: 8}, {name: '30_solutes', cue: 96}, {name: '60_annotation', cue: 103}],
@@ -39,10 +39,13 @@ export const PressureArt: React.FC<{scene: number; start: number; duration: numb
 				? interpolate(chapterFrame, [formCue, formCue + 32], [1, .83], clamp)
 				: 1;
 			const detailZoom = scale > 1 ? scale + .08 * progress : scale;
+			const tailCycle = scene === 7 && name === '20_subject'
+				? Math.sin(Math.PI * 2 * (chapterFrame - 2633) / 201) * 1.25
+				: 0;
 			const areaWord = sceneCues.find(item => item.wordIndex === 31)?.frame ?? 0;
 			const clipPath = scene === 2 && name === '20_area' && chapterFrame < areaWord ? 'inset(0 0 20% 0)' : undefined;
 			return <Img key={name} src={staticFile(`projects/deepwater-sharks/ch04/svg/${folder}/layers/${name}.svg`)}
-				style={{position: 'absolute', inset: 0, width: '100%', height: '100%', opacity, clipPath, transform: `translateX(${pan}px) scale(${detailZoom}) scaleY(${deformation})`}}/>;
+				style={{position: 'absolute', inset: 0, width: '100%', height: '100%', opacity, clipPath, transform: `translateX(${pan}px) scale(${detailZoom}) scaleY(${deformation}) rotate(${tailCycle}deg)`}}/>;
 		})}
 	</AbsoluteFill>;
 };

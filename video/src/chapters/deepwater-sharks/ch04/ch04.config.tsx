@@ -15,11 +15,11 @@ export const pressureFrames = 4440;
 const arctic = 'NOAA Ocean Exploration · Oceaneering-DSSI';
 const edit: (Art | Media)[] = [
 	video(0, 'ледокол-раскалывает-морской-лед.mp4', arctic, 10),
+	{start: 214, scene: 1},
 	{start: 334, scene: 2},
 	{start: 681, scene: 3},
 	video(861, 'жизнь-арктических-глубин.mp4', arctic, 15.8, .48, [1.28, 1.33]),
-	{start: 1111, scene: 3},
-	{start: 1219, scene: 4},
+	{start: 1231, scene: 4},
 	{start: 1590, scene: 5},
 	generated(1903, 'ии-гренландская-акула-у-каменистого-дна.jpg'),
 	{start: 2051, scene: 6},
