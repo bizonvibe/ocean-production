@@ -57,7 +57,7 @@ export const tongaCh09 = buildChapter({
 			{start: b.s02, xIn: 12, scene: S.Scene02, anchors: [[b.s02, 17], [at('поднялся'), 19], [at('завершилась'), 24], [at('батискав'), 28], [b.abyss, 31]]},
 			{start: b.abyss, xIn: 12, stock: {src: 'ии-абиссальная-равнина-в-свете-аппарата.jpg', credit: AI, opts: {zoom: [1.05, 1.2], panX: 0, origin: '35% 45%', dim: 0}}},
 			{start: b.hangar, xIn: 12, stock: {src: 'ии-подводный-аппарат-в-ангаре-историческая-реконструкция.jpg', credit: AI, opts: {zoom: [1.02, 1.14], panX: 0, origin: '40% 55%', dim: 0}}},
-			{start: b.s03, xIn: 12, scene: S.Scene03, anchors: [[b.s03, 31], [at('52'), 32.5], [at('самолет'), 34], [at('ангар'), 41], [at('полвека'), 44.5], [b.relief, 47]]},
+			{start: b.s03, xIn: 12, scene: S.Scene03, anchors: [[b.s03, 31], [at('52'), 32.5], [at('года') + 0.5, 34], [at('самолет'), 35], [at('ангар'), 41], [at('полвека'), 44.5], [b.relief, 47]]},
 			{start: b.relief, xIn: 12, stock: {src: 'ии-темные-океанические-желоба-рельеф-модель.jpg', credit: AI, opts: {zoom: [1.04, 1.18], panX: 0, origin: '55% 60%', dim: 0}}},
 			{start: b.kennedy, xIn: 12, stock: {src: 'кеннеди-речь-в-университете-райса.mp4', credit: 'NASA / JFK Presidential Library', opts: {startFromSeconds: 53, zoom: [1.05, 1.12], panX: 0, origin: '45% 35%', dim: 0}}},
 			{start: b.s04, xIn: 12, scene: S.Scene04, anchors: [[b.s04, 53.5], [at('выбираем'), 56.5], [b.lro, 59.5]]},

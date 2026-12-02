@@ -105,7 +105,7 @@ export const Scene03: React.FC<P> = ({tz}) => {
 			animate={() => ({
 				'light-beam': {opacity: (0.55 + 0.45 * p(t, 31, 33.5)) * (0.92 + 0.08 * Math.sin(t * 2.3))},
 				dust: {opacity: mix(0.6, 1, p(t, 44, 46.5)), transform: `translate(${wave(t, 9, 25)}px, ${-40 * p(t, 31, 52)}px)`},
-				plane: {opacity: p(t, 33.6, 35, ease.outCubic), filter: `brightness(${mix(0.4, 1, p(t, 33.6, 35))})`},
+				plane: {opacity: p(t, 34.6, 36, ease.outCubic), filter: `brightness(${mix(0.4, 1, p(t, 34.6, 36))})`},
 				'dust-sheet': {opacity: p(t, 44.5, 46.5, ease.inOutSine), transform: `translateY(${mix(-25, 0, p(t, 44.5, 46.5, ease.outCubic))}px)`},
 				'label-years': {...fade(t, 32.5, 32.8), text: `${n} ${unit}`},
 				'#label-years text:nth-of-type(2)': HIDE,
@@ -169,10 +169,10 @@ export const Scene05: React.FC<P> = ({tz}) => {
 			animate={() => ({
 				'key-light': {opacity: 0.85 + 0.15 * Math.sin(t * 1.7)},
 				'tv-space': {...tvOn(70.5), origin: [480, 510]},
-				'tv-rocket': {opacity: p(t, 70.6, 70.9), transform: `translateY(${-220 * p(t, 71.2, 76, ease.inCubic)}px)`, origin: [480, 400]},
-				'tv-exhaust': {opacity: p(t, 70.8, 71.5), transform: `scale(${1 + 0.15 * p(t, 71.2, 76)}) translateY(${-30 * p(t, 71.2, 76)}px)`, origin: [520, 660]},
+				'tv-rocket': {opacity: p(t, 70.6, 70.9), transform: `translateY(${-220 * p(t, 74.3, 79.5, ease.inCubic)}px)`, origin: [480, 400]},
+				'tv-exhaust': {opacity: p(t, 70.8, 71.5), transform: `scale(${1 + 0.15 * p(t, 74.3, 79.5)}) translateY(${-30 * p(t, 74.3, 79.5)}px)`, origin: [520, 660]},
 				'tv-silt': {...tvOn(75.5), origin: [1440, 510]},
-				'#tv-silt ~ #tv-silt': {opacity: p(t, 75.6, 76.2), transform: `translate(${wave(t, 7, 18)}px, ${wave(t, 5, 8)}px) scale(${1 + 0.05 * Math.sin(t / 1.6)})`, origin: [1440, 640]},
+				'#tv-silt #tv-silt': {opacity: p(t, 75.6, 76.2), transform: `translate(${wave(t, 7, 18)}px, ${wave(t, 5, 8)}px) scale(${1 + 0.05 * Math.sin(t / 1.6)})`, origin: [1440, 640]},
 				'#rating-bars > rect:nth-of-type(1)': {transform: `scaleX(${mix(0.02, 1, bars)})`, origin: [380, 820]},
 				'#rating-bars > rect:nth-of-type(2)': {transform: `scaleX(${mix(0.05, 1, p(t, 80.4, 81.6, ease.outCubic))})`, origin: [1340, 820]},
 				'rating-bars': {opacity: p(t, 79.3, 79.6)},
