@@ -17,5 +17,11 @@
     "stocks": "Тайны глубоководных гигантов",
     "animations": "projects/deep-sea-giants",
     "music": "Тайны глубоководных гигантов"
+  },
+  "tonga": {
+    "title": "Тайны Тонга: самое опасное место на Земле",
+    "stocks": "ТАЙНЫ ТОНГА: САМОЕ ОПАСНОЕ МЕСТО НА ЗЕМЛЕ",
+    "animations": "projects/tonga-trench",
+    "music": "Тайны Тонга"
   }
 }
