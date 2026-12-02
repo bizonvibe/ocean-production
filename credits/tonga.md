@@ -17,5 +17,14 @@
 - Музыка «Shadowlands 1 - Horizon», «The Machine Thinks»: Kevin MacLeod (incompetech.com), CC BY 4.0
 - Научные источники: давление на дне Марианской впадины ≈ 1 086 бар; стаканчик 13,5 → 6,5 см на 5 000 м (NOAA Ocean Exploration); тело взрослого человека ≈ 60 % воды
 
+## Глава 3
+- Ледопад Кхумбу и очередь альпинистов на Эвересте (видео): Alan Arnette, Wikimedia Commons, CC BY 3.0
+- К2 с юга (фото): Svy123, Wikimedia Commons, CC BY 3.0
+- Панорама К2 и Броуд-Пика (видео): Alan Arnette, Wikimedia Commons, CC BY 3.0
+- ИИ-реконструкция (отвесные скалы подводного желоба): OpenAI ImageGen
+- Анимации: Ocean Animations (projects/tonga-trench, глава 3)
+- Музыка «Unanswered Questions», «Unseen Horrors»: Kevin MacLeod (incompetech.com), CC BY 4.0
+- Научные источники: Эверест 8 849 м, К2 8 611 м; доля погибших на К2 — исторически ≈ 1 на 4 восхождения, к середине 2020-х ≈ 1 на 10 (сводки Himalayan Database, Alan Arnette)
+
 ## Озвучка
 - Google Gemini TTS, голос Orus
