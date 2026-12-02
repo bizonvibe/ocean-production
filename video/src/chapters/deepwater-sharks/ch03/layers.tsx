@@ -32,7 +32,7 @@ export const SensesArt: React.FC<{shot: Art; duration: number}> = ({shot,duratio
 
 	switch(shot.phase){
 		case 'descent':
-			return bg(<>{L('00_background',{filter:`brightness(${1-.7*on('угасает',26)})`,transform:`scale(${1+.075*t})`})}{particles()}</>);
+			return bg(<>{particles()}<AbsoluteFill style={{background:'#020a15',opacity:.12+.56*on('угасает',13)}}/></>,['#32657b','#061623']);
 		case 'senses':
 			return bg(<>{camera(subject(.75+.25*t),1.19+.11*t,1270,540)}{particles()}</>,['#274754','#07131b']);
 		case 'scale':
