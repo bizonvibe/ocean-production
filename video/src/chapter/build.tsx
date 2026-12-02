@@ -38,6 +38,8 @@ export type ChapterInput = {
 	music: MusicSpec;
 	accents?: Accent[];
 	stockTarget?: number;
+	/** Хвост после последнего слова, с (по умолчанию 1,5): план под музыку в конце главы. */
+	tailS?: number;
 	/** Пуш-уведомление «Подпишись» (3 раза за фильм): время начала, с на шкале главы — обычно at('слово') + сдвиг. */
 	subscribePush?: (h: Helpers) => number;
 };
@@ -125,7 +127,7 @@ export const buildChapter = (c: ChapterInput): ChapterConfig => {
 		voiceover: voice,
 		words: c.words,
 		leadInFrames: Math.round(c.leadS * 30),
-		tailFrames: 45,
+		tailFrames: Math.round((c.tailS ?? 1.5) * 30),
 		shots,
 		transitions,
 		music,
