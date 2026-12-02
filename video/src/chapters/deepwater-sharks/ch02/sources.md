@@ -1,5 +1,7 @@
 # Акулы глубоководья. Анимационный тест главы 2
 
+[Полная глава с озвучкой, музыкой и стоками](montage.md)
+
 «Сумеречная зона» состоит из 14 сцен, собранных из 72 SVG-слоёв. [ТЗ, раскадровка и исходники](https://github.com/bizonvibe/ocean-animations/tree/ef10b5619e702e1ce588c187e7e9f48ad9c10bf4/projects/deep-sea-sharks/02_twilight-zone)
 
 `DeepwaterSharks-ch02-AnimationTest` показывает каждую сцену за 5 секунд, в том же порядке, что и ТЗ. `DeepwaterSharks-ch02-Animation` сохраняет 300-секундную шкалу ТЗ. Обе композиции предназначены для проверки анимации без звука.
