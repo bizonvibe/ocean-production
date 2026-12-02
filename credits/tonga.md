@@ -53,5 +53,35 @@
 - Музыка «Corruption», «Lost Time»: Kevin MacLeod (incompetech.com), CC BY 4.0
 - Научные источники: Carr et al. 2022 (GRL), Proud et al. 2022 (Science) — высота столба 57–58 км; Van Eaton et al. 2023 (GRL), USGS — ≈ 2 600 вспышек в минуту; Matoza et al. 2022 (Science) — звук на Аляске, волна Лэмба; Clare et al. 2023 (Science) — обрыв кабеля; Millán et al. 2022 (GRL) — ≈ 146 млн т водяного пара
 
+## Глава 7
+- Кинохроника «Tiros II Weatherman Satellite», 1960: Universal Studios, Wikimedia Commons, CC0
+- Кинохроника «New Moon» о Спутнике-1, 1957: Universal-International Newsreel, Wikimedia Commons, Public domain
+- Батискаф «Триест» (фото USN 1044871): ВМС США, Wikimedia Commons, Public domain
+- Иллюстрация «Триеста» на дне (видео): PO2 Jacob G. Sisco / ВМС США, DVIDS, Public domain
+- Толща воды и глубоководная медуза (видео): NOAA Ocean Exploration, Public domain
+- ИИ-реконструкции (рельеф Бездны Горизонт, спуск «Триеста» за борт): OpenAI ImageGen
+- Анимации: Ocean Animations (projects/tonga-trench, глава 7)
+- Музыка «Investigations», «Hiding Your Reality»: Kevin MacLeod (incompetech.com), CC BY 4.0
+- Научные источники: Naval History and Heritage Command («Триест», проект «Нектон»); NASA (Спутник-1); Fisher 1954, Scripps (судно «Горизонт», 1952); Britannica, NSF (Международный геофизический год)
+
+## Глава 8
+- Жак Пикар и Дон Уолш в сфере «Триеста» (архивное фото, кадрировано): Steve Nicklas, NOAA National Ocean Service / NOAA Photo Library, Public domain
+- Аппарат в подводном каньоне (видео): NOAA Ocean Exploration, Deep Connections 2019, Public domain
+- Аппарат в синей толще (видео): NOAA Ocean Exploration, 2019 Southeastern U.S. Deep-sea Exploration, Public domain
+- Плато Блейк (видео): NOAA Ocean Exploration, Windows to the Deep 2021, Public domain
+- ИИ-реконструкции (сфера изнутри, шоколад, треснувшее стекло, облако ила): OpenAI ImageGen
+- Анимации: Ocean Animations (projects/tonga-trench, глава 8)
+- Музыка «The Dread», «Shadowlands 5 - Antechamber»: Kevin MacLeod (incompetech.com), CC BY 4.0
+- Научные источники: Naval History and Heritage Command; IEEE Spectrum (интервью Дона Уолша); Live Science (≈ +7 °C в кабине)
+
+## Глава 9
+- Речь Джона Кеннеди в Университете Райса, 12.09.1962: NASA / JFK Presidential Library, Wikimedia Commons, Public domain
+- Телетрансляция выхода на Луну, Apollo 11, 1969: NASA Image and Video Library
+- Облёт места посадки Apollo 11: NASA Goddard Scientific Visualization Studio / LRO
+- ИИ-реконструкции (батискаф в ангаре, дно в свете аппарата, рельеф желоба): OpenAI ImageGen
+- Анимации: Ocean Animations (projects/tonga-trench, глава 9)
+- Музыка «Dark Times», «Ossuary 2 - Turn»: Kevin MacLeod (incompetech.com), CC BY 4.0
+- Научные источники: Naval History and Heritage Command («Триест» искал «Трешер» в 1963, списан в 1966); National Geographic (Кэмерон, 2012); JAMSTEC, WHOI («Кайко», «Нереус»); JFK Library, NASA; Jamieson et al. 2010, Weston et al. 2022 (изолированность хадальных экосистем)
+
 ## Озвучка
 - Google Gemini TTS, голос Orus
