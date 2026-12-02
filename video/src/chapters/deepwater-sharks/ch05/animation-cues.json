@@ -1,0 +1,260 @@
+[
+  {
+    "scene": 1,
+    "cues": [
+      {
+        "wordIndex": 12,
+        "word": "голод.",
+        "frame": 165,
+        "phase": "Голод"
+      },
+      {
+        "wordIndex": 19,
+        "word": "органики,",
+        "frame": 270,
+        "phase": "Органические частицы"
+      },
+      {
+        "wordIndex": 23,
+        "word": "снег».",
+        "frame": 348,
+        "phase": "Морской снег"
+      }
+    ]
+  },
+  {
+    "scene": 2,
+    "cues": [
+      {
+        "wordIndex": 27,
+        "word": "ждать",
+        "frame": 419,
+        "phase": "Ожидание"
+      },
+      {
+        "wordIndex": 37,
+        "word": "появляется,",
+        "frame": 563,
+        "phase": "Появление добычи"
+      },
+      {
+        "wordIndex": 45,
+        "word": "попытка.",
+        "frame": 695,
+        "phase": "Одна попытка"
+      }
+    ]
+  },
+  {
+    "scene": 3,
+    "cues": [
+      {
+        "wordIndex": 59,
+        "word": "Домового.",
+        "frame": 935,
+        "phase": "Акула-домовой"
+      },
+      {
+        "wordIndex": 62,
+        "word": "розовое",
+        "frame": 998,
+        "phase": "Розовая окраска"
+      }
+    ]
+  },
+  {
+    "scene": 4,
+    "cues": [
+      {
+        "wordIndex": 70,
+        "word": "рок",
+        "frame": 1137,
+        "phase": "Рыло"
+      },
+      {
+        "wordIndex": 80,
+        "word": "сигналы",
+        "frame": 1269,
+        "phase": "Сигнал добычи"
+      }
+    ]
+  },
+  {
+    "scene": 5,
+    "cues": [
+      {
+        "wordIndex": 89,
+        "word": "Челюсти",
+        "frame": 1410,
+        "phase": "Челюсти"
+      },
+      {
+        "wordIndex": 96,
+        "word": "черепу,",
+        "frame": 1504,
+        "phase": "Череп"
+      },
+      {
+        "wordIndex": 105,
+        "word": "связками.",
+        "frame": 1626,
+        "phase": "Эластичные связки"
+      }
+    ]
+  },
+  {
+    "scene": 6,
+    "cues": [
+      {
+        "wordIndex": 110,
+        "word": "расцепляет",
+        "frame": 1710,
+        "phase": "Высвобождение"
+      },
+      {
+        "wordIndex": 116,
+        "word": "выстреливает",
+        "frame": 1778,
+        "phase": "Бросок челюсти"
+      },
+      {
+        "wordIndex": 120,
+        "word": "3",
+        "frame": 1830,
+        "phase": "3 м/с"
+      },
+      {
+        "wordIndex": 129,
+        "word": "катапульта.",
+        "frame": 1952,
+        "phase": "Сравнение с катапультой"
+      },
+      {
+        "wordIndex": 142,
+        "word": "выстреливает",
+        "frame": 2113,
+        "phase": "Повтор механизма"
+      }
+    ]
+  },
+  {
+    "scene": 7,
+    "cues": [
+      {
+        "wordIndex": 146,
+        "word": "кальмара",
+        "frame": 2188,
+        "phase": "Кальмар"
+      },
+      {
+        "wordIndex": 149,
+        "word": "зубы",
+        "frame": 2229,
+        "phase": "Зубы-иглы"
+      }
+    ]
+  },
+  {
+    "scene": 8,
+    "cues": [
+      {
+        "wordIndex": 152,
+        "word": "плащеносная",
+        "frame": 2279,
+        "phase": "Плащеносная акула"
+      },
+      {
+        "wordIndex": 160,
+        "word": "двухметровое",
+        "frame": 2389,
+        "phase": "Длина"
+      },
+      {
+        "wordIndex": 165,
+        "word": "волнами.",
+        "frame": 2459,
+        "phase": "Волна вдоль тела"
+      }
+    ]
+  },
+  {
+    "scene": 9,
+    "cues": [
+      {
+        "wordIndex": 168,
+        "word": "триста",
+        "frame": 2511,
+        "phase": "Число зубов"
+      },
+      {
+        "wordIndex": 172,
+        "word": "три",
+        "frame": 2569,
+        "phase": "Три зубца"
+      },
+      {
+        "wordIndex": 185,
+        "word": "якоря,",
+        "frame": 2739,
+        "phase": "Якорная форма"
+      }
+    ]
+  },
+  {
+    "scene": 10,
+    "cues": [
+      {
+        "wordIndex": 181,
+        "word": "кальмаров.",
+        "frame": 2683,
+        "phase": "Кальмар"
+      },
+      {
+        "wordIndex": 190,
+        "word": "выскользнить",
+        "frame": 2793,
+        "phase": "Задержание добычи"
+      }
+    ]
+  },
+  {
+    "scene": 11,
+    "cues": [
+      {
+        "wordIndex": 195,
+        "word": "челюсти",
+        "frame": 2880,
+        "phase": "Размах челюстей"
+      },
+      {
+        "wordIndex": 202,
+        "word": "почти",
+        "frame": 2990,
+        "phase": "Сравнение размеров"
+      }
+    ]
+  },
+  {
+    "scene": 12,
+    "cues": [
+      {
+        "wordIndex": 208,
+        "word": "беременность",
+        "frame": 3077,
+        "phase": "Беременность"
+      },
+      {
+        "wordIndex": 212,
+        "word": "три",
+        "frame": 3151,
+        "phase": "Оценка срока"
+      },
+      {
+        "wordIndex": 215,
+        "word": "года.",
+        "frame": 3179,
+        "phase": "Завершение календаря"
+      }
+    ]
+  }
+]
