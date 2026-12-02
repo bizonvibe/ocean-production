@@ -236,7 +236,7 @@ export const Scene06: React.FC<P> = ({tz}) => {
 			camera={(tt) => {
 				const z = tz(tt);
 				const k = ease.inOutCubic(p(z, 78.5, 80.5));
-				return {scale: mix(1.08, 1.02, k) + 0.04 * p(z, 80.5, 101), focus: [mix(1030, 960, k), mix(575, 540, k)]};
+				return {scale: mix(1.3, 1.02, k) + 0.04 * p(z, 80.5, 101) + 0.05 * p(z, 76, 78.4), focus: [mix(1150, 960, k), mix(640, 540, k)]};
 			}}
 			cameraExclude={['90_labels', '95_grain']}
 			animate={() => ({
