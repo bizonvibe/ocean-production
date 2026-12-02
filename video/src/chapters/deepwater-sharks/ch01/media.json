@@ -1,0 +1,342 @@
+[
+  {
+    "file": "spec-svg/scene-01_greenland-shark/layers/00_background.svg",
+    "url": "https://raw.githubusercontent.com/bizonvibe/ocean-animations/129c98bafa0397eaad29e8a1fe05fc287fd860e8/projects/deep-sea-sharks/01_evolutionary-philosophy/scene-01_greenland-shark/layers/00_background.svg",
+    "sha": "6c4b5c169172b322973c422b3989079db38a29f8"
+  },
+  {
+    "file": "spec-svg/scene-01_greenland-shark/layers/30_tail.svg",
+    "url": "https://raw.githubusercontent.com/bizonvibe/ocean-animations/129c98bafa0397eaad29e8a1fe05fc287fd860e8/projects/deep-sea-sharks/01_evolutionary-philosophy/scene-01_greenland-shark/layers/30_tail.svg",
+    "sha": "668df55406d6945435ab4a84913e14e271364655"
+  },
+  {
+    "file": "spec-svg/scene-01_greenland-shark/layers/40_shark.svg",
+    "url": "https://raw.githubusercontent.com/bizonvibe/ocean-animations/129c98bafa0397eaad29e8a1fe05fc287fd860e8/projects/deep-sea-sharks/01_evolutionary-philosophy/scene-01_greenland-shark/layers/40_shark.svg",
+    "sha": "1a599779190bcd49dcbd5816dd69cb2b9072ac0e"
+  },
+  {
+    "file": "spec-svg/scene-01_greenland-shark/layers/91_era.svg",
+    "url": "https://raw.githubusercontent.com/bizonvibe/ocean-animations/129c98bafa0397eaad29e8a1fe05fc287fd860e8/projects/deep-sea-sharks/01_evolutionary-philosophy/scene-01_greenland-shark/layers/91_era.svg",
+    "sha": "0440a580a8a4272996054ef9c3a6dc8c9fe15a22"
+  },
+  {
+    "file": "spec-svg/scene-02_slow-swimming/layers/10_tracks.svg",
+    "url": "https://raw.githubusercontent.com/bizonvibe/ocean-animations/129c98bafa0397eaad29e8a1fe05fc287fd860e8/projects/deep-sea-sharks/01_evolutionary-philosophy/scene-02_slow-swimming/layers/10_tracks.svg",
+    "sha": "4b190e1bf4668b553dedd0353cfbb135a2072e26"
+  },
+  {
+    "file": "spec-svg/scene-02_slow-swimming/layers/20_markers.svg",
+    "url": "https://raw.githubusercontent.com/bizonvibe/ocean-animations/129c98bafa0397eaad29e8a1fe05fc287fd860e8/projects/deep-sea-sharks/01_evolutionary-philosophy/scene-02_slow-swimming/layers/20_markers.svg",
+    "sha": "633efdcdff5f0b8c62178ae361b8500858cd2287"
+  },
+  {
+    "file": "spec-svg/scene-02_slow-swimming/layers/30_shark.svg",
+    "url": "https://raw.githubusercontent.com/bizonvibe/ocean-animations/129c98bafa0397eaad29e8a1fe05fc287fd860e8/projects/deep-sea-sharks/01_evolutionary-philosophy/scene-02_slow-swimming/layers/30_shark.svg",
+    "sha": "368d4e8b247beffaa95cff26a980fa2e906f0e38"
+  },
+  {
+    "file": "spec-svg/scene-02_slow-swimming/layers/40_person.svg",
+    "url": "https://raw.githubusercontent.com/bizonvibe/ocean-animations/129c98bafa0397eaad29e8a1fe05fc287fd860e8/projects/deep-sea-sharks/01_evolutionary-philosophy/scene-02_slow-swimming/layers/40_person.svg",
+    "sha": "02e3d3b413b4e7e1e8461a5c2cf858e9e4788bae"
+  },
+  {
+    "file": "spec-svg/scene-02_slow-swimming/layers/90_labels.svg",
+    "url": "https://raw.githubusercontent.com/bizonvibe/ocean-animations/129c98bafa0397eaad29e8a1fe05fc287fd860e8/projects/deep-sea-sharks/01_evolutionary-philosophy/scene-02_slow-swimming/layers/90_labels.svg",
+    "sha": "8b9bd359d565643235b074c8c709eb61d7406923"
+  },
+  {
+    "file": "spec-svg/scene-03_eye-copepod/layers/50_eye.svg",
+    "url": "https://raw.githubusercontent.com/bizonvibe/ocean-animations/129c98bafa0397eaad29e8a1fe05fc287fd860e8/projects/deep-sea-sharks/01_evolutionary-philosophy/scene-03_eye-copepod/layers/50_eye.svg",
+    "sha": "fdc06dd669f0810030379834be0289f8c6d7acb1"
+  },
+  {
+    "file": "spec-svg/scene-04_reef-shark/layers/10_reef.svg",
+    "url": "https://raw.githubusercontent.com/bizonvibe/ocean-animations/129c98bafa0397eaad29e8a1fe05fc287fd860e8/projects/deep-sea-sharks/01_evolutionary-philosophy/scene-04_reef-shark/layers/10_reef.svg",
+    "sha": "33f2b2c8d80495f571f8375c8bbf5797a9defa5a"
+  },
+  {
+    "file": "spec-svg/scene-04_reef-shark/layers/20_caustics.svg",
+    "url": "https://raw.githubusercontent.com/bizonvibe/ocean-animations/129c98bafa0397eaad29e8a1fe05fc287fd860e8/projects/deep-sea-sharks/01_evolutionary-philosophy/scene-04_reef-shark/layers/20_caustics.svg",
+    "sha": "d709f5d691329ce2dbe80236d04fff3ca2d3186a"
+  },
+  {
+    "file": "spec-svg/scene-04_reef-shark/layers/30_reef_tail.svg",
+    "url": "https://raw.githubusercontent.com/bizonvibe/ocean-animations/129c98bafa0397eaad29e8a1fe05fc287fd860e8/projects/deep-sea-sharks/01_evolutionary-philosophy/scene-04_reef-shark/layers/30_reef_tail.svg",
+    "sha": "d629f3944b2eea43170052c025e25f0d05a66742"
+  },
+  {
+    "file": "spec-svg/scene-04_reef-shark/layers/40_shark.svg",
+    "url": "https://raw.githubusercontent.com/bizonvibe/ocean-animations/129c98bafa0397eaad29e8a1fe05fc287fd860e8/projects/deep-sea-sharks/01_evolutionary-philosophy/scene-04_reef-shark/layers/40_shark.svg",
+    "sha": "f65de459517fce11da23b07042ff3b5ca39ee502"
+  },
+  {
+    "file": "spec-svg/scene-05_reef-resources/layers/20_card.svg",
+    "url": "https://raw.githubusercontent.com/bizonvibe/ocean-animations/129c98bafa0397eaad29e8a1fe05fc287fd860e8/projects/deep-sea-sharks/01_evolutionary-philosophy/scene-05_reef-resources/layers/20_card.svg",
+    "sha": "8448607ebb6d4d397f514038452b9086dae51d19"
+  },
+  {
+    "file": "spec-svg/scene-05_reef-resources/layers/30_card.svg",
+    "url": "https://raw.githubusercontent.com/bizonvibe/ocean-animations/129c98bafa0397eaad29e8a1fe05fc287fd860e8/projects/deep-sea-sharks/01_evolutionary-philosophy/scene-05_reef-resources/layers/30_card.svg",
+    "sha": "6d4794cb5bd64520108caec6ba510add79a015ee"
+  },
+  {
+    "file": "spec-svg/scene-05_reef-resources/layers/40_card.svg",
+    "url": "https://raw.githubusercontent.com/bizonvibe/ocean-animations/129c98bafa0397eaad29e8a1fe05fc287fd860e8/projects/deep-sea-sharks/01_evolutionary-philosophy/scene-05_reef-resources/layers/40_card.svg",
+    "sha": "2ca4c754b6f8d70afe80be1e904483cf5f44e3b7"
+  },
+  {
+    "file": "spec-svg/scene-05_reef-resources/layers/90_labels.svg",
+    "url": "https://raw.githubusercontent.com/bizonvibe/ocean-animations/129c98bafa0397eaad29e8a1fe05fc287fd860e8/projects/deep-sea-sharks/01_evolutionary-philosophy/scene-05_reef-resources/layers/90_labels.svg",
+    "sha": "5321968cc5db83522582b7a605c23a81073719ee"
+  },
+  {
+    "file": "spec-svg/scene-06_vanishing-light/layers/00_background.svg",
+    "url": "https://raw.githubusercontent.com/bizonvibe/ocean-animations/129c98bafa0397eaad29e8a1fe05fc287fd860e8/projects/deep-sea-sharks/01_evolutionary-philosophy/scene-06_vanishing-light/layers/00_background.svg",
+    "sha": "2ccced479f07577d9a524281d3670ab890a3380e"
+  },
+  {
+    "file": "spec-svg/scene-06_vanishing-light/layers/10_water.svg",
+    "url": "https://raw.githubusercontent.com/bizonvibe/ocean-animations/129c98bafa0397eaad29e8a1fe05fc287fd860e8/projects/deep-sea-sharks/01_evolutionary-philosophy/scene-06_vanishing-light/layers/10_water.svg",
+    "sha": "dd5214ede6598da1fa7849cf97853d95ff37be7d"
+  },
+  {
+    "file": "spec-svg/scene-06_vanishing-light/layers/15_light.svg",
+    "url": "https://raw.githubusercontent.com/bizonvibe/ocean-animations/129c98bafa0397eaad29e8a1fe05fc287fd860e8/projects/deep-sea-sharks/01_evolutionary-philosophy/scene-06_vanishing-light/layers/15_light.svg",
+    "sha": "8f3c3fe1136d8d50660458d4d3ebe3d4bf16c1e7"
+  },
+  {
+    "file": "spec-svg/scene-06_vanishing-light/layers/20_fields.svg",
+    "url": "https://raw.githubusercontent.com/bizonvibe/ocean-animations/129c98bafa0397eaad29e8a1fe05fc287fd860e8/projects/deep-sea-sharks/01_evolutionary-philosophy/scene-06_vanishing-light/layers/20_fields.svg",
+    "sha": "b7b625e2d543261098758c2af88bd28181e335a2"
+  },
+  {
+    "file": "spec-svg/scene-06_vanishing-light/layers/40_guide.svg",
+    "url": "https://raw.githubusercontent.com/bizonvibe/ocean-animations/129c98bafa0397eaad29e8a1fe05fc287fd860e8/projects/deep-sea-sharks/01_evolutionary-philosophy/scene-06_vanishing-light/layers/40_guide.svg",
+    "sha": "578b6855e43ef45ae1b4f5ba0e461b16b0b6339c"
+  },
+  {
+    "file": "spec-svg/scene-06_vanishing-light/layers/90_labels.svg",
+    "url": "https://raw.githubusercontent.com/bizonvibe/ocean-animations/129c98bafa0397eaad29e8a1fe05fc287fd860e8/projects/deep-sea-sharks/01_evolutionary-philosophy/scene-06_vanishing-light/layers/90_labels.svg",
+    "sha": "f1c3dd7abd3f9ab7080af7f655dcf5ebc26d266d"
+  },
+  {
+    "file": "spec-svg/scene-07_cooling-water/layers/20_thermometer.svg",
+    "url": "https://raw.githubusercontent.com/bizonvibe/ocean-animations/129c98bafa0397eaad29e8a1fe05fc287fd860e8/projects/deep-sea-sharks/01_evolutionary-philosophy/scene-07_cooling-water/layers/20_thermometer.svg",
+    "sha": "5ab00bf636317179c5a7cb9864752e8edb032499"
+  },
+  {
+    "file": "spec-svg/scene-07_cooling-water/layers/30_liquid.svg",
+    "url": "https://raw.githubusercontent.com/bizonvibe/ocean-animations/129c98bafa0397eaad29e8a1fe05fc287fd860e8/projects/deep-sea-sharks/01_evolutionary-philosophy/scene-07_cooling-water/layers/30_liquid.svg",
+    "sha": "7909ab01572dfc5aa06c70cbfaf6076b51d768e2"
+  },
+  {
+    "file": "spec-svg/scene-07_cooling-water/layers/35_reservoir.svg",
+    "url": "https://raw.githubusercontent.com/bizonvibe/ocean-animations/129c98bafa0397eaad29e8a1fe05fc287fd860e8/projects/deep-sea-sharks/01_evolutionary-philosophy/scene-07_cooling-water/layers/35_reservoir.svg",
+    "sha": "c14419847f66fefff8178a68f314a0f7b1c0db4f"
+  },
+  {
+    "file": "spec-svg/scene-07_cooling-water/layers/40_scale.svg",
+    "url": "https://raw.githubusercontent.com/bizonvibe/ocean-animations/129c98bafa0397eaad29e8a1fe05fc287fd860e8/projects/deep-sea-sharks/01_evolutionary-philosophy/scene-07_cooling-water/layers/40_scale.svg",
+    "sha": "165fc13076181504db783340d4d67b2741a575d4"
+  },
+  {
+    "file": "spec-svg/scene-07_cooling-water/layers/50_drop.svg",
+    "url": "https://raw.githubusercontent.com/bizonvibe/ocean-animations/129c98bafa0397eaad29e8a1fe05fc287fd860e8/projects/deep-sea-sharks/01_evolutionary-philosophy/scene-07_cooling-water/layers/50_drop.svg",
+    "sha": "2c7ebe9eaf6fafdb810dbd199d7d8568910b731c"
+  },
+  {
+    "file": "spec-svg/scene-08_scarce-food/layers/30_snow.svg",
+    "url": "https://raw.githubusercontent.com/bizonvibe/ocean-animations/129c98bafa0397eaad29e8a1fe05fc287fd860e8/projects/deep-sea-sharks/01_evolutionary-philosophy/scene-08_scarce-food/layers/30_snow.svg",
+    "sha": "dfe990f739ce82472bbacb4e31d96eebb81baa25"
+  },
+  {
+    "file": "spec-svg/scene-09_new-world/layers/20_surface.svg",
+    "url": "https://raw.githubusercontent.com/bizonvibe/ocean-animations/129c98bafa0397eaad29e8a1fe05fc287fd860e8/projects/deep-sea-sharks/01_evolutionary-philosophy/scene-09_new-world/layers/20_surface.svg",
+    "sha": "bb18fc03632ef3c984e16fdc0bda1b57c1839384"
+  },
+  {
+    "file": "spec-svg/scene-09_new-world/layers/30_flip.svg",
+    "url": "https://raw.githubusercontent.com/bizonvibe/ocean-animations/129c98bafa0397eaad29e8a1fe05fc287fd860e8/projects/deep-sea-sharks/01_evolutionary-philosophy/scene-09_new-world/layers/30_flip.svg",
+    "sha": "bfcc55cb17e09938a3580de2a93349073be92b51"
+  },
+  {
+    "file": "spec-svg/scene-09_new-world/layers/60_rule.svg",
+    "url": "https://raw.githubusercontent.com/bizonvibe/ocean-animations/129c98bafa0397eaad29e8a1fe05fc287fd860e8/projects/deep-sea-sharks/01_evolutionary-philosophy/scene-09_new-world/layers/60_rule.svg",
+    "sha": "76793d34cf6e41a08987b7e2b83c8283b4491e29"
+  },
+  {
+    "file": "spec-svg/scene-10_deep-adaptations/layers/20_light.svg",
+    "url": "https://raw.githubusercontent.com/bizonvibe/ocean-animations/129c98bafa0397eaad29e8a1fe05fc287fd860e8/projects/deep-sea-sharks/01_evolutionary-philosophy/scene-10_deep-adaptations/layers/20_light.svg",
+    "sha": "4626ad334c72c74a52b1a454c5707dca10a1a1b3"
+  },
+  {
+    "file": "spec-svg/scene-10_deep-adaptations/layers/30_heat.svg",
+    "url": "https://raw.githubusercontent.com/bizonvibe/ocean-animations/129c98bafa0397eaad29e8a1fe05fc287fd860e8/projects/deep-sea-sharks/01_evolutionary-philosophy/scene-10_deep-adaptations/layers/30_heat.svg",
+    "sha": "67503b14cd1a9ba4df943cba98309a8771ae0aa8"
+  },
+  {
+    "file": "spec-svg/scene-10_deep-adaptations/layers/40_food.svg",
+    "url": "https://raw.githubusercontent.com/bizonvibe/ocean-animations/129c98bafa0397eaad29e8a1fe05fc287fd860e8/projects/deep-sea-sharks/01_evolutionary-philosophy/scene-10_deep-adaptations/layers/40_food.svg",
+    "sha": "2b2e28bbf4f5d39c41a7e4520c0322dc1f7fad9f"
+  },
+  {
+    "file": "spec-svg/scene-10_deep-adaptations/layers/60_cross_light.svg",
+    "url": "https://raw.githubusercontent.com/bizonvibe/ocean-animations/129c98bafa0397eaad29e8a1fe05fc287fd860e8/projects/deep-sea-sharks/01_evolutionary-philosophy/scene-10_deep-adaptations/layers/60_cross_light.svg",
+    "sha": "26f5d29d205c5d4cd86d4809fbfc2089b6933d49"
+  },
+  {
+    "file": "spec-svg/scene-10_deep-adaptations/layers/65_cross_heat.svg",
+    "url": "https://raw.githubusercontent.com/bizonvibe/ocean-animations/129c98bafa0397eaad29e8a1fe05fc287fd860e8/projects/deep-sea-sharks/01_evolutionary-philosophy/scene-10_deep-adaptations/layers/65_cross_heat.svg",
+    "sha": "6f126253fc9b4ed07d65ec41bec245a4d3a292e3"
+  },
+  {
+    "file": "spec-svg/scene-10_deep-adaptations/layers/70_cross_food.svg",
+    "url": "https://raw.githubusercontent.com/bizonvibe/ocean-animations/129c98bafa0397eaad29e8a1fe05fc287fd860e8/projects/deep-sea-sharks/01_evolutionary-philosophy/scene-10_deep-adaptations/layers/70_cross_food.svg",
+    "sha": "dbb4ca654f72b1f25148424b0ee6c327646e9727"
+  },
+  {
+    "file": "spec-svg/scene-10_deep-adaptations/layers/85_context.svg",
+    "url": "https://raw.githubusercontent.com/bizonvibe/ocean-animations/129c98bafa0397eaad29e8a1fe05fc287fd860e8/projects/deep-sea-sharks/01_evolutionary-philosophy/scene-10_deep-adaptations/layers/85_context.svg",
+    "sha": "c9025daa475306d67275382bfbae8b9b9df2aa4c"
+  },
+  {
+    "file": "spec-svg/scene-11_adaptation-teaser/layers/20_battery.svg",
+    "url": "https://raw.githubusercontent.com/bizonvibe/ocean-animations/129c98bafa0397eaad29e8a1fe05fc287fd860e8/projects/deep-sea-sharks/01_evolutionary-philosophy/scene-11_adaptation-teaser/layers/20_battery.svg",
+    "sha": "d4e2dc38cdf544053ffafb7c0257ae1242ee0669"
+  },
+  {
+    "file": "spec-svg/scene-11_adaptation-teaser/layers/21_charge.svg",
+    "url": "https://raw.githubusercontent.com/bizonvibe/ocean-animations/129c98bafa0397eaad29e8a1fe05fc287fd860e8/projects/deep-sea-sharks/01_evolutionary-philosophy/scene-11_adaptation-teaser/layers/21_charge.svg",
+    "sha": "6d2be92867945a47242059f750dbd1a9e03b8738"
+  },
+  {
+    "file": "spec-svg/scene-11_adaptation-teaser/layers/30_jaw-photo.svg",
+    "url": "https://raw.githubusercontent.com/bizonvibe/ocean-animations/129c98bafa0397eaad29e8a1fe05fc287fd860e8/projects/deep-sea-sharks/01_evolutionary-philosophy/scene-11_adaptation-teaser/layers/30_jaw-photo.svg",
+    "sha": "56313fb8b048d02de366353860f0d7be14e99547"
+  },
+  {
+    "file": "spec-svg/scene-11_adaptation-teaser/layers/32_jaw_image.svg",
+    "url": "https://raw.githubusercontent.com/bizonvibe/ocean-animations/129c98bafa0397eaad29e8a1fe05fc287fd860e8/projects/deep-sea-sharks/01_evolutionary-philosophy/scene-11_adaptation-teaser/layers/32_jaw_image.svg",
+    "sha": "083106f832ed292441e88eb610766df6e6b32684"
+  },
+  {
+    "file": "spec-svg/scene-11_adaptation-teaser/layers/33_jaw_moving.svg",
+    "url": "https://raw.githubusercontent.com/bizonvibe/ocean-animations/129c98bafa0397eaad29e8a1fe05fc287fd860e8/projects/deep-sea-sharks/01_evolutionary-philosophy/scene-11_adaptation-teaser/layers/33_jaw_moving.svg",
+    "sha": "122028993cc2632f86697374cdba33cb09a2b506"
+  },
+  {
+    "file": "spec-svg/scene-11_adaptation-teaser/layers/34_jaw_arrow.svg",
+    "url": "https://raw.githubusercontent.com/bizonvibe/ocean-animations/129c98bafa0397eaad29e8a1fe05fc287fd860e8/projects/deep-sea-sharks/01_evolutionary-philosophy/scene-11_adaptation-teaser/layers/34_jaw_arrow.svg",
+    "sha": "3c31af48ce1612c2154861010b5468d569bf8d0a"
+  },
+  {
+    "file": "spec-svg/scene-11_adaptation-teaser/layers/40_light-organ.svg",
+    "url": "https://raw.githubusercontent.com/bizonvibe/ocean-animations/129c98bafa0397eaad29e8a1fe05fc287fd860e8/projects/deep-sea-sharks/01_evolutionary-philosophy/scene-11_adaptation-teaser/layers/40_light-organ.svg",
+    "sha": "bdbb39e736d90f90146cc84dd1ef6b93851b65fe"
+  },
+  {
+    "file": "spec-svg/scene-11_adaptation-teaser/layers/43_halo.svg",
+    "url": "https://raw.githubusercontent.com/bizonvibe/ocean-animations/129c98bafa0397eaad29e8a1fe05fc287fd860e8/projects/deep-sea-sharks/01_evolutionary-philosophy/scene-11_adaptation-teaser/layers/43_halo.svg",
+    "sha": "be9c0d46051b23b1c0176076ac5e8f361c20d86c"
+  },
+  {
+    "file": "spec-svg/scene-11_adaptation-teaser/layers/50_pressure.svg",
+    "url": "https://raw.githubusercontent.com/bizonvibe/ocean-animations/129c98bafa0397eaad29e8a1fe05fc287fd860e8/projects/deep-sea-sharks/01_evolutionary-philosophy/scene-11_adaptation-teaser/layers/50_pressure.svg",
+    "sha": "541670addbf295089010bcb26c1fe13dd20c6873"
+  },
+  {
+    "file": "spec-svg/scene-11_adaptation-teaser/layers/56_pressure_arrows.svg",
+    "url": "https://raw.githubusercontent.com/bizonvibe/ocean-animations/129c98bafa0397eaad29e8a1fe05fc287fd860e8/projects/deep-sea-sharks/01_evolutionary-philosophy/scene-11_adaptation-teaser/layers/56_pressure_arrows.svg",
+    "sha": "546590e48857a82f65de5ef1787c7282a55cfddf"
+  },
+  {
+    "file": "spec-svg/scene-11_adaptation-teaser/layers/88_note.svg",
+    "url": "https://raw.githubusercontent.com/bizonvibe/ocean-animations/129c98bafa0397eaad29e8a1fe05fc287fd860e8/projects/deep-sea-sharks/01_evolutionary-philosophy/scene-11_adaptation-teaser/layers/88_note.svg",
+    "sha": "de49f4cf102b06724592538041ad11bb1f882138"
+  },
+  {
+    "file": "spec-svg/scene-12_evolution-finale/layers/20_skin.svg",
+    "url": "https://raw.githubusercontent.com/bizonvibe/ocean-animations/129c98bafa0397eaad29e8a1fe05fc287fd860e8/projects/deep-sea-sharks/01_evolutionary-philosophy/scene-12_evolution-finale/layers/20_skin.svg",
+    "sha": "529fdd6acb834618ff4ec2e3a93c3f42d196ca36"
+  },
+  {
+    "file": "spec-svg/scene-12_evolution-finale/layers/30_eye.svg",
+    "url": "https://raw.githubusercontent.com/bizonvibe/ocean-animations/129c98bafa0397eaad29e8a1fe05fc287fd860e8/projects/deep-sea-sharks/01_evolutionary-philosophy/scene-12_evolution-finale/layers/30_eye.svg",
+    "sha": "f4040556d588fdf5147f1abc134d183bd71f45ed"
+  },
+  {
+    "file": "spec-svg/scene-12_evolution-finale/layers/35_reflection.svg",
+    "url": "https://raw.githubusercontent.com/bizonvibe/ocean-animations/129c98bafa0397eaad29e8a1fe05fc287fd860e8/projects/deep-sea-sharks/01_evolutionary-philosophy/scene-12_evolution-finale/layers/35_reflection.svg",
+    "sha": "c3b598c7902d2c3e84603c7ae02f39de73a6a3a0"
+  },
+  {
+    "file": "stock/гренландская-акула-в-глубине.mp4",
+    "url": "https://raw.githubusercontent.com/bizonvibe/ocean-stocks-video/77ccb9591666e696f4399c98707737b94a335ef1/%D0%90%D0%9A%D0%A3%D0%9B%D0%AB%20%D0%93%D0%9B%D0%A3%D0%91%D0%9E%D0%9A%D0%9E%D0%92%D0%9E%D0%94%D0%AC%D0%AF%3A%20%D0%A2%D0%A0%D0%98%D0%A3%D0%9C%D0%A4%20%D0%92%20%D0%90%D0%91%D0%A1%D0%9E%D0%9B%D0%AE%D0%A2%D0%9D%D0%9E%D0%99%20%D0%A2%D0%AC%D0%9C%D0%95/01%20%D0%9A%D1%80%D1%8E%D1%87%D0%BE%D0%BA%20%E2%80%94%20%D0%98%D0%BD%D0%B0%D1%8F%20%D1%8D%D0%B2%D0%BE%D0%BB%D1%8E%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D0%B0%D1%8F%20%D1%84%D0%B8%D0%BB%D0%BE%D1%81%D0%BE%D1%84%D0%B8%D1%8F/%D0%B3%D1%80%D0%B5%D0%BD%D0%BB%D0%B0%D0%BD%D0%B4%D1%81%D0%BA%D0%B0%D1%8F-%D0%B0%D0%BA%D1%83%D0%BB%D0%B0-%D0%B2-%D0%B3%D0%BB%D1%83%D0%B1%D0%B8%D0%BD%D0%B5.mp4",
+    "sha": "769ddabff5b0498bbb3fb08a08894e84da4db908"
+  },
+  {
+    "file": "stock/ии-глаз-гренландской-акулы-с-веслоногим-рачком.jpg",
+    "url": "https://raw.githubusercontent.com/bizonvibe/ocean-stocks-video/77ccb9591666e696f4399c98707737b94a335ef1/%D0%90%D0%9A%D0%A3%D0%9B%D0%AB%20%D0%93%D0%9B%D0%A3%D0%91%D0%9E%D0%9A%D0%9E%D0%92%D0%9E%D0%94%D0%AC%D0%AF%3A%20%D0%A2%D0%A0%D0%98%D0%A3%D0%9C%D0%A4%20%D0%92%20%D0%90%D0%91%D0%A1%D0%9E%D0%9B%D0%AE%D0%A2%D0%9D%D0%9E%D0%99%20%D0%A2%D0%AC%D0%9C%D0%95/01%20%D0%9A%D1%80%D1%8E%D1%87%D0%BE%D0%BA%20%E2%80%94%20%D0%98%D0%BD%D0%B0%D1%8F%20%D1%8D%D0%B2%D0%BE%D0%BB%D1%8E%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D0%B0%D1%8F%20%D1%84%D0%B8%D0%BB%D0%BE%D1%81%D0%BE%D1%84%D0%B8%D1%8F/%D0%B8%D0%B8-%D0%B3%D0%BB%D0%B0%D0%B7-%D0%B3%D1%80%D0%B5%D0%BD%D0%BB%D0%B0%D0%BD%D0%B4%D1%81%D0%BA%D0%BE%D0%B9-%D0%B0%D0%BA%D1%83%D0%BB%D1%8B-%D1%81-%D0%B2%D0%B5%D1%81%D0%BB%D0%BE%D0%BD%D0%BE%D0%B3%D0%B8%D0%BC-%D1%80%D0%B0%D1%87%D0%BA%D0%BE%D0%BC.jpg",
+    "sha": "1a52a77637128c9ac9e4060f5e78d4ec04aa996c"
+  },
+  {
+    "file": "stock/глубоководная-акула-в-луче-аппарата.jpg",
+    "url": "https://raw.githubusercontent.com/bizonvibe/ocean-stocks-video/77ccb9591666e696f4399c98707737b94a335ef1/%D0%90%D0%9A%D0%A3%D0%9B%D0%AB%20%D0%93%D0%9B%D0%A3%D0%91%D0%9E%D0%9A%D0%9E%D0%92%D0%9E%D0%94%D0%AC%D0%AF%3A%20%D0%A2%D0%A0%D0%98%D0%A3%D0%9C%D0%A4%20%D0%92%20%D0%90%D0%91%D0%A1%D0%9E%D0%9B%D0%AE%D0%A2%D0%9D%D0%9E%D0%99%20%D0%A2%D0%AC%D0%9C%D0%95/08%20%D0%A4%D0%B8%D0%BD%D0%B0%D0%BB%20%E2%80%94%20%D0%97%D0%B5%D1%80%D0%BA%D0%B0%D0%BB%D0%BE%20%D1%87%D0%B5%D0%BB%D0%BE%D0%B2%D0%B5%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D1%81%D1%82%D1%80%D0%B0%D1%85%D0%B0%20%D0%B8%20%D1%82%D1%80%D0%B8%D1%83%D0%BC%D1%84%20%D0%B6%D0%B8%D0%B7%D0%BD%D0%B8/%D0%B3%D0%BB%D1%83%D0%B1%D0%BE%D0%BA%D0%BE%D0%B2%D0%BE%D0%B4%D0%BD%D0%B0%D1%8F-%D0%B0%D0%BA%D1%83%D0%BB%D0%B0-%D0%B2-%D0%BB%D1%83%D1%87%D0%B5-%D0%B0%D0%BF%D0%BF%D0%B0%D1%80%D0%B0%D1%82%D0%B0.jpg",
+    "sha": "b169684af519f768fd5a3ae78f7daca454d86d05"
+  },
+  {
+    "file": "stock/ии-рифовая-акула-над-коралловым-рифом.jpg",
+    "url": "https://raw.githubusercontent.com/bizonvibe/ocean-stocks-video/77ccb9591666e696f4399c98707737b94a335ef1/%D0%90%D0%9A%D0%A3%D0%9B%D0%AB%20%D0%93%D0%9B%D0%A3%D0%91%D0%9E%D0%9A%D0%9E%D0%92%D0%9E%D0%94%D0%AC%D0%AF%3A%20%D0%A2%D0%A0%D0%98%D0%A3%D0%9C%D0%A4%20%D0%92%20%D0%90%D0%91%D0%A1%D0%9E%D0%9B%D0%AE%D0%A2%D0%9D%D0%9E%D0%99%20%D0%A2%D0%AC%D0%9C%D0%95/01%20%D0%9A%D1%80%D1%8E%D1%87%D0%BE%D0%BA%20%E2%80%94%20%D0%98%D0%BD%D0%B0%D1%8F%20%D1%8D%D0%B2%D0%BE%D0%BB%D1%8E%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D0%B0%D1%8F%20%D1%84%D0%B8%D0%BB%D0%BE%D1%81%D0%BE%D1%84%D0%B8%D1%8F/%D0%B8%D0%B8-%D1%80%D0%B8%D1%84%D0%BE%D0%B2%D0%B0%D1%8F-%D0%B0%D0%BA%D1%83%D0%BB%D0%B0-%D0%BD%D0%B0%D0%B4-%D0%BA%D0%BE%D1%80%D0%B0%D0%BB%D0%BB%D0%BE%D0%B2%D1%8B%D0%BC-%D1%80%D0%B8%D1%84%D0%BE%D0%BC.jpg",
+    "sha": "c6d2f9b6b5475146297d0979c5f667d729310fd5"
+  },
+  {
+    "file": "stock/noaa-reef-sharks.mp4",
+    "source": "https://videos.fisheries.noaa.gov/detail/video/4651707268001/b-roll%3A-sharks",
+    "sha256": "cd2bd19242545a1c18a465a127870673710f945cacdfd558d09fdd596e8aeae7"
+  },
+  {
+    "file": "stock/noaa-gray-reef-shark.png",
+    "source": "https://commons.wikimedia.org/wiki/File:NOAA_diver_grey_reef_shark_Baker_Island_2023.png",
+    "sha256": "2e50f6bc3692e338a598d73fe7e14595d45e5efb95939e8a997f1c908c87e48c"
+  },
+  {
+    "file": "stock/съемка-в-средних-слоях-океана.mp4",
+    "url": "https://raw.githubusercontent.com/bizonvibe/ocean-stocks-video/77ccb9591666e696f4399c98707737b94a335ef1/%D0%90%D0%9A%D0%A3%D0%9B%D0%AB%20%D0%93%D0%9B%D0%A3%D0%91%D0%9E%D0%9A%D0%9E%D0%92%D0%9E%D0%94%D0%AC%D0%AF%3A%20%D0%A2%D0%A0%D0%98%D0%A3%D0%9C%D0%A4%20%D0%92%20%D0%90%D0%91%D0%A1%D0%9E%D0%9B%D0%AE%D0%A2%D0%9D%D0%9E%D0%99%20%D0%A2%D0%AC%D0%9C%D0%95/02%20%D0%A1%D1%83%D0%BC%D0%B5%D1%80%D0%B5%D1%87%D0%BD%D0%B0%D1%8F%20%D0%B7%D0%BE%D0%BD%D0%B0%20%E2%80%94%20%D0%9E%D1%80%D1%83%D0%B6%D0%B8%D0%B5%20%D0%B8%D0%B7%20%D1%81%D0%B2%D0%B5%D1%82%D0%B0%20%D0%B8%20%D0%BC%D0%B0%D1%81%D0%BA%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0%20%D1%81%D0%B8%D0%BB%D1%83%D1%8D%D1%82%D0%B0/%D1%81%D1%8A%D0%B5%D0%BC%D0%BA%D0%B0-%D0%B2-%D1%81%D1%80%D0%B5%D0%B4%D0%BD%D0%B8%D1%85-%D1%81%D0%BB%D0%BE%D1%8F%D1%85-%D0%BE%D0%BA%D0%B5%D0%B0%D0%BD%D0%B0.mp4",
+    "sha": "2c96ebb01d292faf335f1d87d5169a106cde2e1e"
+  },
+  {
+    "file": "stock/ии-лучи-солнца-гаснут-в-темно-синей-воде.jpg",
+    "url": "https://raw.githubusercontent.com/bizonvibe/ocean-stocks-video/77ccb9591666e696f4399c98707737b94a335ef1/%D0%90%D0%9A%D0%A3%D0%9B%D0%AB%20%D0%93%D0%9B%D0%A3%D0%91%D0%9E%D0%9A%D0%9E%D0%92%D0%9E%D0%94%D0%AC%D0%AF%3A%20%D0%A2%D0%A0%D0%98%D0%A3%D0%9C%D0%A4%20%D0%92%20%D0%90%D0%91%D0%A1%D0%9E%D0%9B%D0%AE%D0%A2%D0%9D%D0%9E%D0%99%20%D0%A2%D0%AC%D0%9C%D0%95/01%20%D0%9A%D1%80%D1%8E%D1%87%D0%BE%D0%BA%20%E2%80%94%20%D0%98%D0%BD%D0%B0%D1%8F%20%D1%8D%D0%B2%D0%BE%D0%BB%D1%8E%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D0%B0%D1%8F%20%D1%84%D0%B8%D0%BB%D0%BE%D1%81%D0%BE%D1%84%D0%B8%D1%8F/%D0%B8%D0%B8-%D0%BB%D1%83%D1%87%D0%B8-%D1%81%D0%BE%D0%BB%D0%BD%D1%86%D0%B0-%D0%B3%D0%B0%D1%81%D0%BD%D1%83%D1%82-%D0%B2-%D1%82%D0%B5%D0%BC%D0%BD%D0%BE-%D1%81%D0%B8%D0%BD%D0%B5%D0%B9-%D0%B2%D0%BE%D0%B4%D0%B5.jpg",
+    "sha": "c86806cd520060c755fe75980409d60944b718a9"
+  },
+  {
+    "file": "stock/морской-снег-в-толще-воды.mp4",
+    "url": "https://raw.githubusercontent.com/bizonvibe/ocean-stocks-video/77ccb9591666e696f4399c98707737b94a335ef1/%D0%90%D0%9A%D0%A3%D0%9B%D0%AB%20%D0%93%D0%9B%D0%A3%D0%91%D0%9E%D0%9A%D0%9E%D0%92%D0%9E%D0%94%D0%AC%D0%AF%3A%20%D0%A2%D0%A0%D0%98%D0%A3%D0%9C%D0%A4%20%D0%92%20%D0%90%D0%91%D0%A1%D0%9E%D0%9B%D0%AE%D0%A2%D0%9D%D0%9E%D0%99%20%D0%A2%D0%AC%D0%9C%D0%95/05%20%D0%98%D1%81%D0%BA%D1%83%D1%81%D1%81%D1%82%D0%B2%D0%BE%20%D0%B3%D0%BE%D0%BB%D0%BE%D0%B4%D0%B0%20%E2%80%94%20%D0%9A%D0%B0%D1%82%D0%B0%D0%BF%D1%83%D0%BB%D1%8C%D1%82%D0%BD%D1%8B%D0%B5%20%D1%87%D0%B5%D0%BB%D1%8E%D1%81%D1%82%D0%B8%20%D0%B8%20%D0%BC%D0%BE%D1%80%D1%81%D0%BA%D0%BE%D0%B9%20%D1%81%D0%BD%D0%B5%D0%B3/%D0%BC%D0%BE%D1%80%D1%81%D0%BA%D0%BE%D0%B9-%D1%81%D0%BD%D0%B5%D0%B3-%D0%B2-%D1%82%D0%BE%D0%BB%D1%89%D0%B5-%D0%B2%D0%BE%D0%B4%D1%8B.mp4",
+    "sha": "3790ef13848617ef53d19523bc21f1e4625c3909"
+  },
+  {
+    "file": "stock/глубоководная-акула-отряда-катранообразных.mp4",
+    "url": "https://raw.githubusercontent.com/bizonvibe/ocean-stocks-video/77ccb9591666e696f4399c98707737b94a335ef1/%D0%90%D0%9A%D0%A3%D0%9B%D0%AB%20%D0%93%D0%9B%D0%A3%D0%91%D0%9E%D0%9A%D0%9E%D0%92%D0%9E%D0%94%D0%AC%D0%AF%3A%20%D0%A2%D0%A0%D0%98%D0%A3%D0%9C%D0%A4%20%D0%92%20%D0%90%D0%91%D0%A1%D0%9E%D0%9B%D0%AE%D0%A2%D0%9D%D0%9E%D0%99%20%D0%A2%D0%AC%D0%9C%D0%95/03%20%D0%97%D0%B5%D1%80%D0%BA%D0%B0%D0%BB%D0%B0%20%D1%82%D1%8C%D0%BC%D1%8B%20%E2%80%94%20%D0%97%D1%80%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%B2%20%D0%BF%D0%BE%D0%BB%D1%83%D0%BC%D1%80%D0%B0%D0%BA%D0%B5%20%D0%B8%20%D1%88%D0%B5%D1%81%D1%82%D0%BE%D0%B5%20%D1%87%D1%83%D0%B2%D1%81%D1%82%D0%B2%D0%BE/%D0%B3%D0%BB%D1%83%D0%B1%D0%BE%D0%BA%D0%BE%D0%B2%D0%BE%D0%B4%D0%BD%D0%B0%D1%8F-%D0%B0%D0%BA%D1%83%D0%BB%D0%B0-%D0%BE%D1%82%D1%80%D1%8F%D0%B4%D0%B0-%D0%BA%D0%B0%D1%82%D1%80%D0%B0%D0%BD%D0%BE%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D1%85.mp4",
+    "sha": "e2d5c87267766fc881aefb973d9ec1bd2380d785"
+  },
+  {
+    "file": "stock/земля-из-космоса-артемида-2.jpg",
+    "url": "https://raw.githubusercontent.com/bizonvibe/ocean-stocks-video/77ccb9591666e696f4399c98707737b94a335ef1/%D0%90%D0%9A%D0%A3%D0%9B%D0%AB%20%D0%93%D0%9B%D0%A3%D0%91%D0%9E%D0%9A%D0%9E%D0%92%D0%9E%D0%94%D0%AC%D0%AF%3A%20%D0%A2%D0%A0%D0%98%D0%A3%D0%9C%D0%A4%20%D0%92%20%D0%90%D0%91%D0%A1%D0%9E%D0%9B%D0%AE%D0%A2%D0%9D%D0%9E%D0%99%20%D0%A2%D0%AC%D0%9C%D0%95/01%20%D0%9A%D1%80%D1%8E%D1%87%D0%BE%D0%BA%20%E2%80%94%20%D0%98%D0%BD%D0%B0%D1%8F%20%D1%8D%D0%B2%D0%BE%D0%BB%D1%8E%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D0%B0%D1%8F%20%D1%84%D0%B8%D0%BB%D0%BE%D1%81%D0%BE%D1%84%D0%B8%D1%8F/%D0%B7%D0%B5%D0%BC%D0%BB%D1%8F-%D0%B8%D0%B7-%D0%BA%D0%BE%D1%81%D0%BC%D0%BE%D1%81%D0%B0-%D0%B0%D1%80%D1%82%D0%B5%D0%BC%D0%B8%D0%B4%D0%B0-2.jpg",
+    "sha": "7f70a475c7ecdd9a576caea481ecdbcf0ffff4c4"
+  },
+  {
+    "file": "audio/01 Inspired.mp3",
+    "url": "https://raw.githubusercontent.com/bizonvibe/ocean-music-sounds/3a7767b956778725bf0f61f04629237b2705f3ff/%D0%90%D0%BA%D1%83%D0%BB%D1%8B%20%D0%B3%D0%BB%D1%83%D0%B1%D0%BE%D0%BA%D0%BE%D0%B2%D0%BE%D0%B4%D1%8C%D1%8F/01%20%D0%98%D0%BD%D0%B0%D1%8F%20%D1%8D%D0%B2%D0%BE%D0%BB%D1%8E%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D0%B0%D1%8F%20%D1%84%D0%B8%D0%BB%D0%BE%D1%81%D0%BE%D1%84%D0%B8%D1%8F/01%20Inspired.mp3",
+    "sha": "fae8912b0a99010f1703942f85ddb4a7e8d0bed0"
+  },
+  {
+    "file": "audio/02 Shadowlands 1 - Horizon.mp3",
+    "url": "https://raw.githubusercontent.com/bizonvibe/ocean-music-sounds/3a7767b956778725bf0f61f04629237b2705f3ff/%D0%90%D0%BA%D1%83%D0%BB%D1%8B%20%D0%B3%D0%BB%D1%83%D0%B1%D0%BE%D0%BA%D0%BE%D0%B2%D0%BE%D0%B4%D1%8C%D1%8F/01%20%D0%98%D0%BD%D0%B0%D1%8F%20%D1%8D%D0%B2%D0%BE%D0%BB%D1%8E%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D0%B0%D1%8F%20%D1%84%D0%B8%D0%BB%D0%BE%D1%81%D0%BE%D1%84%D0%B8%D1%8F/02%20Shadowlands%201%20-%20Horizon.mp3",
+    "sha": "f769bd6a1e5bb128d9cc04204b027a14c1d2dc75"
+  },
+  {
+    "file": "voice.wav",
+    "url": "https://raw.githubusercontent.com/bizonvibe/ocean-production/b9954b84ba0e2dfb4ea10beacdf25ffb2c05ee7f/voice/deepwater-sharks/01/voice.wav",
+    "sha": "15a3775c1cc820da26dde7f76b6e4a6e9180e212"
+  }
+]

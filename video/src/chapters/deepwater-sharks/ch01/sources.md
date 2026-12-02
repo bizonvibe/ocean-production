@@ -1,33 +1,35 @@
-# Акулы глубоководья. Глава 1
+# Акулы глубоководья. Глава 1. Иная эволюционная философия
 
-Хронометраж — 1:40. Дословная запись Orus начинается в первом кадре. Из исходного WAV убраны 230 мс тишины. Исходный текст и синтез сохранены.
+[Скачать главу MP4](deepwater-sharks-ch01.mp4) · [Монтаж по словам](timeline.ts) · [Тайминги WhisperX](voice.captions.json)
 
-| Категория | Длительность |
-|---|---:|
-| Анимации из SVG-слоёв Ocean Animations | 61.63 с |
-| Документальные видео Ocean Stocks Video | 22.00 с |
-| Стоковые фотографии Ocean Stocks Video | 8.57 с |
-| Готовые реконструкции Ocean Stocks Video | 7.80 с |
+Длительность 1:40, 1920×1080, 30 кадров/с. Orus читает дословный текст сценария. Голос и документальная съёмка гренландской акулы начинаются с первого кадра. Из исходной записи убраны 230 мс начальной тишины. 12 сцен ТЗ адаптированы к фактическому темпу диктора. У анатомических схем и сравнений используются предусмотренные ТЗ подписи. [ТЗ и SVG](https://github.com/bizonvibe/ocean-animations/tree/129c98bafa0397eaad29e8a1fe05fc287fd860e8/projects/deep-sea-sharks/01_evolutionary-philosophy)
 
-Глава начинается с документальной съёмки гренландской акулы. [Монтажный план](edit.json) содержит кадр склейки и исходные тайминги ключевых слов. [Композиции SVG](layers.tsx) задают движение и моменты появления каждого слоя, в том числе телескопа, рифовой акулы, шкалы глубины, температуры и четырёх адаптаций. Один и тот же слой с телом гренландской акулы используется только в сцене её появления. Сцены Галилея и сравнения скорости используют остальные слои. Оценка возраста в готовом ТЗ отличается от абсолютных дат первоначального сценария. Порядок визуальных планов в начале следует словам диктора.
+| Материал | Кадры | Секунды | Доля |
+|---|---:|---:|---:|
+| Анимация Remotion | 1800 | 60 | 60% |
+| Документальное видео | 600 | 20 | 20% |
+| Стоковые фотографии | 300 | 10 | 10% |
+| ИИ-изображения | 300 | 10 | 10% |
 
 ## Изображение
 
-- Девять анимаций собраны в Remotion из отдельных SVG-слоёв Ocean Animations. Тестовые MP4 из репозитория отсутствуют на таймлайне. [Папка сцен](https://github.com/bizonvibe/ocean-animations/tree/a184420f/projects/deep-sea-sharks/01_evolutionary-philosophy)
-- Гренландская акула. NOAA Ocean Exploration, Northeast U.S. Canyons Expedition 2013, public domain. [Источник](https://oceanexplorer.noaa.gov/multimedia/video-playlist-ex1304-greenlandshark/)
-- Средние слои океана и глубоководная акула. NOAA Ocean Exploration, Deep Connections 2019, public domain. [Средние слои](https://oceanexplorer.noaa.gov/multimedia/video-playlist-column-midwaterex/) · [Акула](https://oceanexplorer.noaa.gov/multimedia/video-shorts-ex1905-dogfish-shark/)
-- Морской снег. NOAA/UAF/Oceaneering, public domain. [Источник](https://oceanexplorer.noaa.gov/multimedia/explorations-19gulfofalaska-logs-aug1-media-video-marine-snow/)
-- Фото глубоководной акулы. NOAA Ocean Exploration, Beyond the Blue 2025, public domain. [Источник](https://oceanexplorer.noaa.gov/multimedia/deep-sea-shark/)
-- Земля. NASA / экипаж Artemis II. [Источник](https://images.nasa.gov/details/art002e000192) · [Условия использования](https://www.nasa.gov/nasa-brand-center/images-and-media/)
-- Глаз гренландской акулы и рифовая акула. Готовые реконструкции OpenAI ImageGen из Ocean Stocks Video, с пометкой «AI-generated reconstruction». [Условия использования](https://openai.com/policies/terms-of-use/)
+- Гренландская акула. NOAA Ocean Exploration, Northeast U.S. Canyons Expedition 2013. [Съёмка](https://oceanexplorer.noaa.gov/multimedia/video-playlist-ex1304-greenlandshark/)
+- Акула на рифе. NOAA Fisheries. [Съёмка](https://videos.fisheries.noaa.gov/detail/video/4651707268001/b-roll%3A-sharks) · [Фотография с острова Бейкер](https://commons.wikimedia.org/wiki/File:NOAA_diver_grey_reef_shark_Baker_Island_2023.png)
+- Средние слои океана и глубоководная акула. NOAA Ocean Exploration, Deep Connections 2019. [Средние слои](https://oceanexplorer.noaa.gov/multimedia/video-playlist-column-midwaterex/) · [Акула](https://oceanexplorer.noaa.gov/multimedia/video-shorts-ex1905-dogfish-shark/)
+- Морской снег. NOAA / UAF / Oceaneering. [Съёмка](https://oceanexplorer.noaa.gov/multimedia/explorations-19gulfofalaska-logs-aug1-media-video-marine-snow/)
+- Глубоководная акула. NOAA Ocean Exploration, Beyond the Blue 2025. [Фотография](https://oceanexplorer.noaa.gov/multimedia/deep-sea-shark/)
+- Земля. NASA / экипаж Artemis II. [Фотография](https://images.nasa.gov/details/art002e000192) · [Условия использования](https://www.nasa.gov/nasa-brand-center/images-and-media/)
+- Глаз гренландской акулы, рифовая акула и лучи в глубине. Реконструкции OpenAI ImageGen из Ocean Stocks Video. [Условия использования](https://openai.com/policies/terms-of-use/)
 
-## Музыка
+## Звук
 
-Использованы два трека Ocean Music Sounds, Kevin MacLeod, Incompetech, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Подложки сведены с плавным переходом.
+Оба трека Kevin MacLeod (Incompetech) из Ocean Music Sounds. Первый затихает до отметки 00:12, затем второй набирает громкость с нуля. С 01:35 музыка постепенно затихает до нуля к концу главы. [Inspired](https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1600022) · [Shadowlands 1 — Horizon](https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1700034) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
-- [Inspired](https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1600022)
-- [Shadowlands 1 - Horizon](https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1700034)
+## Сборка
 
-Для локального предпросмотра сложить файлы по путям из `edit.json` под `video/public/projects/deepwater-sharks/ch01/`. Из `voice.wav` подготовить `voice-trim-230ms.wav` командой `ffmpeg -ss 0.23 -i voice.wav -c:a pcm_s16le voice-trim-230ms.wav`.
+В каталоге `video/` с установленными зависимостями и FFmpeg поместить два исходника NOAA Fisheries в пути `stock/` под `public/projects/deepwater-sharks/ch01/`. Остальные материалы скачивает `prepare.py` по закреплённым версиям. [Файлы и хеши](media.json)
 
-SVG-слои из каталогов `scene-*/layers/` коммита Ocean Animations `a184420f` кладутся в `video/public/projects/deepwater-sharks/ch01/svg/` с сохранением структуры каталогов.
+```bash
+python3 src/chapters/deepwater-sharks/ch01/prepare.py
+CONCURRENCY=2 scripts/render.sh DeepwaterSharks-ch01 deepwater-sharks-ch01
+```

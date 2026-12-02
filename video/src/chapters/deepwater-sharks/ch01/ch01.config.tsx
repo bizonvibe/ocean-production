@@ -1,46 +1,34 @@
-import {SharkLayers, type SharkScene} from './layers';
-import type {ChapterConfig} from '../../../chapter/types';
-import type {SceneSpec} from '../../../templates/types';
+import {AbsoluteFill, Audio, Sequence, staticFile} from 'remotion';
 import {musicVolumeFor} from '../../../chapter/build';
-import edit from './edit.json';
+import {FootageLayer} from '../../../templates/Footage';
+import {fonts} from '../../../theme';
+import {SharkLayers} from './layers';
+import {durations, edit, total} from './timeline';
 
 const base = 'projects/deepwater-sharks/ch01';
-const totalSeconds = edit[edit.length - 1].end;
-const voiceTrimSeconds = 0.23;
-const voiceFile = `voice-trim-${Math.round(voiceTrimSeconds * 1000)}ms.wav`;
-const tailFrames = 17;
+const transition = 12 * 30;
+const fadeFrames = 5 * 30;
+const clamp = (n: number) => Math.max(0, Math.min(1,n));
 
-export const deepwaterSharksCh01: ChapterConfig = {
-	id: 'DeepwaterSharks-ch01',
-	voiceover: {src: `${base}/${voiceFile}`, durationMs: 99421},
-	leadInFrames: 0,
-	tailFrames,
-	fadeEdges: false,
-	crossfadeFrames: 0,
-	stockTarget: 0.39,
-	shots: edit.map(({frame, file, kind, credit, start, scene}, index): SceneSpec => {
-		const durationInFrames = (edit[index + 1]?.frame ?? Math.round(totalSeconds * 30)) - frame;
-		const src = `${base}/${file ?? ""}`;
-		if (kind === 'animation') {
-			return {
-				type: 'custom',
-				durationInFrames,
-				component: () => <SharkLayers scene={scene as SharkScene} />,
-			};
-		}
-		return {
-			type: 'footage',
-			durationInFrames,
-			footage: {src, kind: kind === 'image' ? 'image' : 'video', credit: credit ?? '', startFromSeconds: start, zoom: kind === 'image' ? [1, 1.045] : undefined},
-		};
-	}),
-	music: {
-		src: `${base}/audio/01 Inspired.mp3`, volume: musicVolumeFor(-13.3),
-		once: true, fadeOutAtMs: 12000, fadeOutSeconds: 5,
-	},
-	sfx: [{
-		src: `${base}/audio/02 Shadowlands 1 - Horizon.mp3`,
-		atMs: 7000, durationSeconds: totalSeconds - 7,
-		volume: musicVolumeFor(-16.4), fadeInSeconds: 5,
-	}],
-};
+export const ChapterOne: React.FC = () => <AbsoluteFill style={{background:'#04101b'}}>
+	{edit.map((shot,i) => <Sequence key={shot.frame} from={shot.frame} durationInFrames={durations[i]}
+		name={shot.kind === 'animation' ? shot.scene : shot.src}>
+		{shot.kind === 'animation' ? <SharkLayers shot={shot} duration={durations[i]} /> : <>
+			<FootageLayer showCredit={false} footage={{
+				src:`${base}/stock/${shot.src}`, credit:shot.credit,
+				kind:shot.kind === 'video' ? 'video' : 'image', startFromSeconds:shot.offset,
+				zoom:shot.kind === 'video' ? [1,1.025] : [1.01,1.075], panX:-9, dim:.025,
+			}}/>
+			<div style={{position:'absolute',bottom:24,right:36,fontFamily:fonts.body,fontSize:20,color:'#fff'}}>{shot.credit}</div>
+		</>}
+	</Sequence>)}
+	<Audio src={staticFile(`${base}/voice-trim-230ms.wav`)}/>
+	<Sequence durationInFrames={transition} name="Inspired">
+		<Audio src={staticFile(`${base}/audio/01 Inspired.mp3`)}
+			volume={f => musicVolumeFor(-13.3)*clamp((transition-1-f)/fadeFrames)}/>
+	</Sequence>
+	<Sequence from={transition} durationInFrames={total-transition} name="Shadowlands 1 — Horizon">
+		<Audio src={staticFile(`${base}/audio/02 Shadowlands 1 - Horizon.mp3`)}
+			volume={f => musicVolumeFor(-16.4)*clamp(f/fadeFrames)*clamp((total-transition-1-f)/(fadeFrames-1))}/>
+	</Sequence>
+</AbsoluteFill>;
