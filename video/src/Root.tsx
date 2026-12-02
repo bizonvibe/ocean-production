@@ -1,3 +1,5 @@
+import {ChapterThree} from './chapters/deepwater-sharks/ch03/ch03.config';
+import {total as sensesFrames} from './chapters/deepwater-sharks/ch03/timeline';
 import {ChapterTwo} from './chapters/deepwater-sharks/ch02/ChapterTwo';
 import {durationInFrames as twilightFrames} from './chapters/deepwater-sharks/ch02/Timeline';
 import {TwilightAnimation} from './chapters/deepwater-sharks/ch02/TwilightAnimation';
@@ -52,6 +54,7 @@ const CHAPTERS: ChapterConfig[] = [exampleCh01, spermWhaleCh01, spermWhaleCh02, 
 export const RemotionRoot: React.FC = () => (
 	<>
         <Composition id="DeepwaterSharks-ch01" component={ChapterOne} durationInFrames={evolutionFrames} {...VIDEO} />
+        <Composition id="DeepwaterSharks-ch03" component={ChapterThree} durationInFrames={sensesFrames} {...VIDEO} />
         <Composition id="DeepwaterSharks-ch02" component={ChapterTwo} durationInFrames={twilightFrames} {...VIDEO} />
         <Composition id="DeepwaterSharks-ch02-AnimationTest" component={TwilightAnimation} durationInFrames={2100} defaultProps={{test: true}} {...VIDEO} />
         <Composition id="DeepwaterSharks-ch02-Animation" component={TwilightAnimation} durationInFrames={9000} defaultProps={{test: false}} {...VIDEO} />
