@@ -1,0 +1,40 @@
+import {AbsoluteFill, Easing, Img, interpolate, staticFile, useCurrentFrame} from 'remotion';
+import cues from './animation-cues.json';
+
+type Layer = {name: string; cue?: number; drift?: number};
+
+const scenes: Record<number, Layer[]> = {
+	1: [{name: '20_subject', drift: 20}, {name: '40_pressure', cue: 11}],
+	2: [{name: '20_area', cue: 31}, {name: '30_loads', cue: 36}, {name: '60_annotation', cue: 26}],
+	3: [{name: '20_protein', cue: 55, drift: 8}, {name: '30_solutes', cue: 68, drift: 12}],
+	4: [{name: '20_protein', cue: 88, drift: 8}, {name: '30_solutes', cue: 96}, {name: '60_annotation', cue: 103}],
+	5: [{name: '20_protein', drift: 8}, {name: '30_solutes', cue: 108}, {name: '60_annotation', cue: 118}],
+	6: [{name: '20_subject', drift: 12}],
+	7: [{name: '20_subject', drift: 20}, {name: '45_rhythm', cue: 169}],
+	8: [{name: '20_subject', drift: 16}, {name: '60_hypothesis'}],
+	9: [{name: '20_subject', drift: 8}],
+	10: [{name: '20_ruler'}, {name: '40_segment', cue: 246}],
+	11: [{name: '20_timeline'}, {name: '40_range', cue: 258}, {name: '50_century', cue: 268}],
+	12: [{name: '20_timeline'}, {name: '40_range', cue: 287}, {name: '60_annotation', cue: 290}],
+};
+
+const clamp = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
+
+export const PressureArt: React.FC<{scene: number; start: number; duration: number}> = ({scene, start, duration}) => {
+	const frame = useCurrentFrame();
+	const chapterFrame = start + frame;
+	const folder = `scene-${String(scene).padStart(2, '0')}`;
+	const sceneCues = cues.find(item => item.scene === scene)?.cues ?? [];
+	const layers = [...scenes[scene], {name: '80_particles', drift: 18}];
+
+	return <AbsoluteFill style={{background: 'radial-gradient(ellipse at 48% 38%, #152f43 0%, #050e19 78%)', overflow: 'hidden'}}>
+		{layers.map(({name, cue, drift = 0}) => {
+			const anchor = sceneCues.find(item => item.wordIndex === cue)?.frame;
+			const visibility = anchor === undefined ? 1 : interpolate(chapterFrame, [anchor, anchor + 10], [.45, 1], {...clamp, easing: Easing.out(Easing.sin)});
+			const opacity = anchor !== undefined && chapterFrame < anchor ? 0 : visibility;
+			const pan = drift * interpolate(frame, [0, Math.max(1, duration - 1)], [-.5, .5], clamp);
+			return <Img key={name} src={staticFile(`projects/deepwater-sharks/ch04/svg/${folder}/layers/${name}.svg`)}
+				style={{position: 'absolute', inset: 0, width: '100%', height: '100%', opacity, transform: `translateX(${pan}px)`}}/>;
+		})}
+	</AbsoluteFill>;
+};
