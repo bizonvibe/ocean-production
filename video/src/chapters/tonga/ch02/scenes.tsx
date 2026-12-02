@@ -355,10 +355,12 @@ export const SceneBody: React.FC<P> = ({tz}) => {
 	const cav = p(t, 4.5, 5.2);
 	const squeeze = p(t, 7, 9, ease.inOutCubic);
 	const cs = mix(1, 0.25, squeeze);
+	// Камера: медленный наезд на грудь и голову — к полостям с воздухом (кадр всё время меняется).
+	const zoom = mix(1, 1.45, ease.inOutSine(p(t, 3.5, 9.5)));
 	return (
 		<Water depth={0.7}>
 			<Snow t={t} />
-			<svg width={1920} height={1080} style={{position: 'absolute', inset: 0}}>
+			<svg width={1920} height={1080} style={{position: 'absolute', inset: 0, transform: `scale(${zoom})`, transformOrigin: '960px 360px'}}>
 				<defs>
 					<clipPath id="ch02-body">
 						<circle cx={960} cy={210} r={78} />
