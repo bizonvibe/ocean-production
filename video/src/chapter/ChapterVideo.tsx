@@ -8,6 +8,7 @@ import {BarsScene, EndCardScene, FootageScene, StatScene, StatsScene, TitleScene
 import type {SceneSpec} from '../templates/types';
 import {colors} from '../theme';
 import {AccentWord} from './AccentWord';
+import {MUSIC_END_FADE} from './timing';
 import {PUSH_FRAMES, SubscribePush} from '../intro/SubscribePush';
 import {
 	accentTimeMs,
@@ -192,7 +193,11 @@ export const ChapterVideo: React.FC<{config: ChapterConfig}> = ({config}) => {
 						src={staticFile(s.src)}
 						volume={(f) => {
 							const fi = s.fadeInSeconds ? Math.min(1, f / Math.max(1, s.fadeInSeconds * 30)) : 1;
-							return (s.volume ?? 0.5) * fi * fi;
+							// Музыка (файлы из music/): за 5 с до конца главы плавно уходит в ноль (docs/03-montage-rules.md).
+							const isMusic = s.src.includes('/music/');
+							const left = total - (msToFrames(s.atMs) + f);
+							const fo = isMusic ? Math.min(1, Math.max(0, left / MUSIC_END_FADE)) : 1;
+							return (s.volume ?? 0.5) * fi * fi * fo * fo;
 						}}
 						trimBefore={s.startFromSeconds ? Math.round(s.startFromSeconds * 30) : undefined}
 					/>

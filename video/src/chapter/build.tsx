@@ -110,13 +110,14 @@ export const buildChapter = (c: ChapterInput): ChapterConfig => {
 		sfx.push({src: e.src, atMs: Math.round(inv(e.tz) * 1000), volume: e.volume});
 	}
 
-	// Сведение двух музык: вторая (extraSfx с crossfadeMusic) входит, первая уходит за то же время.
+	// Сведение двух музык (crossfadeMusic): первая плавно уходит в ноль, затем вторая плавно входит.
 	let music = c.music;
 	const second = sfx.find((s) => s.crossfadeMusic);
 	if (second && music) {
 		const x = second.crossfadeMusic!;
 		second.fadeInSeconds = second.fadeInSeconds ?? x;
-		music = {...music, fadeOutAtMs: second.atMs + x * 1000, fadeOutSeconds: x};
+		// Последовательно, без наложения: первый уходит в ноль к atMs второго, второй с этой точки набирает громкость.
+		music = {...music, fadeOutAtMs: second.atMs, fadeOutSeconds: x};
 	}
 
 	return {

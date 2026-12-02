@@ -133,6 +133,9 @@ export const voicePauses = (words: Word[], minPauseMs: number, voiceEndMs: numbe
  * Громкость музыки на кадре главы: всегда тише диктора, плавный вход и выход,
  * при boostInPauses — подъём в длинных паузах диктора (включая вставленные паузы).
  */
+/** Затухание музыки в финале главы, кадров (5 с). */
+export const MUSIC_END_FADE = 150;
+
 export const musicVolume = (c: ChapterConfig, m: MusicSpec) => {
 	const base = m.volume ?? 0.14;
 	const boost = m.boostVolume ?? 0.3;
@@ -162,7 +165,8 @@ export const musicVolume = (c: ChapterConfig, m: MusicSpec) => {
 			v = base + (boost - base) * Math.min(up, down);
 		}
 		const fadeIn = Math.min(1, f / 20);
-		const fadeOut = Math.min(1, Math.max(0, (total - f) / 40));
+		// Финал главы: за 5 с до конца музыка плавно уходит в ноль.
+		const fadeOut = Math.min(1, Math.max(0, (total - f) / MUSIC_END_FADE)) ** 2;
 		// Сведение со второй музыкой: плавный уход в тишину к fadeOutAtMs.
 		const xEnd = m.fadeOutAtMs !== undefined ? msToFrames(m.fadeOutAtMs) : Infinity;
 		const xLen = Math.max(1, Math.round((m.fadeOutSeconds ?? 5) * FPS));
