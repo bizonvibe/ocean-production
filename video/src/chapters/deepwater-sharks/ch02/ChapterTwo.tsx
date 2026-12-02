@@ -11,13 +11,13 @@ const limit = (n: number) => Math.max(0, Math.min(1, n));
 const crossfade = 6 * FPS;
 
 const Credit: React.FC<{text: string; left?: boolean}> = ({text, left}) => <div style={{
-	position:'absolute', bottom:24, ...(left ? {left:36} : {right:36}), fontFamily:fonts.body, fontSize:20,
-	background:'rgba(2,10,18,.65)', padding:'5px 12px', borderRadius:3, color:'#e0e8e8',
+	position:'absolute', bottom:24, ...(left ? {left:36} : {right:36}),
+	fontFamily:fonts.body, fontSize:20, color:'#fff',
 }}>{text}</div>;
 
 const Shot: React.FC<{shot: Cut; duration: number}> = ({shot, duration}) => {
 	const frame = useCurrentFrame();
-	if (shot.kind === 'animation') return <><ChapterArt shot={shot} length={duration}/><Credit text="Ocean Animations · схема"/></>;
+	if (shot.kind === 'animation') return <ChapterArt shot={shot} length={duration}/>;
 	if (shot.id === 'echogram') return <AbsoluteFill style={{background:'linear-gradient(140deg,#0b2935,#030c17)',fontFamily:fonts.body,color:'#eff6f5'}}>
 		<div style={{position:'absolute',top:180,left:96,fontSize:51}}>Слой организмов на эхограмме</div>
 		<div style={{position:'absolute',top:325,left:96,width:1728,height:405,overflow:'hidden'}}>
@@ -32,8 +32,7 @@ const Shot: React.FC<{shot: Cut; duration: number}> = ({shot, duration}) => {
 		startFromSeconds: shot.offset, dim: scientific ? 0 : .025,
 		fit: scientific ? 'contain' : 'cover', zoom: scientific ? [1, 1.012] : [1.015, 1.075],
 		origin: shot.origin, panX: scientific ? 0 : -10,
-		label: shot.kind === 'reconstruction' ? 'ИИ-реконструкция'
-			: shot.id === 'study' && frame >= wordFrame('2021') - shot.start ? '2021 · Dalatias licha' : undefined,
+		label: shot.id === 'study' && frame >= wordFrame('2021') - shot.start ? '2021 · Dalatias licha' : undefined,
 	}}/><Credit text={shot.credit!} left={shot.id === 'photophores'}/></>;
 };
 

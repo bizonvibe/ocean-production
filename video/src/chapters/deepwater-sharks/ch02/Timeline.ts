@@ -30,7 +30,7 @@ const video = (start: number, id: string, src: string, offset: number, credit: s
 const still = (start: number, id: string, src: string, credit: string, origin = 'center'): Cut =>
 	({start, id, kind: 'photo', src, credit, origin});
 const recon = (start: number, id: string, src: string, origin: string): Cut =>
-	({start, id, kind: 'reconstruction', src, credit: 'OpenAI ImageGen · Ocean Stocks Video', origin});
+	({start, id, kind: 'reconstruction', src, credit: 'Сгенерировано OpenAI', origin});
 
 export const cuts: Cut[] = [
 	art(0, 'depth', at('200'), at('метров')),
