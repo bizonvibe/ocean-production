@@ -1,0 +1,1101 @@
+[
+ {
+  "text": " Но",
+  "startMs": 331,
+  "endMs": 492,
+  "timestampMs": 411,
+  "confidence": 0.912
+ },
+ {
+  "text": " у",
+  "startMs": 552,
+  "endMs": 592,
+  "timestampMs": 572,
+  "confidence": 1.0
+ },
+ {
+  "text": " Слизня",
+  "startMs": 672,
+  "endMs": 1353,
+  "timestampMs": 1012,
+  "confidence": 0.919
+ },
+ {
+  "text": " есть",
+  "startMs": 1473,
+  "endMs": 1794,
+  "timestampMs": 1633,
+  "confidence": 0.716
+ },
+ {
+  "text": " соседи,",
+  "startMs": 1854,
+  "endMs": 2655,
+  "timestampMs": 2254,
+  "confidence": 0.99
+ },
+ {
+  "text": " способные",
+  "startMs": 2715,
+  "endMs": 3296,
+  "timestampMs": 3005,
+  "confidence": 0.967
+ },
+ {
+  "text": " вызвать",
+  "startMs": 3356,
+  "endMs": 3777,
+  "timestampMs": 3566,
+  "confidence": 0.9
+ },
+ {
+  "text": " настоящий",
+  "startMs": 3837,
+  "endMs": 4639,
+  "timestampMs": 4238,
+  "confidence": 0.963
+ },
+ {
+  "text": " ночной",
+  "startMs": 4679,
+  "endMs": 5059,
+  "timestampMs": 4869,
+  "confidence": 0.999
+ },
+ {
+  "text": " кошмар.",
+  "startMs": 5119,
+  "endMs": 6361,
+  "timestampMs": 5740,
+  "confidence": 0.996
+ },
+ {
+  "text": " Познакомьтесь",
+  "startMs": 6401,
+  "endMs": 7403,
+  "timestampMs": 6902,
+  "confidence": 0.956
+ },
+ {
+  "text": " с",
+  "startMs": 7463,
+  "endMs": 7503,
+  "timestampMs": 7483,
+  "confidence": 1.0
+ },
+ {
+  "text": " гигантскими",
+  "startMs": 7563,
+  "endMs": 8425,
+  "timestampMs": 7994,
+  "confidence": 0.968
+ },
+ {
+  "text": " амфиподами",
+  "startMs": 8485,
+  "endMs": 9747,
+  "timestampMs": 9116,
+  "confidence": 0.997
+ },
+ {
+  "text": " или",
+  "startMs": 9827,
+  "endMs": 10148,
+  "timestampMs": 9987,
+  "confidence": 0.9
+ },
+ {
+  "text": " бокоплавами.",
+  "startMs": 10208,
+  "endMs": 11590,
+  "timestampMs": 10899,
+  "confidence": 0.961
+ },
+ {
+  "text": " На",
+  "startMs": 11828,
+  "endMs": 11928,
+  "timestampMs": 11878,
+  "confidence": 0.954
+ },
+ {
+  "text": " пляже",
+  "startMs": 11988,
+  "endMs": 12428,
+  "timestampMs": 12208,
+  "confidence": 0.943
+ },
+ {
+  "text": " их",
+  "startMs": 12469,
+  "endMs": 12609,
+  "timestampMs": 12539,
+  "confidence": 0.793
+ },
+ {
+  "text": " сородичи",
+  "startMs": 12649,
+  "endMs": 13309,
+  "timestampMs": 12979,
+  "confidence": 1.0
+ },
+ {
+  "text": " –",
+  "startMs": 13369,
+  "endMs": 13389,
+  "timestampMs": 13379,
+  "confidence": 0.507
+ },
+ {
+  "text": " морские",
+  "startMs": 13429,
+  "endMs": 13869,
+  "timestampMs": 13649,
+  "confidence": 0.97
+ },
+ {
+  "text": " блохи,",
+  "startMs": 13949,
+  "endMs": 14650,
+  "timestampMs": 14299,
+  "confidence": 0.973
+ },
+ {
+  "text": " размером",
+  "startMs": 14690,
+  "endMs": 15190,
+  "timestampMs": 14940,
+  "confidence": 0.828
+ },
+ {
+  "text": " примерно",
+  "startMs": 15230,
+  "endMs": 15771,
+  "timestampMs": 15500,
+  "confidence": 0.836
+ },
+ {
+  "text": " зерны",
+  "startMs": 15891,
+  "endMs": 16251,
+  "timestampMs": 16071,
+  "confidence": 0.984
+ },
+ {
+  "text": " Шкариса.",
+  "startMs": 16291,
+  "endMs": 17492,
+  "timestampMs": 16891,
+  "confidence": 0.984
+ },
+ {
+  "text": " Обычные",
+  "startMs": 17532,
+  "endMs": 18032,
+  "timestampMs": 17782,
+  "confidence": 0.922
+ },
+ {
+  "text": " бокоплавы",
+  "startMs": 18072,
+  "endMs": 18673,
+  "timestampMs": 18372,
+  "confidence": 0.932
+ },
+ {
+  "text": " на",
+  "startMs": 18713,
+  "endMs": 18833,
+  "timestampMs": 18773,
+  "confidence": 0.975
+ },
+ {
+  "text": " дне",
+  "startMs": 18853,
+  "endMs": 19093,
+  "timestampMs": 18973,
+  "confidence": 0.897
+ },
+ {
+  "text": " безны",
+  "startMs": 19153,
+  "endMs": 19493,
+  "timestampMs": 19323,
+  "confidence": 0.932
+ },
+ {
+  "text": " горизонт,",
+  "startMs": 19533,
+  "endMs": 20194,
+  "timestampMs": 19863,
+  "confidence": 0.992
+ },
+ {
+  "text": " покрупнее,",
+  "startMs": 20214,
+  "endMs": 21234,
+  "timestampMs": 20724,
+  "confidence": 0.991
+ },
+ {
+  "text": " длиной",
+  "startMs": 21274,
+  "endMs": 21755,
+  "timestampMs": 21514,
+  "confidence": 0.927
+ },
+ {
+  "text": " в",
+  "startMs": 21795,
+  "endMs": 21835,
+  "timestampMs": 21815,
+  "confidence": 0.992
+ },
+ {
+  "text": " несколько",
+  "startMs": 21875,
+  "endMs": 22335,
+  "timestampMs": 22105,
+  "confidence": 0.881
+ },
+ {
+  "text": " сантиметров.",
+  "startMs": 22375,
+  "endMs": 23676,
+  "timestampMs": 23025,
+  "confidence": 0.967
+ },
+ {
+  "text": " А",
+  "startMs": 23716,
+  "endMs": 23776,
+  "timestampMs": 23746,
+  "confidence": 0.665
+ },
+ {
+  "text": " в",
+  "startMs": 23796,
+  "endMs": 23836,
+  "timestampMs": 23816,
+  "confidence": 0.734
+ },
+ {
+  "text": " соседнем",
+  "startMs": 23896,
+  "endMs": 24396,
+  "timestampMs": 24146,
+  "confidence": 0.894
+ },
+ {
+  "text": " жилобе",
+  "startMs": 24436,
+  "endMs": 24817,
+  "timestampMs": 24626,
+  "confidence": 0.982
+ },
+ {
+  "text": " Кермадек,",
+  "startMs": 24877,
+  "endMs": 25677,
+  "timestampMs": 25277,
+  "confidence": 0.963
+ },
+ {
+  "text": " на",
+  "startMs": 25717,
+  "endMs": 25777,
+  "timestampMs": 25747,
+  "confidence": 1.0
+ },
+ {
+  "text": " глубине",
+  "startMs": 25817,
+  "endMs": 26258,
+  "timestampMs": 26037,
+  "confidence": 0.977
+ },
+ {
+  "text": " около",
+  "startMs": 26318,
+  "endMs": 26598,
+  "timestampMs": 26458,
+  "confidence": 0.934
+ },
+ {
+  "text": " 7",
+  "startMs": 26698,
+  "endMs": 26878,
+  "timestampMs": 26788,
+  "confidence": 0.768
+ },
+ {
+  "text": " километров,",
+  "startMs": 26918,
+  "endMs": 27959,
+  "timestampMs": 27438,
+  "confidence": 0.992
+ },
+ {
+  "text": " поймали",
+  "startMs": 27999,
+  "endMs": 28479,
+  "timestampMs": 28239,
+  "confidence": 0.928
+ },
+ {
+  "text": " их",
+  "startMs": 28539,
+  "endMs": 28659,
+  "timestampMs": 28599,
+  "confidence": 0.851
+ },
+ {
+  "text": " родственницу",
+  "startMs": 28699,
+  "endMs": 29460,
+  "timestampMs": 29079,
+  "confidence": 0.924
+ },
+ {
+  "text": " Алицельлю,",
+  "startMs": 29480,
+  "endMs": 30440,
+  "timestampMs": 29960,
+  "confidence": 0.949
+ },
+ {
+  "text": " длиной",
+  "startMs": 30480,
+  "endMs": 30981,
+  "timestampMs": 30730,
+  "confidence": 0.901
+ },
+ {
+  "text": " 28",
+  "startMs": 31161,
+  "endMs": 31541,
+  "timestampMs": 31351,
+  "confidence": 0.778
+ },
+ {
+  "text": " сантиметров.",
+  "startMs": 31961,
+  "endMs": 33242,
+  "timestampMs": 32601,
+  "confidence": 0.974
+ },
+ {
+  "text": " Она",
+  "startMs": 33282,
+  "endMs": 33522,
+  "timestampMs": 33402,
+  "confidence": 0.936
+ },
+ {
+  "text": " длиннее",
+  "startMs": 33582,
+  "endMs": 34123,
+  "timestampMs": 33852,
+  "confidence": 0.9
+ },
+ {
+  "text": " человеческой",
+  "startMs": 34163,
+  "endMs": 34863,
+  "timestampMs": 34513,
+  "confidence": 0.945
+ },
+ {
+  "text": " ладони.",
+  "startMs": 34883,
+  "endMs": 35924,
+  "timestampMs": 35403,
+  "confidence": 0.999
+ },
+ {
+  "text": " Учёные",
+  "startMs": 36044,
+  "endMs": 36484,
+  "timestampMs": 36264,
+  "confidence": 0.933
+ },
+ {
+  "text": " называют",
+  "startMs": 36524,
+  "endMs": 37064,
+  "timestampMs": 36794,
+  "confidence": 0.894
+ },
+ {
+  "text": " это",
+  "startMs": 37104,
+  "endMs": 37324,
+  "timestampMs": 37214,
+  "confidence": 0.817
+ },
+ {
+  "text": " глубоководным",
+  "startMs": 37404,
+  "endMs": 38285,
+  "timestampMs": 37844,
+  "confidence": 0.967
+ },
+ {
+  "text": " гигантизмом.",
+  "startMs": 38345,
+  "endMs": 39645,
+  "timestampMs": 38995,
+  "confidence": 1.0
+ },
+ {
+  "text": " Почему",
+  "startMs": 39665,
+  "endMs": 40105,
+  "timestampMs": 39885,
+  "confidence": 0.972
+ },
+ {
+  "text": " они",
+  "startMs": 40125,
+  "endMs": 40285,
+  "timestampMs": 40205,
+  "confidence": 0.893
+ },
+ {
+  "text": " вырастают",
+  "startMs": 40325,
+  "endMs": 40865,
+  "timestampMs": 40595,
+  "confidence": 0.945
+ },
+ {
+  "text": " такими",
+  "startMs": 40885,
+  "endMs": 41225,
+  "timestampMs": 41055,
+  "confidence": 0.94
+ },
+ {
+  "text": " большими?",
+  "startMs": 41265,
+  "endMs": 42406,
+  "timestampMs": 41835,
+  "confidence": 0.974
+ },
+ {
+  "text": " Учёные",
+  "startMs": 42466,
+  "endMs": 42866,
+  "timestampMs": 42666,
+  "confidence": 0.854
+ },
+ {
+  "text": " предполагают,",
+  "startMs": 42906,
+  "endMs": 43706,
+  "timestampMs": 43306,
+  "confidence": 0.989
+ },
+ {
+  "text": " что",
+  "startMs": 43766,
+  "endMs": 43906,
+  "timestampMs": 43836,
+  "confidence": 0.996
+ },
+ {
+  "text": " ледяная",
+  "startMs": 43946,
+  "endMs": 44366,
+  "timestampMs": 44156,
+  "confidence": 0.932
+ },
+ {
+  "text": " вода",
+  "startMs": 44386,
+  "endMs": 44806,
+  "timestampMs": 44596,
+  "confidence": 0.97
+ },
+ {
+  "text": " замедляет",
+  "startMs": 44886,
+  "endMs": 45567,
+  "timestampMs": 45226,
+  "confidence": 0.956
+ },
+ {
+  "text": " их",
+  "startMs": 45627,
+  "endMs": 45827,
+  "timestampMs": 45727,
+  "confidence": 0.874
+ },
+ {
+  "text": " обмен",
+  "startMs": 45867,
+  "endMs": 46207,
+  "timestampMs": 46037,
+  "confidence": 0.999
+ },
+ {
+  "text": " веществ,",
+  "startMs": 46247,
+  "endMs": 47287,
+  "timestampMs": 46767,
+  "confidence": 0.968
+ },
+ {
+  "text": " а",
+  "startMs": 47327,
+  "endMs": 47387,
+  "timestampMs": 47357,
+  "confidence": 1.0
+ },
+ {
+  "text": " холодная",
+  "startMs": 47467,
+  "endMs": 47947,
+  "timestampMs": 47707,
+  "confidence": 0.929
+ },
+ {
+  "text": " вода",
+  "startMs": 47967,
+  "endMs": 48247,
+  "timestampMs": 48107,
+  "confidence": 0.87
+ },
+ {
+  "text": " хорошо",
+  "startMs": 48307,
+  "endMs": 48748,
+  "timestampMs": 48527,
+  "confidence": 0.969
+ },
+ {
+  "text": " удерживает",
+  "startMs": 48808,
+  "endMs": 49368,
+  "timestampMs": 49088,
+  "confidence": 0.998
+ },
+ {
+  "text": " растворённый",
+  "startMs": 49408,
+  "endMs": 50028,
+  "timestampMs": 49718,
+  "confidence": 0.933
+ },
+ {
+  "text": " кислород",
+  "startMs": 50068,
+  "endMs": 51068,
+  "timestampMs": 50568,
+  "confidence": 0.985
+ },
+ {
+  "text": " и",
+  "startMs": 51128,
+  "endMs": 51188,
+  "timestampMs": 51158,
+  "confidence": 0.743
+ },
+ {
+  "text": " его",
+  "startMs": 51248,
+  "endMs": 51408,
+  "timestampMs": 51328,
+  "confidence": 0.723
+ },
+ {
+  "text": " хватает,",
+  "startMs": 51488,
+  "endMs": 51988,
+  "timestampMs": 51738,
+  "confidence": 0.986
+ },
+ {
+  "text": " чтобы",
+  "startMs": 52028,
+  "endMs": 52268,
+  "timestampMs": 52148,
+  "confidence": 0.935
+ },
+ {
+  "text": " питать",
+  "startMs": 52308,
+  "endMs": 52729,
+  "timestampMs": 52518,
+  "confidence": 0.799
+ },
+ {
+  "text": " огромное",
+  "startMs": 52789,
+  "endMs": 53289,
+  "timestampMs": 53039,
+  "confidence": 1.0
+ },
+ {
+  "text": " тело.",
+  "startMs": 53349,
+  "endMs": 54149,
+  "timestampMs": 53749,
+  "confidence": 1.0
+ },
+ {
+  "text": " Глаза",
+  "startMs": 54329,
+  "endMs": 54709,
+  "timestampMs": 54519,
+  "confidence": 0.996
+ },
+ {
+  "text": " у",
+  "startMs": 54749,
+  "endMs": 54789,
+  "timestampMs": 54769,
+  "confidence": 0.696
+ },
+ {
+  "text": " них",
+  "startMs": 54829,
+  "endMs": 54990,
+  "timestampMs": 54909,
+  "confidence": 0.937
+ },
+ {
+  "text": " есть,",
+  "startMs": 55090,
+  "endMs": 55750,
+  "timestampMs": 55420,
+  "confidence": 0.984
+ },
+ {
+  "text": " но",
+  "startMs": 55810,
+  "endMs": 55910,
+  "timestampMs": 55860,
+  "confidence": 0.9
+ },
+ {
+  "text": " слабые.",
+  "startMs": 55990,
+  "endMs": 56851,
+  "timestampMs": 56420,
+  "confidence": 0.989
+ },
+ {
+  "text": " В",
+  "startMs": 56911,
+  "endMs": 56951,
+  "timestampMs": 56931,
+  "confidence": 0.943
+ },
+ {
+  "text": " вечной",
+  "startMs": 56991,
+  "endMs": 57351,
+  "timestampMs": 57171,
+  "confidence": 0.928
+ },
+ {
+  "text": " тьме",
+  "startMs": 57411,
+  "endMs": 57831,
+  "timestampMs": 57621,
+  "confidence": 0.964
+ },
+ {
+  "text": " зрение",
+  "startMs": 57911,
+  "endMs": 58312,
+  "timestampMs": 58111,
+  "confidence": 0.883
+ },
+ {
+  "text": " почти",
+  "startMs": 58372,
+  "endMs": 58712,
+  "timestampMs": 58542,
+  "confidence": 0.94
+ },
+ {
+  "text": " не",
+  "startMs": 58752,
+  "endMs": 58832,
+  "timestampMs": 58792,
+  "confidence": 0.834
+ },
+ {
+  "text": " нужно.",
+  "startMs": 58872,
+  "endMs": 59912,
+  "timestampMs": 59392,
+  "confidence": 1.0
+ },
+ {
+  "text": " Они",
+  "startMs": 59953,
+  "endMs": 60173,
+  "timestampMs": 60063,
+  "confidence": 0.906
+ },
+ {
+  "text": " одеты",
+  "startMs": 60213,
+  "endMs": 60553,
+  "timestampMs": 60383,
+  "confidence": 0.935
+ },
+ {
+  "text": " в",
+  "startMs": 60613,
+  "endMs": 60653,
+  "timestampMs": 60633,
+  "confidence": 0.988
+ },
+ {
+  "text": " прочный",
+  "startMs": 60693,
+  "endMs": 61173,
+  "timestampMs": 60933,
+  "confidence": 0.807
+ },
+ {
+  "text": " хитиновый",
+  "startMs": 61233,
+  "endMs": 61754,
+  "timestampMs": 61493,
+  "confidence": 0.919
+ },
+ {
+  "text": " панцирь,",
+  "startMs": 61814,
+  "endMs": 62514,
+  "timestampMs": 62164,
+  "confidence": 0.941
+ },
+ {
+  "text": " словно",
+  "startMs": 62554,
+  "endMs": 62914,
+  "timestampMs": 62734,
+  "confidence": 0.879
+ },
+ {
+  "text": " в",
+  "startMs": 62934,
+  "endMs": 62974,
+  "timestampMs": 62954,
+  "confidence": 0.997
+ },
+ {
+  "text": " броню,",
+  "startMs": 63014,
+  "endMs": 63875,
+  "timestampMs": 63444,
+  "confidence": 0.959
+ },
+ {
+  "text": " и",
+  "startMs": 63915,
+  "endMs": 63975,
+  "timestampMs": 63945,
+  "confidence": 0.746
+ },
+ {
+  "text": " созданы",
+  "startMs": 64035,
+  "endMs": 64535,
+  "timestampMs": 64285,
+  "confidence": 0.971
+ },
+ {
+  "text": " для",
+  "startMs": 64575,
+  "endMs": 64735,
+  "timestampMs": 64655,
+  "confidence": 0.929
+ },
+ {
+  "text": " одной",
+  "startMs": 64775,
+  "endMs": 65075,
+  "timestampMs": 64925,
+  "confidence": 0.85
+ },
+ {
+  "text": " работы.",
+  "startMs": 65116,
+  "endMs": 66096,
+  "timestampMs": 65606,
+  "confidence": 1.0
+ },
+ {
+  "text": " Это",
+  "startMs": 66136,
+  "endMs": 66416,
+  "timestampMs": 66276,
+  "confidence": 0.787
+ },
+ {
+  "text": " падальщики.",
+  "startMs": 66456,
+  "endMs": 67497,
+  "timestampMs": 66976,
+  "confidence": 0.954
+ },
+ {
+  "text": " Они",
+  "startMs": 67537,
+  "endMs": 67717,
+  "timestampMs": 67627,
+  "confidence": 0.901
+ },
+ {
+  "text": " съедают",
+  "startMs": 67777,
+  "endMs": 68238,
+  "timestampMs": 68007,
+  "confidence": 0.915
+ },
+ {
+  "text": " всё,",
+  "startMs": 68278,
+  "endMs": 68698,
+  "timestampMs": 68488,
+  "confidence": 0.936
+ },
+ {
+  "text": " что",
+  "startMs": 68738,
+  "endMs": 68898,
+  "timestampMs": 68818,
+  "confidence": 0.942
+ },
+ {
+  "text": " падает",
+  "startMs": 68958,
+  "endMs": 69318,
+  "timestampMs": 69138,
+  "confidence": 0.98
+ },
+ {
+  "text": " сверху.",
+  "startMs": 69378,
+  "endMs": 70439,
+  "timestampMs": 69908,
+  "confidence": 1.0
+ },
+ {
+  "text": " На",
+  "startMs": 70519,
+  "endMs": 70639,
+  "timestampMs": 70579,
+  "confidence": 0.992
+ },
+ {
+  "text": " дне",
+  "startMs": 70679,
+  "endMs": 71039,
+  "timestampMs": 70859,
+  "confidence": 0.933
+ },
+ {
+  "text": " нет",
+  "startMs": 71119,
+  "endMs": 71319,
+  "timestampMs": 71219,
+  "confidence": 0.821
+ },
+ {
+  "text": " солвечного",
+  "startMs": 71379,
+  "endMs": 71960,
+  "timestampMs": 71669,
+  "confidence": 0.924
+ },
+ {
+  "text": " света",
+  "startMs": 72020,
+  "endMs": 72380,
+  "timestampMs": 72200,
+  "confidence": 0.901
+ },
+ {
+  "text": " и",
+  "startMs": 72440,
+  "endMs": 72480,
+  "timestampMs": 72460,
+  "confidence": 0.507
+ },
+ {
+  "text": " растений.",
+  "startMs": 72520,
+  "endMs": 73581,
+  "timestampMs": 73050,
+  "confidence": 1.0
+ },
+ {
+  "text": " Почти",
+  "startMs": 73601,
+  "endMs": 73921,
+  "timestampMs": 73761,
+  "confidence": 0.934
+ },
+ {
+  "text": " всё",
+  "startMs": 73961,
+  "endMs": 74161,
+  "timestampMs": 74061,
+  "confidence": 0.918
+ },
+ {
+  "text": " живое",
+  "startMs": 74201,
+  "endMs": 74541,
+  "timestampMs": 74371,
+  "confidence": 0.872
+ },
+ {
+  "text": " здесь",
+  "startMs": 74581,
+  "endMs": 74862,
+  "timestampMs": 74721,
+  "confidence": 0.872
+ },
+ {
+  "text": " питается",
+  "startMs": 74902,
+  "endMs": 75442,
+  "timestampMs": 75172,
+  "confidence": 0.968
+ },
+ {
+  "text": " морским",
+  "startMs": 75482,
+  "endMs": 75942,
+  "timestampMs": 75712,
+  "confidence": 0.952
+ },
+ {
+  "text": " снегом,",
+  "startMs": 76022,
+  "endMs": 76843,
+  "timestampMs": 76432,
+  "confidence": 0.993
+ },
+ {
+  "text": " медленным",
+  "startMs": 76903,
+  "endMs": 77363,
+  "timestampMs": 77133,
+  "confidence": 0.945
+ },
+ {
+  "text": " дождём",
+  "startMs": 77403,
+  "endMs": 77883,
+  "timestampMs": 77643,
+  "confidence": 0.942
+ },
+ {
+  "text": " из",
+  "startMs": 77943,
+  "endMs": 78043,
+  "timestampMs": 77993,
+  "confidence": 0.971
+ },
+ {
+  "text": " отмешива",
+  "startMs": 78063,
+  "endMs": 78604,
+  "timestampMs": 78333,
+  "confidence": 0.768
+ },
+ {
+  "text": " планктона",
+  "startMs": 78644,
+  "endMs": 79264,
+  "timestampMs": 78954,
+  "confidence": 0.954
+ },
+ {
+  "text": " и",
+  "startMs": 79324,
+  "endMs": 79384,
+  "timestampMs": 79354,
+  "confidence": 0.664
+ },
+ {
+  "text": " органики,",
+  "startMs": 79424,
+  "endMs": 80305,
+  "timestampMs": 79864,
+  "confidence": 0.96
+ },
+ {
+  "text": " которая",
+  "startMs": 80325,
+  "endMs": 80605,
+  "timestampMs": 80465,
+  "confidence": 0.999
+ },
+ {
+  "text": " опускается",
+  "startMs": 80645,
+  "endMs": 81185,
+  "timestampMs": 80915,
+  "confidence": 0.952
+ },
+ {
+  "text": " с",
+  "startMs": 81225,
+  "endMs": 81245,
+  "timestampMs": 81235,
+  "confidence": 0.999
+ },
+ {
+  "text": " поверхности",
+  "startMs": 81285,
+  "endMs": 81946,
+  "timestampMs": 81615,
+  "confidence": 0.883
+ },
+ {
+  "text": " неделями,",
+  "startMs": 81986,
+  "endMs": 82806,
+  "timestampMs": 82396,
+  "confidence": 0.998
+ },
+ {
+  "text": " а",
+  "startMs": 82846,
+  "endMs": 82906,
+  "timestampMs": 82876,
+  "confidence": 0.786
+ },
+ {
+  "text": " то",
+  "startMs": 82946,
+  "endMs": 83106,
+  "timestampMs": 83026,
+  "confidence": 0.872
+ },
+ {
+  "text": " и",
+  "startMs": 83126,
+  "endMs": 83167,
+  "timestampMs": 83146,
+  "confidence": 0.95
+ },
+ {
+  "text": " месяцами.",
+  "startMs": 83207,
+  "endMs": 83967,
+  "timestampMs": 83587,
+  "confidence": 1.0
+ }
+]
