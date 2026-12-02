@@ -1,4 +1,5 @@
 import {AbsoluteFill, Easing, Img, interpolate, staticFile, useCurrentFrame} from 'remotion';
+import {fonts} from '../../../theme';
 import cues from './animation-cues.json';
 
 type Layer = {name: string; cue?: number; drift?: number; scale?: number};
@@ -26,6 +27,13 @@ export const PressureArt: React.FC<{scene: number; start: number; duration: numb
 	const folder = `scene-${String(scene).padStart(2, '0')}`;
 	const sceneCues = cues.find(item => item.scene === scene)?.cues ?? [];
 	const layers = [...scenes[scene], {name: '80_particles', drift: 18}];
+	const phase = (wordIndex: number) => sceneCues.find(item => item.wordIndex === wordIndex)?.frame ?? Infinity;
+	const depth = scene === 2 && chapterFrame >= phase(26);
+	const speed = scene === 7 && chapterFrame >= phase(180);
+	const metric: React.CSSProperties = {
+		position: 'absolute', color: '#e4f2f6', fontFamily: fonts.body, fontSize: 40,
+		top: 156, left: 0, right: 0, textAlign: 'center',
+	};
 
 	return <AbsoluteFill style={{background: 'radial-gradient(ellipse at 48% 38%, #152f43 0%, #050e19 78%)', overflow: 'hidden'}}>
 		{layers.map(({name, cue, drift = 0, scale = 1}) => {
@@ -34,7 +42,7 @@ export const PressureArt: React.FC<{scene: number; start: number; duration: numb
 			const opacity = anchor !== undefined && chapterFrame < anchor ? 0 : visibility;
 			const progress = frame / Math.max(1, duration - 1);
 			const pan = drift * (progress - .5);
-			const formCue = sceneCues.find(item => item.wordIndex === 58)?.frame ?? Infinity;
+			const formCue = phase(58);
 			const deformation = scene === 3 && name === '20_protein' && chapterFrame >= formCue
 				? interpolate(chapterFrame, [formCue, formCue + 32], [1, .83], clamp)
 				: 1;
@@ -42,10 +50,18 @@ export const PressureArt: React.FC<{scene: number; start: number; duration: numb
 			const tailCycle = scene === 7 && name === '20_subject'
 				? Math.sin(Math.PI * 2 * (chapterFrame - 2633) / 201) * 1.25
 				: 0;
-			const areaWord = sceneCues.find(item => item.wordIndex === 31)?.frame ?? 0;
+			const areaWord = phase(31);
 			const clipPath = scene === 2 && name === '20_area' && chapterFrame < areaWord ? 'inset(0 0 20% 0)' : undefined;
 			return <Img key={name} src={staticFile(`projects/deepwater-sharks/ch04/svg/${folder}/layers/${name}.svg`)}
 				style={{position: 'absolute', inset: 0, width: '100%', height: '100%', opacity, clipPath, transform: `translateX(${pan}px) scale(${detailZoom}) scaleY(${deformation}) rotate(${tailCycle}deg)`}}/>;
 		})}
+		{depth && <div style={metric}>3 000 м</div>}
+		{speed && <div style={{...metric, fontSize: 35}}>
+			<div>За 5 с</div>
+			<div style={{display: 'grid', gridTemplateColumns: '1fr 1fr', width: 600, margin: '24px auto', gap: 14}}>
+				<span>Акула</span><span>≈ 1,7 м</span>
+				<span>Пешеход</span><span>≈ 7 м</span>
+			</div>
+		</div>}
 	</AbsoluteFill>;
 };
