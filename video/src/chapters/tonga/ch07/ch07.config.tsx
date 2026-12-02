@@ -86,7 +86,7 @@ export const tongaCh07 = buildChapter({
 			{start: b.s08, xIn: 12, scene: S.Scene08, anchors: [[b.s08, 112.8], [at('италии'), 114.8], [at('швейцарского'), 117.2], [b.ai, 121]]},
 			{start: b.ai, xIn: 10, stock: {src: 'ии-батискаф-триест-спускают-за-борт-реконструкция.jpg', credit: AI, opts: {zoom: [1.02, 1.14], panX: 0, origin: '45% 45%', dim: 0}}},
 			// План под музыку: «Триест» на дне (рисунок из сюжета ВМС США / DVIDS) — анонс главы 8.
-			{start: b.dive, xIn: 15, stock: {src: 'архивный-сюжет-встреча-участников-миссии-триест.mp4', credit: 'U.S. Navy / DVIDS (PO2 Jacob G. Sisco), public domain', opts: {startFromSeconds: 21.5, zoom: [1.04, 1.14], panX: 0, origin: '40% 50%', dim: 0.05}}},
+			{start: b.dive, xIn: 15, stock: {src: 'архивный-сюжет-встреча-участников-миссии-триест.mp4', credit: 'U.S. Navy / DVIDS (PO2 Jacob G. Sisco), public domain', opts: {startFromSeconds: 23.1, zoom: [1.04, 1.14], panX: 0, origin: '40% 50%', dim: 0.05}}},
 		];
 	},
 	extraSfx: ({at}) => [
@@ -97,7 +97,7 @@ export const tongaCh07 = buildChapter({
 	music: {src: `${BASE}/music/01 Investigations.mp3`, volume: MUSIC_1, boostInPauses: false, once: true, startFromSeconds: 4},
 	accents: [],
 	stockTarget: 0.4,
-	tailS: 4.5, // план под музыку: «Триест» на дне — анонс главы 8
+	tailS: 4, // план под музыку: «Триест» на дне — анонс главы 8
 });
 
 export const CREDITS_TONGA_CH07 = [
