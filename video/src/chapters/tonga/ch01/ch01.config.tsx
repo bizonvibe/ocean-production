@@ -28,8 +28,8 @@ export const tongaCh01 = buildChapter({
 	base: BASE,
 	leadS: 3.0, // толща воды под музыку до первых слов
 	gaps: [
-		['миллиардеры', 1200], // спуск аппарата
-		['тонга', 1200], // рельеф Бездны Горизонт
+		['миллиардеры', 1800], // спуск аппарата
+		['тонга', 1600], // рельеф Бездны Горизонт
 		['метров', 900, 3], // «Сто метров!» — лупа
 		['секунд', 500],
 		['воды', 1200], // ≈ 2 км воды над вершиной
@@ -45,9 +45,10 @@ export const tongaCh01 = buildChapter({
 			horizon: at('желобе') - 0.3,
 			s05: at('ее') - 0.3,
 			s06: at('лучшие') - 0.3,
-			s07: at('масштабах') - 0.4,
+			planet: at('масштабах') - 0.4,
+			s07: at('даже') - 0.3,
 			everest: at('если') - 0.3,
-			s08: at('надно-марианской') - 0.3,
+			s08: at('на') - 0.3,
 			ai: at('воды') + 0.6,
 			s09: at('опустите') - 0.3,
 			s10: at('так') - 0.3,
@@ -61,13 +62,14 @@ export const tongaCh01 = buildChapter({
 			{start: b.s02, xIn: 12, scene: S.Scene02, anchors: [[b.s02, 8.8], [at('символ'), 10.5], [at('снимают'), 15], [b.dive, 17.5]]},
 			{start: b.dive, xIn: 12, stock: {src: WATER, credit: NOAA, opts: {startFromSeconds: 55, zoom: [1.02, 1.1], panX: 0}}},
 			{start: b.s03, xIn: 15, scene: S.Scene03, anchors: [[b.s03, 21], [at('сотни'), 28.8], [b.s04, 31.8]]},
-			{start: b.s04, xIn: 12, scene: S.Scene04, anchors: [[b.s04, 32], [at('встречайте'), 32.3], [at('бездву'), 33.6], [b.horizon, 36.5]]},
+			{start: b.s04, xIn: 12, scene: S.Scene04, anchors: [[b.s04, 32], [at('встречайте'), 32.3], [at('безно'), 33.6], [b.horizon, 36.5]]},
 			{start: b.horizon, xIn: 12, stock: {src: 'ии-бездна-горизонт-рельеф-желоба-тонга-реконструкция.jpg', credit: AI, opts: {zoom: [1.02, 1.14], panX: 0, dim: 0}}},
-			{start: b.s05, xIn: 15, scene: S.Scene05, anchors: [[b.s05, 38], [at('820'), 40.5], [at('920'), 43.5], [at('100'), 48.6], [b.s06, 51]]},
+			{start: b.s05, xIn: 15, scene: S.Scene05, anchors: [[b.s05, 38], [at('820'), 40.5], [at('920'), 43.5], [at('сто'), 48.6], [b.s06, 51]]},
 			{start: b.s06, xIn: 12, scene: S.Scene06, anchors: [[b.s06, 51], [at('лучшие'), 51.5], [at('меньше'), 56], [b.s07, 60.8]]},
-			{start: b.s07, xIn: 15, scene: S.Scene07, anchors: [[b.s07, 61], [at('разница'), 64.5], [at('погрешность'), 68], [b.everest, 71]]},
+			{start: b.planet, xIn: 15, stock: {src: 'вращение-земли-blue-marble.mp4', credit: 'A. Martin, H. Mitchell / NASA SVS, data R. Stöckli', opts: {startFromSeconds: 2, zoom: [1.1, 1.0], panX: 0, dim: 0}}},
+			{start: b.s07, xIn: 15, scene: S.Scene07, anchors: [[b.s07, 61.5], [at('разница'), 64.5], [at('погрешность'), 68], [b.everest, 71]]},
 			{start: b.everest, xIn: 15, stock: {src: 'эверест-с-борта-самолета.mp4', credit: 'Portraits du Monde / Wikimedia Commons, CC BY 3.0', opts: {startFromSeconds: 2, zoom: [1.05, 1.25], panX: 0, origin: '55% 25%', dim: 0}}},
-			{start: b.s08, xIn: 12, scene: S.Scene08, anchors: [[b.s08, 75.5], [at('надно-марианской') + 0.8, 79], [at('около', 3), 82.5], [b.ai, 85]]},
+			{start: b.s08, xIn: 12, scene: S.Scene08, anchors: [[b.s08, 75.5], [at('дно') + 0.8, 79], [at('около', 3), 82.5], [b.ai, 85]]},
 			{start: b.ai, xIn: 12, stock: {src: 'ии-эверест-под-водой-сравнение-масштабов.jpg', credit: AI, opts: {zoom: [1.02, 1.14], panX: 0}}},
 			{start: b.s09, xIn: 15, scene: S.Scene09, anchors: [[b.s09, 86], [at('эверест', 2), 86.8], [at('самое', 2), 91.5], [b.s10, 96.8]]},
 			{start: b.s10, xIn: 15, scene: S.Scene10, anchors: [[b.s10, 97], [at('культ'), 101], [at('замечать'), 106], [at('замечать') + 1.5, 110], [b.earth, 113]]},
@@ -82,7 +84,7 @@ export const tongaCh01 = buildChapter({
 	music: {src: `${BASE}/music/01 Long Note Two.mp3`, volume: MUSIC_1, boostInPauses: false, once: true, startFromSeconds: 4},
 	accents: [],
 	stockTarget: 0.4,
-	tailS: 7, // план под музыку: красное свечение Тонги, затем Земля
+	tailS: 8, // план под музыку: красное свечение Тонги, затем Земля
 });
 
 export const CREDITS_TONGA_CH01 = [

@@ -97,7 +97,7 @@ export const ScenePressure: React.FC<P> = ({tz}) => {
 	const top = 120;
 	const bottom = 960;
 	const y = top + (bottom - top) * dive;
-	const atm = 1 + 1100 * dive;
+	const atm = 1 + 1099 * dive;
 	const sq = p(t, 7, 7.6, ease.outBack(1.5));
 	return (
 		<Water depth={dive}>
