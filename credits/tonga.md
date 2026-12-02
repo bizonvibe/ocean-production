@@ -26,5 +26,32 @@
 - Музыка «Unanswered Questions», «Unseen Horrors»: Kevin MacLeod (incompetech.com), CC BY 4.0
 - Научные источники: Эверест 8 849 м, К2 8 611 м; доля погибших на К2 — исторически ≈ 1 на 4 восхождения, к середине 2020-х ≈ 1 на 10 (сводки Himalayan Database, Alan Arnette)
 
+## Глава 4
+- A Geologic Conundrum, Deep Connections 2019 (видео): NOAA Ocean Exploration, Public domain
+- Underwater Volcano, Марианская дуга 2016 (видео): NOAA Ocean Exploration, Public domain
+- Границы плит на вращающемся глобусе (видео): NASA Goddard Scientific Visualization Studio
+- ИИ-реконструкции (пласты коры, ноготь крупным планом, разрез субдукции Тихоокеанской плиты): OpenAI ImageGen
+- Анимации: Ocean Animations (projects/tonga-trench, глава 4)
+- Музыка «Unwritten Return», «Dark Fog»: Kevin MacLeod (incompetech.com), CC BY 4.0
+- Научные источники: Bevis et al. 1995, Nature 374 (до ≈ 24 см/год на севере желоба); Bird 2003 (Марианская впадина — несколько см/год; площадь Тихоокеанской плиты ≈ 103 млн км²); USGS (Сан-Андреас ≈ 2–3,5 см/год); Yaemsiri et al. 2010 (рост ногтей)
+
+## Глава 5
+- Извержение вулкана Brimstone, NW Rota-1 (видео): NOAA/PMEL, Submarine Ring of Fire 2006, NOAA Ocean Exploration, Public domain
+- Подводное извержение (архивное фото): NSF и NOAA, NOAA Ocean Exploration
+- ИИ-реконструкции (трещина в вулканической породе, подводный разлом, магма под корой, цепь подводных вулканов): OpenAI ImageGen
+- Анимации: Ocean Animations (projects/tonga-trench, глава 5)
+- Музыка «Ossuary 4 - Animate», «The Descent»: Kevin MacLeod (incompetech.com), CC BY 4.0
+- Научные источники: USGS (Тонга 2006, M8,0; Фиджи 2018, M8,2, глубина ≈ 560–600 км); Okal & Kirby (глубокофокусная сейсмичность Тонга–Фиджи); van Keken et al. 2011, Grove et al. 2012 (дегидратация плиты и плавление мантии)
+
+## Глава 6
+- Пепловое облако Хунга-Тонга-Хунга-Хаапай, 15.01.2022 (GOES-17, видео и кадр): CSU/CIRA и NOAA, Wikimedia Commons, Public domain
+- Атмосферные волны от извержения (GOES-17): NASA Scientific Visualization Studio / NOAA
+- Модель распространения цунами: NOAA PMEL / NOAA Center for Tsunami Research, Public domain
+- Остров Хунга-Тонга до 2022 года (видео): NASA Goddard / Dan Slayback
+- ИИ-реконструкции (столб пепла с молниями, волна у берега, взрыв из космоса): OpenAI ImageGen
+- Анимации: Ocean Animations (projects/tonga-trench, глава 6)
+- Музыка «Corruption», «Lost Time»: Kevin MacLeod (incompetech.com), CC BY 4.0
+- Научные источники: Carr et al. 2022 (GRL), Proud et al. 2022 (Science) — высота столба 57–58 км; Van Eaton et al. 2023 (GRL), USGS — ≈ 2 600 вспышек в минуту; Matoza et al. 2022 (Science) — звук на Аляске, волна Лэмба; Clare et al. 2023 (Science) — обрыв кабеля; Millán et al. 2022 (GRL) — ≈ 146 млн т водяного пара
+
 ## Озвучка
 - Google Gemini TTS, голос Orus
