@@ -1,4 +1,4 @@
-import {AbsoluteFill, Audio, Sequence, staticFile} from 'remotion';
+import {AbsoluteFill, Audio, Img, Sequence, staticFile} from 'remotion';
 import {musicVolumeFor} from '../../../chapter/build';
 import {FootageLayer} from '../../../templates/Footage';
 import {fonts} from '../../../theme';
@@ -38,6 +38,9 @@ const edit: (Art | Media)[] = [
 	{start: 4235, scene: 12},
 ];
 
+// The hypothesis starts with «полагают» in the retimed narration.
+const hypothesisStart = 3029;
+const hypothesisEnd = 3290;
 const transition = 2441;
 const fade = 150;
 const ramp = (v: number) => Math.max(0, Math.min(1, v));
@@ -55,6 +58,10 @@ export const ChapterFour: React.FC = () => <AbsoluteFill style={{background: '#0
 			</>}
 		</Sequence>;
 	})}
+	<Sequence from={hypothesisStart} durationInFrames={hypothesisEnd - hypothesisStart}>
+		<Img src={staticFile(`${base}/svg/scene-08/layers/60_hypothesis.svg`)}
+			style={{width: '100%', height: '100%'}}/>
+	</Sequence>
 	<Audio src={staticFile(`${base}/voice-edit.wav`)}/>
 	<Sequence durationInFrames={transition}>
 		<Audio src={staticFile(`${base}/audio/01 Dark Fog.mp3`)}
