@@ -5,8 +5,8 @@ import {fonts} from '../../../theme';
 import {PressureArt} from './layers';
 
 type Art = {start: number; scene: number};
-type Media = {start: number; src: string; credit: string; trim?: number};
-const video = (start: number, src: string, credit: string, trim: number): Media => ({start, src, credit, trim});
+type Media = {start: number; src: string; credit: string; trim?: number; rate?: number; zoom?: [number, number]};
+const video = (start: number, src: string, credit: string, trim: number, rate?: number, zoom?: [number, number]): Media => ({start, src, credit, trim, rate, zoom});
 const photo = (start: number, src: string, credit: string): Media => ({start, src, credit});
 const generated = (start: number, src: string): Media => photo(start, src, 'Сгенерировано OpenAI');
 
@@ -17,7 +17,7 @@ const edit: (Art | Media)[] = [
 	video(0, 'ледокол-раскалывает-морской-лед.mp4', arctic, 10),
 	{start: 334, scene: 2},
 	{start: 681, scene: 3},
-	video(861, 'жизнь-арктических-глубин.mp4', arctic, 9),
+	video(861, 'жизнь-арктических-глубин.mp4', arctic, 15.8, .48, [1.28, 1.33]),
 	{start: 1111, scene: 3},
 	{start: 1219, scene: 4},
 	{start: 1590, scene: 5},
@@ -25,7 +25,7 @@ const edit: (Art | Media)[] = [
 	{start: 2051, scene: 6},
 	photo(2162, 'хаукарль-сушка-мяса.jpg', 'David Stanley · CC BY 2.0'),
 	photo(2310, 'хаукарль-исландское-блюдо.jpg', 'Audrey · CC BY 2.0'),
-	video(2458, 'глубоководная-экспедиция-на-аляске.mp4', 'NOAA Ocean Exploration · Seascape Alaska', 15),
+	video(2458, 'глубоководная-экспедиция-на-аляске.mp4', 'NOAA Ocean Exploration · Seascape Alaska', 8.5, .55),
 	{start: 2618, scene: 7},
 	video(2850, 'обыкновенный-тюлень-наблюдение-2024.webm', 'Alexis Lours · CC BY 4.0', 2),
 	photo(2994, 'обыкновенные-тюлени-на-берегу.jpg', 'NOAA Fisheries'),
@@ -49,7 +49,7 @@ export const ChapterFour: React.FC = () => <AbsoluteFill style={{background: '#0
 			{'scene' in shot ? <PressureArt scene={shot.scene} start={shot.start} duration={duration}/> : <>
 				<FootageLayer showCredit={false} footage={{
 					src: `${base}/stock/${shot.src}`, credit: shot.credit, kind: shot.trim === undefined ? 'image' : 'video',
-					startFromSeconds: shot.trim, fit: 'cover', zoom: [1, 1.07], origin: 'center', panX: 0,
+					startFromSeconds: shot.trim, playbackRate: shot.rate, fit: 'cover', zoom: shot.zoom ?? [1, 1.07], origin: 'center', panX: 0,
 				}}/>
 				<div style={{position: 'absolute', right: 36, bottom: 24, color: '#fff', fontFamily: fonts.body, fontSize: 20}}>{shot.credit}</div>
 			</>}
