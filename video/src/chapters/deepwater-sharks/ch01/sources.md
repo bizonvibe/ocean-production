@@ -2,7 +2,7 @@
 
 [Скачать главу MP4](deepwater-sharks-ch01.mp4) · [Монтаж по словам](timeline.ts) · [Тайминги WhisperX](voice.captions.json)
 
-Длительность 1:40, 1920×1080, 30 кадров/с. Orus читает дословный текст сценария. Голос и документальная съёмка гренландской акулы начинаются с первого кадра. Из исходной записи убраны 230 мс начальной тишины. 12 сцен ТЗ адаптированы к фактическому темпу диктора. У анатомических схем и сравнений используются предусмотренные ТЗ подписи. [ТЗ и SVG](https://github.com/bizonvibe/ocean-animations/tree/129c98bafa0397eaad29e8a1fe05fc287fd860e8/projects/deep-sea-sharks/01_evolutionary-philosophy)
+Длительность 1:40, 1920×1080, 30 кадров/с. Orus читает дословный текст сценария. Голос и документальная съёмка гренландской акулы начинаются с первого кадра. Из исходной записи убраны 230 мс начальной тишины. Фраза «Но эта конструкция имеет смысл только при трёх условиях» перезаписана голосом Orus с указанием ударения в слове «смы́сл». 12 сцен ТЗ адаптированы к фактическому темпу диктора. У анатомических схем и сравнений используются предусмотренные ТЗ подписи. [ТЗ и SVG](https://github.com/bizonvibe/ocean-animations/tree/129c98bafa0397eaad29e8a1fe05fc287fd860e8/projects/deep-sea-sharks/01_evolutionary-philosophy)
 
 | Материал | Кадры | Секунды | Доля |
 |---|---:|---:|---:|
@@ -12,6 +12,8 @@
 | ИИ-изображения | 300 | 10 | 10% |
 
 ## Изображение
+
+Кадр перед Землёй собран из слоёв корпуса и хвоста сцены 12 Ocean Animations. На реплике о Галилее использован слой телескопа из более ранней версии ТЗ. [Источник телескопа](https://github.com/bizonvibe/ocean-animations/blob/a184420ffcbe3c7f18b85dd2d653515eee59e766/projects/deep-sea-sharks/01_evolutionary-philosophy/scene-01_galileo/layers/40_lens.svg)
 
 - Гренландская акула. NOAA Ocean Exploration, Northeast U.S. Canyons Expedition 2013. [Съёмка](https://oceanexplorer.noaa.gov/multimedia/video-playlist-ex1304-greenlandshark/)
 - Акула на рифе. NOAA Fisheries. [Съёмка](https://videos.fisheries.noaa.gov/detail/video/4651707268001/b-roll%3A-sharks) · [Фотография с острова Бейкер](https://commons.wikimedia.org/wiki/File:NOAA_diver_grey_reef_shark_Baker_Island_2023.png)

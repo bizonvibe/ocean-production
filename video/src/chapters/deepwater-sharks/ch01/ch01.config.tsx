@@ -22,7 +22,7 @@ export const ChapterOne: React.FC = () => <AbsoluteFill style={{background:'#041
 			<div style={{position:'absolute',bottom:24,right:36,fontFamily:fonts.body,fontSize:20,color:'#fff'}}>{shot.credit}</div>
 		</>}
 	</Sequence>)}
-	<Audio src={staticFile(`${base}/voice-trim-230ms.wav`)}/>
+	<Audio src={staticFile(`${base}/voice-corrected.wav`)}/>
 	<Sequence durationInFrames={transition} name="Inspired">
 		<Audio src={staticFile(`${base}/audio/01 Inspired.mp3`)}
 			volume={f => musicVolumeFor(-13.3)*clamp((transition-1-f)/fadeFrames)}/>

@@ -3,7 +3,7 @@ import {fonts} from '../../../theme';
 import {at, type Art} from './timeline';
 
 const dirs = [
-	'', '01_greenland-shark', '02_slow-swimming', '03_eye-copepod', '04_reef-shark',
+	'01_galileo', '01_greenland-shark', '02_slow-swimming', '03_eye-copepod', '04_reef-shark',
 	'05_reef-resources', '06_vanishing-light', '07_cooling-water', '08_scarce-food',
 	'09_new-world', '10_deep-adaptations', '11_adaptation-teaser', '12_evolution-finale',
 ];
@@ -35,12 +35,11 @@ export const SharkLayers: React.FC<{shot: Art; duration: number}> = ({shot, dura
 	switch (shot.scene) {
 		case 'era': {
 			const label = ramp('Галилео', .23);
-			return bg(<>{L(1,'00_background')}
+			const lens = ramp('наводил', .8);
+			return bg(<>{L(2,'00_background')}
 				{fade(1,'91_era',label)}
-				{group(<>
-					{L(1,'30_tail',{transformOrigin:'468px 533px', transform:`rotate(${4*Math.sin(f/32)}deg)`})}
-					{L(1,'40_shark')}
-				</>,{transform:translate(-90+165*u,13*Math.sin(u*3))})}
+				{L(0,'40_lens',{opacity:lens,transformOrigin:'79% 54%',
+					transform:`translate(-540px,-26px) scale(${1.15+.13*u})`})}
 			</>);
 		}
 		case 'speed': {
@@ -80,10 +79,7 @@ export const SharkLayers: React.FC<{shot: Art; duration: number}> = ({shot, dura
 			const turn = ramp('вывернуты',.95);
 			return bg(<>
 				{L(9,'20_surface',{opacity:ramp('Добро',.6),transform:`scale(${1+.04*u})`})}
-				<div style={{position:'absolute',left:1041,top:302,width:738,height:478,borderRadius:25,
-					border:'4px solid #3e6677',opacity:ramp('вывернуты',.7),background:'linear-gradient(#1b4255,#06131f 79%)'}}>
-					<Note top={394} left={215}>Тёмная глубина</Note>
-				</div>
+				{fade(9,'40_depth',ramp('вывернуты',.7))}
 				{L(9,'30_flip',{opacity:.42+.58*turn,transformOrigin:'960px 510px',transform:`rotate(${180*turn}deg)`})}
 				{fade(9,'60_rule',turn)}
 			</>,199,21);
@@ -116,15 +112,11 @@ export const SharkLayers: React.FC<{shot: Art; duration: number}> = ({shot, dura
 				{transformOrigin:'958px 516px',transform:`scale(${1+.32*dive})`}),221);
 		}
 		case 'finale': {
-			const rise = ramp('триумф',.88);
-			return bg(<svg viewBox="0 0 1920 1080" style={{width:'100%',height:'100%'}}>
-				<defs><radialGradient id="final-shark-light"><stop stopColor="#607f92"/><stop offset="1" stopColor="#132a39"/></radialGradient></defs>
-				<g transform={`translate(${-178+260*u} ${35-55*u})`} opacity={.53+.47*rise}>
-					<path d="M165 593 Q220 553 274 539 C425 501 641 468 811 479 Q865 431 944 385 Q947 443 997 482 C1193 488 1342 512 1504 542 Q1565 520 1664 404 Q1654 477 1621 532 Q1596 565 1628 584 Q1664 606 1694 665 Q1598 632 1512 584 Q1281 627 971 617 Q844 650 730 693 Q741 656 782 612 Q499 637 259 612 Q192 609 165 593Z" fill="url(#final-shark-light)" stroke="#6a8898" strokeOpacity=".31" strokeWidth="3"/>
-					<circle cx="295" cy="554" r="11" fill="#99b1b5" opacity=".72"/>
-					<path d="M430 547 Q444 571 431 592 M458 545 Q471 569 457 587 M484 545 Q497 567 480 584" fill="none" stroke="#162d39" strokeWidth="5"/>
-				</g>
-			</svg>,223,22);
+			const rise = ramp('триумф',.64);
+			return bg(group(<>
+				{L(12,'30_tail',{transformOrigin:'468px 533px',transform:`rotate(${4*Math.sin(f/32)}deg)`})}
+				{L(12,'40_shark')}
+			</>,{opacity:.58+.42*rise,transform:translate(-102+155*u,17-31*u)}),223,22);
 		}
 		default: throw new Error(`Неизвестная сцена ${shot.scene}`);
 	}
