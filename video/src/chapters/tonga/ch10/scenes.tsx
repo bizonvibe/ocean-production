@@ -171,7 +171,13 @@ export const Scene04: React.FC<P> = ({tz}) => {
 				'label-lipids': rise(t, 57),
 				divider: {draw: p(t, 57.5, 59, ease.inOutSine)},
 				// Мембрана глубины «собирается» слева направо и мягко дышит.
-				'membrane-deep': {clipPath: revealX(p(t, 62.6, 64.6, ease.inOutSine)), transform: `translateY(${wave(t, 4, 3)}px)`},
+				// (на «застыть» — сразу после начала плана; на «мембраны» — вспыхивает).
+				'membrane-deep': {
+					clipPath: revealX(p(t, 58.2, 60.4, ease.inOutSine)),
+					transform: `translateY(${wave(t, 4, 3)}px) scale(${1 + 0.04 * Math.sin(Math.PI * p(t, 62.8, 64.2))})`,
+					origin: [480, 470],
+					filter: `brightness(${(1 + 0.35 * Math.sin(Math.PI * p(t, 62.8, 64.2))).toFixed(3)})`,
+				},
 				'label-deep': rise(t, 63.4),
 				// Справа — та же мембрана в тёплой воде: сначала ровная, затем «расплывается».
 				'membrane-shallow': {
