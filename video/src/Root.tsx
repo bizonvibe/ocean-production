@@ -50,11 +50,12 @@ import {tongaCh09} from './chapters/tonga/ch09/ch09.config';
 import {tongaCh08} from './chapters/tonga/ch08/ch08.config';
 import {tongaCh10} from './chapters/tonga/ch10/ch10.config';
 import {tongaCh11} from './chapters/tonga/ch11/ch11.config';
+import {tongaCh12} from './chapters/tonga/ch12/ch12.config';
 
 // Все ролики: 1920×1080, 30 fps. Каждая глава регистрируется здесь (добавить конфиг в CHAPTERS).
 const VIDEO = {fps: 30, width: 1920, height: 1080} as const;
 
-const CHAPTERS: ChapterConfig[] = [exampleCh01, spermWhaleCh01, spermWhaleCh02, spermWhaleCh03, spermWhaleCh04, spermWhaleCh05, spermWhaleCh06, spermWhaleCh07, orcasCh01, orcasCh02, orcasCh03, orcasCh07, orcasCh05, orcasCh06, orcasCh08, orcasCh04, deepSeaGiantsCh01, deepSeaGiantsCh02, deepSeaGiantsCh04, deepSeaGiantsCh05, deepSeaGiantsCh03, deepSeaGiantsCh06, deepSeaGiantsCh08, deepSeaGiantsCh07, deepSeaGiantsCh09, deepSeaGiantsCh10, deepSeaGiantsCh11, deepSeaGiantsCh13, deepSeaGiantsCh12, deepSeaGiantsCh14, tongaCh01, tongaCh02, tongaCh03, tongaCh06, tongaCh04, tongaCh05, tongaCh07, tongaCh09, tongaCh08, tongaCh10, tongaCh11];
+const CHAPTERS: ChapterConfig[] = [exampleCh01, spermWhaleCh01, spermWhaleCh02, spermWhaleCh03, spermWhaleCh04, spermWhaleCh05, spermWhaleCh06, spermWhaleCh07, orcasCh01, orcasCh02, orcasCh03, orcasCh07, orcasCh05, orcasCh06, orcasCh08, orcasCh04, deepSeaGiantsCh01, deepSeaGiantsCh02, deepSeaGiantsCh04, deepSeaGiantsCh05, deepSeaGiantsCh03, deepSeaGiantsCh06, deepSeaGiantsCh08, deepSeaGiantsCh07, deepSeaGiantsCh09, deepSeaGiantsCh10, deepSeaGiantsCh11, deepSeaGiantsCh13, deepSeaGiantsCh12, deepSeaGiantsCh14, tongaCh01, tongaCh02, tongaCh03, tongaCh06, tongaCh04, tongaCh05, tongaCh07, tongaCh09, tongaCh08, tongaCh10, tongaCh11, tongaCh12];
 
 export const RemotionRoot: React.FC = () => (
 	<>

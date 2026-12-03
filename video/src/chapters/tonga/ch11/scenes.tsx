@@ -48,7 +48,7 @@ export const Scene01: React.FC<P & {empty?: boolean}> = ({tz, empty}) => {
 			camera={(tt) => {
 				const z = tz(tt);
 				return empty
-					? {scale: mix(1.06, 1.16, ease.inOutSine(p(z, 0, 10))), origin: [900, 900]}
+					? {scale: mix(1.45, 1.3, ease.inOutSine(p(z, 0, 8))), origin: [700, 960], rotate: wave(z, 10, 0.6)}
 					: {scale: mix(1.0, 1.1, ease.inOutSine(p(z, 0, 21))), origin: [1100, 640]};
 			}}
 			cameraExclude={['90_labels', '95_grain']}
@@ -207,7 +207,8 @@ export const Scene05: React.FC<P> = ({tz}) => {
 		const ang = rand(i * 5.3) * Math.PI * 2;
 		const dx = Math.cos(ang) * 380 * (1 - k) + wave(t, 2 + rand(i), mix(10, 2, calm), rand(i * 2));
 		const dy = Math.sin(ang) * 300 * (1 - k) + wave(t, 2.4 + rand(i * 9), mix(10, 2, calm), rand(i * 4));
-		out[`#tmao > g:nth-of-type(${i}) > circle`] = {transform: `translate(${dx}px, ${dy}px)`, opacity: p(t, a, a + 0.3)};
+		// Стиль применяется к одному элементу на селектор — каждый атом молекулы отдельно.
+		for (let j = 1; j <= 4; j++) out[`#tmao > g:nth-of-type(${i}) > circle:nth-of-type(${j})`] = {transform: `translate(${dx}px, ${dy}px)`, opacity: p(t, a, a + 0.3)};
 	}
 	return (
 		<SvgScene
@@ -216,7 +217,9 @@ export const Scene05: React.FC<P> = ({tz}) => {
 			camera={(tt) => {
 				const z = tz(tt);
 				// Сначала крупно белок, к графику — отъезд на весь кадр.
-				return {scale: mix(1.18, 1.0, ease.inOutCubic(p(z, 94, 96))) + 0.03 * p(z, 82, 94), origin: [780, 540]};
+				// Крупно дрожащий белок → отъезд, когда слетаются ТМАО → медленный наезд → к графику весь кадр.
+				const s1 = mix(1.45, 1.12, ease.inOutCubic(p(z, 87.6, 89.4))) + 0.12 * ease.inOutSine(p(z, 89.4, 94));
+				return {scale: mix(s1, 1.0, ease.inOutCubic(p(z, 94.6, 96))), origin: [780, 540], rotate: mix(-2, 2, p(z, 83, 94)) * (1 - p(z, 94.6, 96))};
 			}}
 			cameraExclude={['90_labels', '95_grain']}
 			animate={() => out}
@@ -239,7 +242,8 @@ export const Scene06: React.FC<P> = ({tz}) => {
 		const ph = c % 1;
 		const on = t > 106.4 + 0.5 * (i - 1) ? 1 : 0;
 		out[`#smell > path:nth-of-type(${i})`] = {
-			opacity: on * 0.55 * Math.sin(Math.PI * ph) * (0.6 + 0.4 * p(t, 106.4, 110)),
+			opacity: on * Math.sin(Math.PI * ph) * (0.33 + 0.22 * p(t, 106.4, 110) + 0.35 * p(t, 111.6, 113)),
+			filter: `saturate(${1 + p(t, 111.6, 113)})`,
 			transform: `translate(${wave(t, 1.9, 10, i)}px, ${mix(0, -80, ph)}px)`,
 		};
 	}
@@ -249,7 +253,8 @@ export const Scene06: React.FC<P> = ({tz}) => {
 			layers={['00_studio', '05_key-light', '20_ice', '30_fish', '40_smell', '90_labels', '95_grain']}
 			camera={(tt) => {
 				const z = tz(tt);
-				return {scale: mix(1.12, 1.0, ease.inOutSine(p(z, 101, 106.5))) + 0.06 * ease.inOutSine(p(z, 106.5, 117)), origin: [960, 640]};
+				// «…бактерии превращают ТМАО…»: наезд к рыбе, запах густеет.
+				return {scale: mix(1.12, 1.0, ease.inOutSine(p(z, 101, 106.5))) + 0.38 * ease.inOutCubic(p(z, 111.6, 113.4)), origin: [880, 600]};
 			}}
 			cameraExclude={['90_labels', '95_grain']}
 			animate={() => out}

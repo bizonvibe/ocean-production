@@ -91,7 +91,7 @@ export const tongaCh11 = buildChapter({
 			// «Чем глубже живёт рыба…»: глубоководная рыба уходит ко дну.
 			{start: b.eel, xIn: 10, stock: {src: 'донный-угорь-с-рыбой.mp4', credit: 'NOAA Ocean Exploration, Deep Connections 2019', opts: {startFromSeconds: 6.0, zoom: [1.04, 1.12], panX: 20, origin: '60% 50%', dim: 0}}},
 			{start: b.s05b, xIn: 12, scene: S.Scene05, anchors: [[b.s05b, 94.6], [at('защиты'), 96], [at('предел'), 99.7], [at('лишним'), 100.6], [b.s06, 102]]},
-			{start: b.s06, xIn: 12, scene: S.Scene06, anchors: [[b.s06, 101], [at('запах'), 106.4], [b.s07, 117]]},
+			{start: b.s06, xIn: 12, scene: S.Scene06, anchors: [[b.s06, 101], [at('запах'), 106.4], [at('бактерии'), 111.8], [b.s07, 117]]},
 			{start: b.s07, xIn: 12, scene: S.Scene07, anchors: [[b.s07, 116.6], [at('жилобакермадек'), 117.2], [at('марианский'), 119], [at('разделяют'), 119.8], [b.own, 123]]},
 			// «…каждая бездна вырастила свою собственную рыбу-слизня»: живой слизень смотрит в камеру.
 			{start: b.own, xIn: 10, stock: {src: SNAIL, credit: SNAIL_CR, opts: {startFromSeconds: 10.6, zoom: [1.04, 1.1], panX: 0, origin: '35% 55%', dim: 0}}},
