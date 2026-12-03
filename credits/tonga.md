@@ -112,5 +112,33 @@
 - Музыка «Constance», «Atlantean Twilight»: Kevin MacLeod (incompetech.com), CC BY 4.0
 - Научные источники: Jamieson et al. 2013 (Alicella gigantea, желоб Кермадек, ≈ 28 см); Maroni et al. 2025 (распространение Alicella); PeerJ 6:e5994, 2018 (бокоплавы желоба Тонга); Chapelle & Peck 1999 (Nature, гипотеза кислорода); Turner 2015 (скорость опускания морского снега)
 
+## Глава 13
+- Горбатый кит у поверхности (видео, кадрировано): NOAA Sanctuaries, Wikimedia Commons, CC BY 3.0
+- Падение кита с осьминогами, залив Монтерей (фото): NOAA Monterey Bay National Marine Sanctuary, Wikimedia Commons, CC BY 2.0
+- Угри у приманки на абиссальной равнине (видео): Astrid Leitner & Jeff Drazen, Deep Sea Fish Ecology Lab, SOEST University of Hawaii, DeepCCZ, NOAA Ocean Exploration, Public domain
+- ИИ-реконструкции (туша кита уходит в глубину, бокоплавы на кости, скелет кита на дне, жизнь на старых костях): OpenAI ImageGen
+- Анимации: Ocean Animations (projects/tonga-trench, глава 13)
+- Музыка «The Pyre», «Interloper»: Kevin MacLeod (incompetech.com), CC BY 4.0
+- Научные источники: Smith & Baco 2003; Smith, Glover, Treude, Higgs & Amon 2015 (Annu. Rev. Mar. Sci.); Jamieson 2015 «The Hadal Zone»; NOAA Fisheries (масса кашалота и синего кита)
+
+## Глава 14
+- Пластиковые бутылки на реке Вардар, Скопье (видео): Paul Foster, Wikimedia Commons, CC BY 3.0
+- Снятие брошенных рыболовных сетей, атолл Мидуэй (видео): H. Richards / U.S. Fish and Wildlife Service, Public domain
+- Мусор на глубоководном дне (фото): NOAA Ocean Exploration, 2019 Southeastern U.S. Deep-sea Exploration
+- ИИ-реконструкции (пакет под поверхностью, подъём ловушки на судно, синтетические волокна под микроскопом, плёнка с биообрастанием): OpenAI ImageGen
+- Анимации: Ocean Animations (projects/tonga-trench, глава 14)
+- Музыка «Deep Noise», «Rains Will Fall»: Kevin MacLeod (incompetech.com), CC BY 4.0
+- Научные источники: Jamieson et al. 2019 (Royal Society Open Science 6: 180667, микропластик у бокоплавов шести желобов, желоб Тонга не исследовался); Chiba et al. 2018 (Marine Policy 96: 204–212, пакет на 10 898 м); Kooi et al. 2017 (биообрастание); Glud et al. 2013 (желоба как воронки); экспедиция Five Deeps 2019
+
+## Глава 15
+- Дно и полосы многолучевой съёмки у подводной горы (видео): NOAA Ocean Exploration, 2016 Hohonu Moana, Public domain
+- Пролёт над 3D-картой глубин (видео): NOAA Ocean Exploration, Windows to the Deep 2019, Public domain
+- Анимация многолучевого эхолота, судно Okeanos Explorer (видео): NOAA Ocean Exploration, Public domain
+- Облако точек батиметрической съёмки (изображение): NOAA Ocean Exploration, Deepwater Wonders of Wake, Public domain
+- ИИ-реконструкции (исследовательское судно, оператор у экранов, многолучевой эхолот в разрезе, подводный обвал): OpenAI ImageGen
+- Анимации: Ocean Animations (projects/tonga-trench, глава 15)
+- Музыка «Cipher», «Digital Bark»: Kevin MacLeod (incompetech.com), CC BY 4.0
+- Научные источники: HMS Challenger 1875 (≈ 8 184 м); Fisher & Revelle 1954 (Nature 174: 469, судно «Горизонт», 1952); «Витязь» 1957 (11 034 м); Bongiovanni, Stewart & Jamieson 2021 (Geoscience Data Journal); Fujiwara et al. 2011 (Science 334: 1240, смещение дна при землетрясении Тохоку)
+
 ## Озвучка
 - Google Gemini TTS, голос Orus
