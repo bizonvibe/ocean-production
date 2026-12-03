@@ -5,9 +5,9 @@ import {fonts} from '../../../theme';
 import {HungerArt} from './layers';
 
 type Art = {from: number; scene: number};
-type Media = {from: number; src: string; credit: string; trim?: number; rate?: number};
-const stock = (from: number, src: string, credit: string, trim?: number, rate?: number): Media =>
-	({from, src, credit, trim, rate});
+type Media = {from: number; src: string; credit: string; trim?: number; rate?: number; zoom?: [number, number]};
+const stock = (from: number, src: string, credit: string, trim?: number, rate?: number, zoom?: [number, number]): Media =>
+	({from, src, credit, trim, rate, zoom});
 const generated = (from: number, src: string): Media => stock(from, src, 'Сгенерировано OpenAI');
 
 const base = 'projects/deepwater-sharks/ch05';
@@ -15,9 +15,10 @@ export const hungerFrames = 3327;
 const edit: (Art | Media)[] = [
 	stock(0, 'обитатели-дна-в-свете-аппарата.mp4', 'NOAA Ocean Exploration', 10),
 	{from: 200, scene: 1},
-	generated(307, 'ии-морской-снег-в-свете-глубоководной-камеры.jpg'),
+	generated(276, 'ии-морской-снег-в-свете-глубоководной-камеры.jpg'),
 	{from: 418, scene: 2},
-	{from: 926, scene: 3},
+	stock(554, 'глубоководный-кальмар-в-луче-аппарата.mp4', 'NOAA Ocean Exploration · North Atlantic Stepping Stones', 15, .7, [1.25, 1.4]),
+	{from: 863, scene: 3},
 	stock(1000, 'акула-домовой-иллюстрация-каталога.jpg', 'Edgar R. Waite · Wikimedia Commons'),
 	{from: 1111, scene: 4},
 	generated(1302, 'ии-акула-домовой-с-вытянутым-рылом.jpg'),
@@ -31,7 +32,7 @@ const edit: (Art | Media)[] = [
 	{from: 2381, scene: 8},
 	{from: 2486, scene: 9},
 	generated(2590, 'ии-плащеносная-акула-над-дном.jpg'),
-	stock(2670, 'глубоководный-кальмар-в-луче-аппарата.mp4', 'NOAA Ocean Exploration · North Atlantic Stepping Stones', 8, .7),
+	stock(2670, 'glass-giants.mp4', 'NOAA Ocean Exploration · Deep-Sea Symphony', 5.7, .8, [1.42, 1.53]),
 	{from: 2784, scene: 10},
 	{from: 2871, scene: 11},
 	{from: 3068, scene: 12},
@@ -48,7 +49,7 @@ export const ChapterFive: React.FC = () => <AbsoluteFill style={{background: '#0
 			{'scene' in shot ? <HungerArt scene={shot.scene} start={shot.from} duration={duration}/> : <>
 				<FootageLayer showCredit={false} footage={{
 					src: `${base}/stock/${shot.src}`, credit: shot.credit, kind: shot.trim === undefined ? 'image' : 'video',
-					startFromSeconds: shot.trim, playbackRate: shot.rate, fit: 'cover', zoom: [1, 1.07],
+					startFromSeconds: shot.trim, playbackRate: shot.rate, fit: 'cover', zoom: shot.zoom ?? [1, 1.07],
 				}}/>
 				<div style={{position: 'absolute', right: 36, bottom: 24, color: '#fff', fontFamily: fonts.body, fontSize: 20}}>{shot.credit}</div>
 			</>}
