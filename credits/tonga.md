@@ -140,5 +140,34 @@
 - Музыка «Cipher», «Digital Bark»: Kevin MacLeod (incompetech.com), CC BY 4.0
 - Научные источники: HMS Challenger 1875 (≈ 8 184 м); Fisher & Revelle 1954 (Nature 174: 469, судно «Горизонт», 1952); «Витязь» 1957 (11 034 м); Bongiovanni, Stewart & Jamieson 2021 (Geoscience Data Journal); Fujiwara et al. 2011 (Science 334: 1240, смещение дна при землетрясении Тохоку)
 
+## Глава 16
+- Исследовательское судно у Американского Самоа, дно и каменистый склон (видео): NOAA Ocean Exploration, 2026 American Samoa ROV + Mapping Exploration, Public domain
+- Спуск аппарата у Пуэрто-Рико (видео): NOAA Ocean Exploration, Exploration of Deepwater Habitats off Puerto Rico and the U.S. Virgin Islands, Public domain
+- ИИ-реконструкции (аппарат на палубе, микросферы синтактной пены, титановая сфера на стенде, огни аппарата у дна желоба): OpenAI ImageGen
+- Анимации: Ocean Animations (projects/tonga-trench, глава 16)
+- Музыка «Floating Cities», «At Launch»: Kevin MacLeod (incompetech.com), CC BY 4.0
+- Научные источники: DSV Limiting Factor (Triton 36000/2), Triton Submarines по заказу В. Весково; сфера Ti-6Al-4V, стенка 90 мм, внутренний диаметр 1,5 м (DNV «Dive to the ultimate abyss»); синтактная пена TG11500 (Trelleborg); испытания в Крыловском центре; адиабатическое сжатие 1 → 1 100 атм ≈ 2 000 °C; погружение в Бездну Горизонт 10.06.2019, 10 823 ± 10 м (пресс-релиз Five Deeps; Stewart & Jamieson 2019, Earth-Science Reviews)
+
+## Глава 17
+- Подушечные базальты и осадочная равнина, Voyage to the Ridge 2022 (видео): NOAA Ocean Exploration, Public domain
+- Валуны под осадками, Seascape Alaska 3 (видео): NOAA Ocean Exploration, Public domain
+- Следы подводного оползня, Voyage to the Ridge 2022 (видео): NOAA Ocean Exploration, Public domain
+- Пепловое облако Хунга-Тонга-Хунга-Хаапай, 15.01.2022 (видео GOES-17): CSU/CIRA & NOAA, Wikimedia Commons, Public domain
+- ИИ-реконструкции (крутой скальный склон желоба, турбидитный поток, кабель связи на склоне): OpenAI ImageGen
+- Анимации: Ocean Animations (projects/tonga-trench, глава 17)
+- Музыка «Lightless Dawn», «The Escalation»: Kevin MacLeod (incompetech.com), CC BY 4.0
+- Научные источники: блог экспедиции Five Deeps о погружении 10.06.2019 и Outside (2019); Stewart & Jamieson 2019 (Earth-Science Reviews 197: 102896); Jamieson 2015 «The Hadal Zone»; Heezen & Ewing 1952 (Am. J. Sci.); Piper, Shor & Hughes Clarke 1988 (GSA Spec. Pap. 229); Clare et al. 2023 (Science 381: 1085); Reuters, 22.02.2022 (восстановление связи Тонга)
+
+## Глава 18
+- Аппарат в толще воды, Windows to the Deep 2018 (видео): NOAA Ocean Exploration, Public domain
+- Научная команда фильтрует пробы воды для eDNA, Seascape Alaska (фото): NOAA Ocean Exploration
+- Сифонофора, Deep-Sea Symphony (видео): NOAA Ocean Exploration, Public domain
+- Стеклянный кальмар, Seascape Alaska 3 (видео): NOAA Ocean Exploration, Public domain
+- Глубоководный коралловый лес, плато Манихики, Mountains in the Deep 2017 (видео): NOAA Ocean Exploration, Public domain
+- ИИ-реконструкции (аппарат берёт пробу воды, автономная донная станция, ультраабиссальный слизень): OpenAI ImageGen
+- Анимации: Ocean Animations (projects/tonga-trench, глава 18)
+- Музыка «Dreams Become Real», «Skye Cuillin»: Kevin MacLeod (incompetech.com), CC BY 4.0
+- Научные источники: Taberlet et al. 2018 «Environmental DNA» (Oxford Univ. Press); проект MEER, осадки Марианского и Япского желобов (PubMed 40054447); eDNA нематод Алеутского и Южно-Сандвичева желобов (PMC8276468); Jamieson 2015 «The Hadal Zone»; Bongiovanni et al. 2021 (Geoscience Data Journal)
+
 ## Озвучка
 - Google Gemini TTS, голос Orus
