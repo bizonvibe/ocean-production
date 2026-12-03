@@ -1,0 +1,1696 @@
+[
+ {
+  "text": " Пока",
+  "startMs": 291,
+  "endMs": 652,
+  "timestampMs": 471,
+  "confidence": 0.976
+ },
+ {
+  "text": " мусор",
+  "startMs": 712,
+  "endMs": 1212,
+  "timestampMs": 962,
+  "confidence": 0.971
+ },
+ {
+  "text": " опускался",
+  "startMs": 1252,
+  "endMs": 1913,
+  "timestampMs": 1582,
+  "confidence": 0.931
+ },
+ {
+  "text": " в",
+  "startMs": 1953,
+  "endMs": 1993,
+  "timestampMs": 1973,
+  "confidence": 0.5
+ },
+ {
+  "text": " желоба,",
+  "startMs": 2033,
+  "endMs": 2954,
+  "timestampMs": 2493,
+  "confidence": 0.972
+ },
+ {
+  "text": " учёные",
+  "startMs": 2994,
+  "endMs": 3534,
+  "timestampMs": 3264,
+  "confidence": 0.921
+ },
+ {
+  "text": " десятилетиями",
+  "startMs": 3574,
+  "endMs": 4535,
+  "timestampMs": 4054,
+  "confidence": 0.974
+ },
+ {
+  "text": " спорили",
+  "startMs": 4615,
+  "endMs": 5116,
+  "timestampMs": 4865,
+  "confidence": 0.961
+ },
+ {
+  "text": " о",
+  "startMs": 5156,
+  "endMs": 5216,
+  "timestampMs": 5186,
+  "confidence": 0.999
+ },
+ {
+  "text": " другом,",
+  "startMs": 5276,
+  "endMs": 6177,
+  "timestampMs": 5726,
+  "confidence": 0.965
+ },
+ {
+  "text": " какая",
+  "startMs": 6217,
+  "endMs": 6697,
+  "timestampMs": 6457,
+  "confidence": 0.993
+ },
+ {
+  "text": " бездна",
+  "startMs": 6777,
+  "endMs": 7358,
+  "timestampMs": 7067,
+  "confidence": 0.94
+ },
+ {
+  "text": " на",
+  "startMs": 7438,
+  "endMs": 7558,
+  "timestampMs": 7498,
+  "confidence": 0.901
+ },
+ {
+  "text": " самом",
+  "startMs": 7638,
+  "endMs": 7958,
+  "timestampMs": 7798,
+  "confidence": 1.0
+ },
+ {
+  "text": " деле",
+  "startMs": 8018,
+  "endMs": 8279,
+  "timestampMs": 8148,
+  "confidence": 0.94
+ },
+ {
+  "text": " глубже.",
+  "startMs": 8319,
+  "endMs": 9680,
+  "timestampMs": 8999,
+  "confidence": 0.999
+ },
+ {
+  "text": " Замерой",
+  "startMs": 9760,
+  "endMs": 10241,
+  "timestampMs": 10000,
+  "confidence": 0.915
+ },
+ {
+  "text": " разных",
+  "startMs": 10261,
+  "endMs": 10641,
+  "timestampMs": 10451,
+  "confidence": 0.897
+ },
+ {
+  "text": " экспедиций",
+  "startMs": 10681,
+  "endMs": 11642,
+  "timestampMs": 11161,
+  "confidence": 0.997
+ },
+ {
+  "text": " расходились",
+  "startMs": 11702,
+  "endMs": 12363,
+  "timestampMs": 12032,
+  "confidence": 0.976
+ },
+ {
+  "text": " на",
+  "startMs": 12403,
+  "endMs": 12483,
+  "timestampMs": 12443,
+  "confidence": 0.806
+ },
+ {
+  "text": " десятки,",
+  "startMs": 12523,
+  "endMs": 13464,
+  "timestampMs": 12993,
+  "confidence": 0.973
+ },
+ {
+  "text": " а",
+  "startMs": 13504,
+  "endMs": 13564,
+  "timestampMs": 13534,
+  "confidence": 1.0
+ },
+ {
+  "text": " то",
+  "startMs": 13624,
+  "endMs": 13784,
+  "timestampMs": 13704,
+  "confidence": 0.99
+ },
+ {
+  "text": " и",
+  "startMs": 13824,
+  "endMs": 13904,
+  "timestampMs": 13864,
+  "confidence": 0.75
+ },
+ {
+  "text": " сотни",
+  "startMs": 13984,
+  "endMs": 14364,
+  "timestampMs": 14174,
+  "confidence": 0.948
+ },
+ {
+  "text": " метров.",
+  "startMs": 14404,
+  "endMs": 14965,
+  "timestampMs": 14684,
+  "confidence": 0.989
+ },
+ {
+  "text": " Раньше",
+  "startMs": 16466,
+  "endMs": 16906,
+  "timestampMs": 16686,
+  "confidence": 0.967
+ },
+ {
+  "text": " глубину",
+  "startMs": 16946,
+  "endMs": 17426,
+  "timestampMs": 17186,
+  "confidence": 0.989
+ },
+ {
+  "text": " мерили",
+  "startMs": 17506,
+  "endMs": 17926,
+  "timestampMs": 17716,
+  "confidence": 0.949
+ },
+ {
+  "text": " тросом",
+  "startMs": 17986,
+  "endMs": 18467,
+  "timestampMs": 18226,
+  "confidence": 0.947
+ },
+ {
+  "text": " с",
+  "startMs": 18507,
+  "endMs": 18547,
+  "timestampMs": 18527,
+  "confidence": 0.999
+ },
+ {
+  "text": " грузом.",
+  "startMs": 18607,
+  "endMs": 19767,
+  "timestampMs": 19187,
+  "confidence": 0.994
+ },
+ {
+  "text": " Так,",
+  "startMs": 19807,
+  "endMs": 20147,
+  "timestampMs": 19977,
+  "confidence": 0.825
+ },
+ {
+  "text": " в",
+  "startMs": 20607,
+  "endMs": 21107,
+  "timestampMs": 20857,
+  "confidence": 0.452
+ },
+ {
+  "text": " 1875",
+  "startMs": 21287,
+  "endMs": 21948,
+  "timestampMs": 21617,
+  "confidence": 0.634
+ },
+ {
+  "text": " году",
+  "startMs": 22008,
+  "endMs": 22608,
+  "timestampMs": 22308,
+  "confidence": 0.988
+ },
+ {
+  "text": " британский",
+  "startMs": 22668,
+  "endMs": 23268,
+  "timestampMs": 22968,
+  "confidence": 0.95
+ },
+ {
+  "text": " челленджер",
+  "startMs": 23368,
+  "endMs": 24208,
+  "timestampMs": 23788,
+  "confidence": 0.867
+ },
+ {
+  "text": " нащупал",
+  "startMs": 24268,
+  "endMs": 24868,
+  "timestampMs": 24568,
+  "confidence": 0.964
+ },
+ {
+  "text": " дно",
+  "startMs": 24928,
+  "endMs": 25148,
+  "timestampMs": 25038,
+  "confidence": 0.938
+ },
+ {
+  "text": " Марианской",
+  "startMs": 25188,
+  "endMs": 25729,
+  "timestampMs": 25458,
+  "confidence": 0.92
+ },
+ {
+  "text": " впадины",
+  "startMs": 25769,
+  "endMs": 26349,
+  "timestampMs": 26059,
+  "confidence": 0.984
+ },
+ {
+  "text": " на",
+  "startMs": 26409,
+  "endMs": 26489,
+  "timestampMs": 26449,
+  "confidence": 0.75
+ },
+ {
+  "text": " 8",
+  "startMs": 26509,
+  "endMs": 26569,
+  "timestampMs": 26539,
+  "confidence": 0.983
+ },
+ {
+  "text": " с",
+  "startMs": 26669,
+  "endMs": 26929,
+  "timestampMs": 26799,
+  "confidence": 0.614
+ },
+ {
+  "text": " лишним",
+  "startMs": 27069,
+  "endMs": 27469,
+  "timestampMs": 27269,
+  "confidence": 0.898
+ },
+ {
+  "text": " километрах.",
+  "startMs": 27509,
+  "endMs": 29049,
+  "timestampMs": 28279,
+  "confidence": 0.991
+ },
+ {
+  "text": " Но",
+  "startMs": 29129,
+  "endMs": 29249,
+  "timestampMs": 29189,
+  "confidence": 0.9
+ },
+ {
+  "text": " тросом",
+  "startMs": 29310,
+  "endMs": 29750,
+  "timestampMs": 29530,
+  "confidence": 0.942
+ },
+ {
+  "text": " мерить",
+  "startMs": 29830,
+  "endMs": 30250,
+  "timestampMs": 30040,
+  "confidence": 0.969
+ },
+ {
+  "text": " долго",
+  "startMs": 30310,
+  "endMs": 30810,
+  "timestampMs": 30560,
+  "confidence": 0.974
+ },
+ {
+  "text": " и",
+  "startMs": 30850,
+  "endMs": 30890,
+  "timestampMs": 30870,
+  "confidence": 1.0
+ },
+ {
+  "text": " неточно.",
+  "startMs": 30950,
+  "endMs": 32070,
+  "timestampMs": 31510,
+  "confidence": 0.95
+ },
+ {
+  "text": " Течение",
+  "startMs": 32110,
+  "endMs": 32689,
+  "timestampMs": 32399,
+  "confidence": 0.961
+ },
+ {
+  "text": " сносят",
+  "startMs": 32770,
+  "endMs": 33171,
+  "timestampMs": 32970,
+  "confidence": 0.996
+ },
+ {
+  "text": " трос",
+  "startMs": 33211,
+  "endMs": 33491,
+  "timestampMs": 33351,
+  "confidence": 0.876
+ },
+ {
+  "text": " в",
+  "startMs": 33511,
+  "endMs": 33551,
+  "timestampMs": 33531,
+  "confidence": 0.993
+ },
+ {
+  "text": " сторону",
+  "startMs": 33591,
+  "endMs": 34311,
+  "timestampMs": 33951,
+  "confidence": 0.967
+ },
+ {
+  "text": " и",
+  "startMs": 34371,
+  "endMs": 34451,
+  "timestampMs": 34411,
+  "confidence": 0.75
+ },
+ {
+  "text": " он",
+  "startMs": 34471,
+  "endMs": 34651,
+  "timestampMs": 34561,
+  "confidence": 1.0
+ },
+ {
+  "text": " ложится",
+  "startMs": 34731,
+  "endMs": 35231,
+  "timestampMs": 34981,
+  "confidence": 0.965
+ },
+ {
+  "text": " дугой.",
+  "startMs": 35271,
+  "endMs": 36451,
+  "timestampMs": 35861,
+  "confidence": 0.997
+ },
+ {
+  "text": " Поэтому",
+  "startMs": 36491,
+  "endMs": 37032,
+  "timestampMs": 36761,
+  "confidence": 0.961
+ },
+ {
+  "text": " с",
+  "startMs": 37072,
+  "endMs": 37092,
+  "timestampMs": 37082,
+  "confidence": 0.937
+ },
+ {
+  "text": " середины",
+  "startMs": 37152,
+  "endMs": 37652,
+  "timestampMs": 37402,
+  "confidence": 0.96
+ },
+ {
+  "text": " XX",
+  "startMs": 37732,
+  "endMs": 38252,
+  "timestampMs": 37992,
+  "confidence": 0.812
+ },
+ {
+  "text": " века",
+  "startMs": 38292,
+  "endMs": 38732,
+  "timestampMs": 38512,
+  "confidence": 0.977
+ },
+ {
+  "text": " мы",
+  "startMs": 38812,
+  "endMs": 38932,
+  "timestampMs": 38872,
+  "confidence": 0.967
+ },
+ {
+  "text": " используем",
+  "startMs": 38992,
+  "endMs": 39672,
+  "timestampMs": 39332,
+  "confidence": 0.93
+ },
+ {
+  "text": " эхолоты.",
+  "startMs": 39712,
+  "endMs": 40913,
+  "timestampMs": 40312,
+  "confidence": 0.999
+ },
+ {
+  "text": " Корабль",
+  "startMs": 40953,
+  "endMs": 41433,
+  "timestampMs": 41193,
+  "confidence": 0.949
+ },
+ {
+  "text": " посылает",
+  "startMs": 41473,
+  "endMs": 42053,
+  "timestampMs": 41763,
+  "confidence": 0.982
+ },
+ {
+  "text": " вниз",
+  "startMs": 42113,
+  "endMs": 42493,
+  "timestampMs": 42303,
+  "confidence": 0.963
+ },
+ {
+  "text": " звуковой",
+  "startMs": 42553,
+  "endMs": 43073,
+  "timestampMs": 42813,
+  "confidence": 0.948
+ },
+ {
+  "text": " импульс",
+  "startMs": 43133,
+  "endMs": 43813,
+  "timestampMs": 43473,
+  "confidence": 0.991
+ },
+ {
+  "text": " и",
+  "startMs": 43853,
+  "endMs": 43933,
+  "timestampMs": 43893,
+  "confidence": 0.782
+ },
+ {
+  "text": " ловит",
+  "startMs": 43993,
+  "endMs": 44414,
+  "timestampMs": 44203,
+  "confidence": 0.998
+ },
+ {
+  "text": " эха",
+  "startMs": 44434,
+  "endMs": 44814,
+  "timestampMs": 44624,
+  "confidence": 0.917
+ },
+ {
+  "text": " одна.",
+  "startMs": 44834,
+  "endMs": 45914,
+  "timestampMs": 45374,
+  "confidence": 0.85
+ },
+ {
+  "text": " Но",
+  "startMs": 46267,
+  "endMs": 46387,
+  "timestampMs": 46327,
+  "confidence": 0.918
+ },
+ {
+  "text": " скорость",
+  "startMs": 46467,
+  "endMs": 46968,
+  "timestampMs": 46717,
+  "confidence": 0.942
+ },
+ {
+  "text": " звука",
+  "startMs": 47048,
+  "endMs": 47348,
+  "timestampMs": 47198,
+  "confidence": 0.998
+ },
+ {
+  "text": " в",
+  "startMs": 47388,
+  "endMs": 47428,
+  "timestampMs": 47408,
+  "confidence": 1.0
+ },
+ {
+  "text": " воде",
+  "startMs": 47468,
+  "endMs": 47908,
+  "timestampMs": 47688,
+  "confidence": 0.979
+ },
+ {
+  "text": " меняется",
+  "startMs": 47969,
+  "endMs": 48649,
+  "timestampMs": 48309,
+  "confidence": 0.936
+ },
+ {
+  "text": " от",
+  "startMs": 48689,
+  "endMs": 48809,
+  "timestampMs": 48749,
+  "confidence": 0.917
+ },
+ {
+  "text": " температуры",
+  "startMs": 48849,
+  "endMs": 49690,
+  "timestampMs": 49269,
+  "confidence": 0.955
+ },
+ {
+  "text": " давления",
+  "startMs": 49750,
+  "endMs": 50471,
+  "timestampMs": 50110,
+  "confidence": 0.986
+ },
+ {
+  "text": " и",
+  "startMs": 50511,
+  "endMs": 50551,
+  "timestampMs": 50531,
+  "confidence": 1.0
+ },
+ {
+  "text": " солености.",
+  "startMs": 50611,
+  "endMs": 51952,
+  "timestampMs": 51281,
+  "confidence": 1.0
+ },
+ {
+  "text": " По",
+  "startMs": 51992,
+  "endMs": 52092,
+  "timestampMs": 52042,
+  "confidence": 0.956
+ },
+ {
+  "text": " пути",
+  "startMs": 52132,
+  "endMs": 52452,
+  "timestampMs": 52292,
+  "confidence": 0.948
+ },
+ {
+  "text": " к",
+  "startMs": 52492,
+  "endMs": 52592,
+  "timestampMs": 52542,
+  "confidence": 0.611
+ },
+ {
+  "text": " одну,",
+  "startMs": 52612,
+  "endMs": 53073,
+  "timestampMs": 52842,
+  "confidence": 0.886
+ },
+ {
+  "text": " звуковой",
+  "startMs": 53133,
+  "endMs": 53613,
+  "timestampMs": 53373,
+  "confidence": 0.915
+ },
+ {
+  "text": " луч",
+  "startMs": 53653,
+  "endMs": 53914,
+  "timestampMs": 53783,
+  "confidence": 0.982
+ },
+ {
+  "text": " проходит",
+  "startMs": 53954,
+  "endMs": 54414,
+  "timestampMs": 54184,
+  "confidence": 0.955
+ },
+ {
+  "text": " слои",
+  "startMs": 54474,
+  "endMs": 54834,
+  "timestampMs": 54654,
+  "confidence": 0.976
+ },
+ {
+  "text": " с",
+  "startMs": 54894,
+  "endMs": 54934,
+  "timestampMs": 54914,
+  "confidence": 1.0
+ },
+ {
+  "text": " разной",
+  "startMs": 54974,
+  "endMs": 55355,
+  "timestampMs": 55164,
+  "confidence": 0.941
+ },
+ {
+  "text": " скоростью",
+  "startMs": 55395,
+  "endMs": 55895,
+  "timestampMs": 55645,
+  "confidence": 0.807
+ },
+ {
+  "text": " звука,",
+  "startMs": 55935,
+  "endMs": 56736,
+  "timestampMs": 56335,
+  "confidence": 1.0
+ },
+ {
+  "text": " преломляется",
+  "startMs": 56776,
+  "endMs": 57717,
+  "timestampMs": 57246,
+  "confidence": 0.963
+ },
+ {
+  "text": " и",
+  "startMs": 57757,
+  "endMs": 57837,
+  "timestampMs": 57797,
+  "confidence": 0.75
+ },
+ {
+  "text": " искривляется,",
+  "startMs": 57877,
+  "endMs": 58958,
+  "timestampMs": 58417,
+  "confidence": 0.947
+ },
+ {
+  "text": " как",
+  "startMs": 58998,
+  "endMs": 59178,
+  "timestampMs": 59088,
+  "confidence": 0.884
+ },
+ {
+  "text": " свет",
+  "startMs": 59238,
+  "endMs": 59538,
+  "timestampMs": 59388,
+  "confidence": 0.991
+ },
+ {
+  "text": " в",
+  "startMs": 59578,
+  "endMs": 59618,
+  "timestampMs": 59598,
+  "confidence": 0.513
+ },
+ {
+  "text": " линзе.",
+  "startMs": 59638,
+  "endMs": 60859,
+  "timestampMs": 60248,
+  "confidence": 0.976
+ },
+ {
+  "text": " Поэтому",
+  "startMs": 60879,
+  "endMs": 61400,
+  "timestampMs": 61139,
+  "confidence": 0.939
+ },
+ {
+  "text": " каждому",
+  "startMs": 61500,
+  "endMs": 61980,
+  "timestampMs": 61740,
+  "confidence": 0.946
+ },
+ {
+  "text": " замеру",
+  "startMs": 62020,
+  "endMs": 62521,
+  "timestampMs": 62270,
+  "confidence": 0.923
+ },
+ {
+  "text": " нужна",
+  "startMs": 62601,
+  "endMs": 62921,
+  "timestampMs": 62761,
+  "confidence": 0.951
+ },
+ {
+  "text": " поправка",
+  "startMs": 62981,
+  "endMs": 63562,
+  "timestampMs": 63271,
+  "confidence": 0.935
+ },
+ {
+  "text": " по",
+  "startMs": 63622,
+  "endMs": 63722,
+  "timestampMs": 63672,
+  "confidence": 0.768
+ },
+ {
+  "text": " профилю",
+  "startMs": 63762,
+  "endMs": 64182,
+  "timestampMs": 63972,
+  "confidence": 0.951
+ },
+ {
+  "text": " скорости",
+  "startMs": 64242,
+  "endMs": 64742,
+  "timestampMs": 64492,
+  "confidence": 0.986
+ },
+ {
+  "text": " звука.",
+  "startMs": 64803,
+  "endMs": 65623,
+  "timestampMs": 65213,
+  "confidence": 0.999
+ },
+ {
+  "text": " Ошибка",
+  "startMs": 65683,
+  "endMs": 66144,
+  "timestampMs": 65913,
+  "confidence": 0.944
+ },
+ {
+  "text": " в",
+  "startMs": 66164,
+  "endMs": 66204,
+  "timestampMs": 66184,
+  "confidence": 0.603
+ },
+ {
+  "text": " скорости",
+  "startMs": 66244,
+  "endMs": 66764,
+  "timestampMs": 66504,
+  "confidence": 0.886
+ },
+ {
+  "text": " всего",
+  "startMs": 66784,
+  "endMs": 67105,
+  "timestampMs": 66944,
+  "confidence": 0.913
+ },
+ {
+  "text": " на",
+  "startMs": 67145,
+  "endMs": 67245,
+  "timestampMs": 67195,
+  "confidence": 0.919
+ },
+ {
+  "text": " 1%",
+  "startMs": 67365,
+  "endMs": 67565,
+  "timestampMs": 67465,
+  "confidence": 0.875
+ },
+ {
+  "text": " —",
+  "startMs": 67605,
+  "endMs": 68426,
+  "timestampMs": 68015,
+  "confidence": 0.771
+ },
+ {
+  "text": " это",
+  "startMs": 68466,
+  "endMs": 68666,
+  "timestampMs": 68566,
+  "confidence": 0.934
+ },
+ {
+  "text": " 100",
+  "startMs": 68766,
+  "endMs": 69006,
+  "timestampMs": 68886,
+  "confidence": 0.999
+ },
+ {
+  "text": " метров",
+  "startMs": 69086,
+  "endMs": 69607,
+  "timestampMs": 69346,
+  "confidence": 0.962
+ },
+ {
+  "text": " на",
+  "startMs": 69667,
+  "endMs": 69767,
+  "timestampMs": 69717,
+  "confidence": 1.0
+ },
+ {
+  "text": " дне",
+  "startMs": 69807,
+  "endMs": 70067,
+  "timestampMs": 69937,
+  "confidence": 0.888
+ },
+ {
+  "text": " желоба.",
+  "startMs": 70107,
+  "endMs": 71108,
+  "timestampMs": 70607,
+  "confidence": 0.957
+ },
+ {
+  "text": " В",
+  "startMs": 71248,
+  "endMs": 71288,
+  "timestampMs": 71268,
+  "confidence": 0.83
+ },
+ {
+  "text": " 1952",
+  "startMs": 71388,
+  "endMs": 72209,
+  "timestampMs": 71798,
+  "confidence": 0.779
+ },
+ {
+  "text": " году",
+  "startMs": 73150,
+  "endMs": 73570,
+  "timestampMs": 73360,
+  "confidence": 0.979
+ },
+ {
+  "text": " американское",
+  "startMs": 73610,
+  "endMs": 74350,
+  "timestampMs": 73980,
+  "confidence": 0.887
+ },
+ {
+  "text": " судно-горизонт",
+  "startMs": 74431,
+  "endMs": 75631,
+  "timestampMs": 75031,
+  "confidence": 0.937
+ },
+ {
+  "text": " нашло",
+  "startMs": 75691,
+  "endMs": 76012,
+  "timestampMs": 75851,
+  "confidence": 0.996
+ },
+ {
+  "text": " в",
+  "startMs": 76052,
+  "endMs": 76072,
+  "timestampMs": 76062,
+  "confidence": 1.0
+ },
+ {
+  "text": " желобе",
+  "startMs": 76112,
+  "endMs": 76492,
+  "timestampMs": 76302,
+  "confidence": 0.966
+ },
+ {
+  "text": " Тонга",
+  "startMs": 76552,
+  "endMs": 76932,
+  "timestampMs": 76742,
+  "confidence": 0.949
+ },
+ {
+  "text": " безнуглубиной",
+  "startMs": 76992,
+  "endMs": 77973,
+  "timestampMs": 77482,
+  "confidence": 0.988
+ },
+ {
+  "text": " около",
+  "startMs": 78033,
+  "endMs": 78334,
+  "timestampMs": 78183,
+  "confidence": 1.0
+ },
+ {
+  "text": " 10800",
+  "startMs": 78434,
+  "endMs": 79795,
+  "timestampMs": 79114,
+  "confidence": 0.801
+ },
+ {
+  "text": " метров,",
+  "startMs": 79855,
+  "endMs": 80615,
+  "timestampMs": 80235,
+  "confidence": 1.0
+ },
+ {
+  "text": " почти",
+  "startMs": 80635,
+  "endMs": 80976,
+  "timestampMs": 80805,
+  "confidence": 0.95
+ },
+ {
+  "text": " вровень",
+  "startMs": 81016,
+  "endMs": 81396,
+  "timestampMs": 81206,
+  "confidence": 0.795
+ },
+ {
+  "text": " с",
+  "startMs": 81456,
+  "endMs": 81496,
+  "timestampMs": 81476,
+  "confidence": 0.999
+ },
+ {
+  "text": " морянской",
+  "startMs": 81516,
+  "endMs": 82036,
+  "timestampMs": 81776,
+  "confidence": 0.922
+ },
+ {
+  "text": " впадиной.",
+  "startMs": 82076,
+  "endMs": 83337,
+  "timestampMs": 82706,
+  "confidence": 0.992
+ },
+ {
+  "text": " А",
+  "startMs": 83397,
+  "endMs": 83477,
+  "timestampMs": 83437,
+  "confidence": 0.742
+ },
+ {
+  "text": " в",
+  "startMs": 83497,
+  "endMs": 83537,
+  "timestampMs": 83517,
+  "confidence": 0.74
+ },
+ {
+  "text": " 57-м",
+  "startMs": 84078,
+  "endMs": 84758,
+  "timestampMs": 84418,
+  "confidence": 0.811
+ },
+ {
+  "text": " советский",
+  "startMs": 84818,
+  "endMs": 85319,
+  "timestampMs": 85068,
+  "confidence": 0.944
+ },
+ {
+  "text": " Витиш",
+  "startMs": 85379,
+  "endMs": 85799,
+  "timestampMs": 85589,
+  "confidence": 0.931
+ },
+ {
+  "text": " намерил",
+  "startMs": 85859,
+  "endMs": 86240,
+  "timestampMs": 86049,
+  "confidence": 0.999
+ },
+ {
+  "text": " в",
+  "startMs": 86280,
+  "endMs": 86300,
+  "timestampMs": 86290,
+  "confidence": 1.0
+ },
+ {
+  "text": " морянской",
+  "startMs": 86340,
+  "endMs": 87040,
+  "timestampMs": 86690,
+  "confidence": 0.947
+ },
+ {
+  "text": " 11.034",
+  "startMs": 87220,
+  "endMs": 88942,
+  "timestampMs": 88081,
+  "confidence": 0.863
+ },
+ {
+  "text": " метра.",
+  "startMs": 88982,
+  "endMs": 90062,
+  "timestampMs": 89522,
+  "confidence": 0.996
+ },
+ {
+  "text": " Так",
+  "startMs": 90102,
+  "endMs": 90323,
+  "timestampMs": 90212,
+  "confidence": 0.887
+ },
+ {
+  "text": " какая",
+  "startMs": 90383,
+  "endMs": 90783,
+  "timestampMs": 90583,
+  "confidence": 0.94
+ },
+ {
+  "text": " же",
+  "startMs": 90823,
+  "endMs": 90923,
+  "timestampMs": 90873,
+  "confidence": 0.999
+ },
+ {
+  "text": " бездна",
+  "startMs": 90983,
+  "endMs": 91343,
+  "timestampMs": 91163,
+  "confidence": 0.89
+ },
+ {
+  "text": " глубже?",
+  "startMs": 91383,
+  "endMs": 92084,
+  "timestampMs": 91733,
+  "confidence": 1.0
+ },
+ {
+  "text": " Точку",
+  "startMs": 92830,
+  "endMs": 93210,
+  "timestampMs": 93020,
+  "confidence": 0.886
+ },
+ {
+  "text": " поставили",
+  "startMs": 93250,
+  "endMs": 93971,
+  "timestampMs": 93610,
+  "confidence": 0.987
+ },
+ {
+  "text": " современные",
+  "startMs": 94071,
+  "endMs": 94831,
+  "timestampMs": 94451,
+  "confidence": 0.977
+ },
+ {
+  "text": " многолучевые",
+  "startMs": 94891,
+  "endMs": 96012,
+  "timestampMs": 95451,
+  "confidence": 0.979
+ },
+ {
+  "text": " эхолоты.",
+  "startMs": 96072,
+  "endMs": 97553,
+  "timestampMs": 96812,
+  "confidence": 0.95
+ },
+ {
+  "text": " В",
+  "startMs": 97653,
+  "endMs": 98153,
+  "timestampMs": 97903,
+  "confidence": 0.564
+ },
+ {
+  "text": " 2019",
+  "startMs": 98213,
+  "endMs": 98894,
+  "timestampMs": 98553,
+  "confidence": 0.723
+ },
+ {
+  "text": " году",
+  "startMs": 98954,
+  "endMs": 99614,
+  "timestampMs": 99284,
+  "confidence": 0.988
+ },
+ {
+  "text": " экспедиция",
+  "startMs": 99674,
+  "endMs": 100415,
+  "timestampMs": 100044,
+  "confidence": 0.934
+ },
+ {
+  "text": " «Пять",
+  "startMs": 100435,
+  "endMs": 100835,
+  "timestampMs": 100635,
+  "confidence": 0.912
+ },
+ {
+  "text": " глубин»",
+  "startMs": 100915,
+  "endMs": 101736,
+  "timestampMs": 101325,
+  "confidence": 0.928
+ },
+ {
+  "text": " промерила",
+  "startMs": 101756,
+  "endMs": 102436,
+  "timestampMs": 102096,
+  "confidence": 0.93
+ },
+ {
+  "text": " обе",
+  "startMs": 102496,
+  "endMs": 102816,
+  "timestampMs": 102656,
+  "confidence": 1.0
+ },
+ {
+  "text": " бездны",
+  "startMs": 102916,
+  "endMs": 103457,
+  "timestampMs": 103186,
+  "confidence": 0.939
+ },
+ {
+  "text": " с",
+  "startMs": 103517,
+  "endMs": 103557,
+  "timestampMs": 103537,
+  "confidence": 0.509
+ },
+ {
+  "text": " поправкой",
+  "startMs": 103597,
+  "endMs": 104277,
+  "timestampMs": 103937,
+  "confidence": 0.953
+ },
+ {
+  "text": " на",
+  "startMs": 104357,
+  "endMs": 104457,
+  "timestampMs": 104407,
+  "confidence": 0.877
+ },
+ {
+  "text": " скорость",
+  "startMs": 104497,
+  "endMs": 105038,
+  "timestampMs": 104767,
+  "confidence": 0.978
+ },
+ {
+  "text": " звука.",
+  "startMs": 105098,
+  "endMs": 106158,
+  "timestampMs": 105628,
+  "confidence": 0.996
+ },
+ {
+  "text": " Бездна",
+  "startMs": 106238,
+  "endMs": 106719,
+  "timestampMs": 106478,
+  "confidence": 0.895
+ },
+ {
+  "text": " челленджера",
+  "startMs": 106819,
+  "endMs": 107839,
+  "timestampMs": 107329,
+  "confidence": 0.875
+ },
+ {
+  "text": " около",
+  "startMs": 107899,
+  "endMs": 108280,
+  "timestampMs": 108089,
+  "confidence": 0.96
+ },
+ {
+  "text": " 10",
+  "startMs": 108340,
+  "endMs": 108840,
+  "timestampMs": 108590,
+  "confidence": 0.758
+ },
+ {
+  "text": " 924",
+  "startMs": 108900,
+  "endMs": 110001,
+  "timestampMs": 109450,
+  "confidence": 0.891
+ },
+ {
+  "text": " метров.",
+  "startMs": 111061,
+  "endMs": 111942,
+  "timestampMs": 111501,
+  "confidence": 0.999
+ },
+ {
+  "text": " Бездна",
+  "startMs": 112002,
+  "endMs": 112382,
+  "timestampMs": 112192,
+  "confidence": 0.732
+ },
+ {
+  "text": " горизонт",
+  "startMs": 112442,
+  "endMs": 113303,
+  "timestampMs": 112872,
+  "confidence": 0.994
+ },
+ {
+  "text": " около",
+  "startMs": 113363,
+  "endMs": 113703,
+  "timestampMs": 113533,
+  "confidence": 0.949
+ },
+ {
+  "text": " 10",
+  "startMs": 113803,
+  "endMs": 114203,
+  "timestampMs": 114003,
+  "confidence": 0.869
+ },
+ {
+  "text": " 816.",
+  "startMs": 114303,
+  "endMs": 116685,
+  "timestampMs": 115494,
+  "confidence": 0.795
+ },
+ {
+  "text": " Марианская",
+  "startMs": 116765,
+  "endMs": 117445,
+  "timestampMs": 117105,
+  "confidence": 0.974
+ },
+ {
+  "text": " впадина",
+  "startMs": 117485,
+  "endMs": 118286,
+  "timestampMs": 117885,
+  "confidence": 0.988
+ },
+ {
+  "text": " действительно",
+  "startMs": 118346,
+  "endMs": 119026,
+  "timestampMs": 118686,
+  "confidence": 0.824
+ },
+ {
+  "text": " глубже,",
+  "startMs": 119066,
+  "endMs": 119807,
+  "timestampMs": 119436,
+  "confidence": 0.998
+ },
+ {
+  "text": " примерно",
+  "startMs": 119847,
+  "endMs": 120407,
+  "timestampMs": 120127,
+  "confidence": 0.993
+ },
+ {
+  "text": " на",
+  "startMs": 120487,
+  "endMs": 120607,
+  "timestampMs": 120547,
+  "confidence": 0.756
+ },
+ {
+  "text": " 100",
+  "startMs": 120667,
+  "endMs": 120867,
+  "timestampMs": 120767,
+  "confidence": 1.0
+ },
+ {
+  "text": " метров.",
+  "startMs": 120927,
+  "endMs": 121868,
+  "timestampMs": 121397,
+  "confidence": 1.0
+ },
+ {
+  "text": " Но",
+  "startMs": 122140,
+  "endMs": 122281,
+  "timestampMs": 122210,
+  "confidence": 0.928
+ },
+ {
+  "text": " дно",
+  "startMs": 122361,
+  "endMs": 122581,
+  "timestampMs": 122471,
+  "confidence": 0.997
+ },
+ {
+  "text": " желобов",
+  "startMs": 122641,
+  "endMs": 123203,
+  "timestampMs": 122922,
+  "confidence": 0.926
+ },
+ {
+  "text": " не",
+  "startMs": 123283,
+  "endMs": 123403,
+  "timestampMs": 123343,
+  "confidence": 0.874
+ },
+ {
+  "text": " застыла",
+  "startMs": 123443,
+  "endMs": 123924,
+  "timestampMs": 123683,
+  "confidence": 0.924
+ },
+ {
+  "text": " навсегда.",
+  "startMs": 123965,
+  "endMs": 125167,
+  "timestampMs": 124566,
+  "confidence": 0.997
+ },
+ {
+  "text": " Сильное",
+  "startMs": 125247,
+  "endMs": 125648,
+  "timestampMs": 125447,
+  "confidence": 0.887
+ },
+ {
+  "text": " землетрясение",
+  "startMs": 125709,
+  "endMs": 126751,
+  "timestampMs": 126230,
+  "confidence": 0.955
+ },
+ {
+  "text": " может",
+  "startMs": 126791,
+  "endMs": 127072,
+  "timestampMs": 126931,
+  "confidence": 0.866
+ },
+ {
+  "text": " за",
+  "startMs": 127152,
+  "endMs": 127252,
+  "timestampMs": 127202,
+  "confidence": 0.996
+ },
+ {
+  "text": " минуты",
+  "startMs": 127292,
+  "endMs": 127733,
+  "timestampMs": 127512,
+  "confidence": 1.0
+ },
+ {
+  "text": " сдвинуть",
+  "startMs": 127793,
+  "endMs": 128234,
+  "timestampMs": 128013,
+  "confidence": 1.0
+ },
+ {
+  "text": " его",
+  "startMs": 128315,
+  "endMs": 128495,
+  "timestampMs": 128405,
+  "confidence": 0.933
+ },
+ {
+  "text": " на",
+  "startMs": 128535,
+  "endMs": 128634,
+  "timestampMs": 128584,
+  "confidence": 0.834
+ },
+ {
+  "text": " десятки",
+  "startMs": 128675,
+  "endMs": 129197,
+  "timestampMs": 128936,
+  "confidence": 0.964
+ },
+ {
+  "text": " метров.",
+  "startMs": 129237,
+  "endMs": 130258,
+  "timestampMs": 129747,
+  "confidence": 0.995
+ },
+ {
+  "text": " В",
+  "startMs": 130460,
+  "endMs": 130961,
+  "timestampMs": 130710,
+  "confidence": 0.545
+ },
+ {
+  "text": " 2011",
+  "startMs": 131061,
+  "endMs": 131582,
+  "timestampMs": 131321,
+  "confidence": 0.66
+ },
+ {
+  "text": " году",
+  "startMs": 131622,
+  "endMs": 132164,
+  "timestampMs": 131893,
+  "confidence": 0.987
+ },
+ {
+  "text": " у",
+  "startMs": 132224,
+  "endMs": 132264,
+  "timestampMs": 132244,
+  "confidence": 1.0
+ },
+ {
+  "text": " японского",
+  "startMs": 132344,
+  "endMs": 132885,
+  "timestampMs": 132614,
+  "confidence": 0.976
+ },
+ {
+  "text": " желоба",
+  "startMs": 132945,
+  "endMs": 133587,
+  "timestampMs": 133266,
+  "confidence": 0.989
+ },
+ {
+  "text": " дно",
+  "startMs": 133647,
+  "endMs": 133888,
+  "timestampMs": 133767,
+  "confidence": 0.938
+ },
+ {
+  "text": " сместилось",
+  "startMs": 133928,
+  "endMs": 134569,
+  "timestampMs": 134248,
+  "confidence": 0.974
+ },
+ {
+  "text": " на",
+  "startMs": 134629,
+  "endMs": 134729,
+  "timestampMs": 134679,
+  "confidence": 0.998
+ },
+ {
+  "text": " полсотни",
+  "startMs": 134790,
+  "endMs": 135391,
+  "timestampMs": 135090,
+  "confidence": 0.999
+ },
+ {
+  "text": " метров",
+  "startMs": 135431,
+  "endMs": 135772,
+  "timestampMs": 135601,
+  "confidence": 0.889
+ },
+ {
+  "text": " в",
+  "startMs": 135792,
+  "endMs": 135832,
+  "timestampMs": 135812,
+  "confidence": 0.503
+ },
+ {
+  "text": " сторону",
+  "startMs": 135872,
+  "endMs": 136594,
+  "timestampMs": 136233,
+  "confidence": 0.962
+ },
+ {
+  "text": " и",
+  "startMs": 136654,
+  "endMs": 136714,
+  "timestampMs": 136684,
+  "confidence": 0.667
+ },
+ {
+  "text": " около",
+  "startMs": 136754,
+  "endMs": 137075,
+  "timestampMs": 136914,
+  "confidence": 0.968
+ },
+ {
+  "text": " десяти",
+  "startMs": 137135,
+  "endMs": 137656,
+  "timestampMs": 137395,
+  "confidence": 0.946
+ },
+ {
+  "text": " вверх.",
+  "startMs": 137676,
+  "endMs": 138659,
+  "timestampMs": 138167,
+  "confidence": 0.985
+ },
+ {
+  "text": " А",
+  "startMs": 138699,
+  "endMs": 138779,
+  "timestampMs": 138739,
+  "confidence": 0.945
+ },
+ {
+  "text": " подводные",
+  "startMs": 138839,
+  "endMs": 139460,
+  "timestampMs": 139149,
+  "confidence": 0.977
+ },
+ {
+  "text": " оползни",
+  "startMs": 139521,
+  "endMs": 140222,
+  "timestampMs": 139871,
+  "confidence": 0.973
+ },
+ {
+  "text": " перекраивают",
+  "startMs": 140262,
+  "endMs": 141084,
+  "timestampMs": 140673,
+  "confidence": 0.972
+ },
+ {
+  "text": " крутые",
+  "startMs": 141144,
+  "endMs": 141585,
+  "timestampMs": 141364,
+  "confidence": 0.903
+ },
+ {
+  "text": " склоны.",
+  "startMs": 141646,
+  "endMs": 142287,
+  "timestampMs": 141966,
+  "confidence": 0.964
+ }
+]
