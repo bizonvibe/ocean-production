@@ -1,4 +1,5 @@
 import {AbsoluteFill, Easing, Img, interpolate, staticFile, useCurrentFrame} from 'remotion';
+import {fonts} from '../../../theme';
 import cues from './animation-cues.json';
 
 type Layer = {name: string; cue?: number; drift?: number; scale?: number};
@@ -11,7 +12,7 @@ const art: Record<number, Layer[]> = {
 	6: [{name: '20_skull'}, {name: '40_jaw'}, {name: '50_teeth'}, {name: '65_speed-scale', cue: 120}],
 	7: [{name: '20_subject', drift: 18}, {name: '35_skull'}, {name: '40_jaw'}, {name: '50_teeth', cue: 149}],
 	8: [{name: '20_subject', drift: 20}, {name: '50_length', cue: 160}],
-	9: [{name: '20_tooth'}, {name: '40_tips', cue: 172}, {name: '60_annotation', cue: 168}],
+	9: [{name: '20_tooth'}, {name: '40_tips', cue: 172}, {name: '60_annotation', cue: 172}],
 	10: [{name: '20_tooth'}, {name: '40_tips'}, {name: '60_annotation', cue: 190}],
 	11: [{name: '20_subject', drift: 25, scale: 1.4}, {name: '90_labels'}],
 	12: [{name: '20_calendar'}, {name: '60_estimate', cue: 212}],
@@ -50,5 +51,6 @@ export const HungerArt: React.FC<{scene: number; start: number; duration: number
 					transform: `translate(${drift * progress + strike}px,${fall}px) scale(${scale})`,
 				}}/>;
 		})}
+		{scene === 11 && <div style={{position: 'absolute', left: 116, top: 165, color: '#e4f2f6', fontFamily: fonts.body, fontSize: 26}}>Реконструкция</div>}
 	</AbsoluteFill>;
 };
