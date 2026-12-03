@@ -6,7 +6,7 @@ import {MidSubscribe} from './intro/MidSubscribe';
 import {PUSH_FRAMES, SubscribePush, SubscribePushPreview} from './intro/SubscribePush';
 import {ChannelBanner} from './intro/ChannelBanner';
 import {Still} from 'remotion';
-import {CHAPTER_CARDS, ChapterCard, DSG_CARDS, ORCA_CARDS} from './intro/ChapterCard';
+import {CHAPTER_CARDS, ChapterCard, DSG_CARDS, ORCA_CARDS, TONGA_CARDS} from './intro/ChapterCard';
 import {chapterDuration, checkChapter} from './chapter/timing';
 import type {ChapterConfig} from './chapter/types';
 import {exampleCh01} from './chapters/_example/ch01.config';
@@ -85,6 +85,9 @@ export const RemotionRoot: React.FC = () => (
 		))}
 		{ORCA_CARDS.map((c) => (
 			<Composition key={`o${c.n}`} id={`Card-orcas-ch0${c.n}`} component={() => <ChapterCard {...c} />} durationInFrames={60} {...VIDEO} />
+		))}
+		{TONGA_CARDS.map((c) => (
+			<Composition key={`t${c.n}`} id={`Card-tonga-ch${String(c.n).padStart(2, '0')}`} component={() => <ChapterCard {...c} />} durationInFrames={90} {...VIDEO} />
 		))}
 		{DSG_CARDS.map((c) => (
 			<Composition key={`d${c.n}`} id={`Card-dsg-ch${String(c.n).padStart(2, '0')}`} component={() => <ChapterCard {...c} />} durationInFrames={90} {...VIDEO} />
