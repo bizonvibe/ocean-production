@@ -83,5 +83,34 @@
 - Музыка «Dark Times», «Ossuary 2 - Turn»: Kevin MacLeod (incompetech.com), CC BY 4.0
 - Научные источники: Naval History and Heritage Command («Триест» искал «Трешер» в 1963, списан в 1966); National Geographic (Кэмерон, 2012); JAMSTEC, WHOI («Кайко», «Нереус»); JFK Library, NASA; Jamieson et al. 2010, Weston et al. 2022 (изолированность хадальных экосистем)
 
+## Глава 10
+- Отложения континентального склона, Алеутские острова (фото): NOAA Ocean Exploration, Seascape Alaska, Public domain
+- Химера над дном и обитатели толщи воды (видео): NOAA Ocean Exploration, Deep Connections 2019, Public domain
+- Медуза Crossota, Американское Самоа (видео): NOAA Ocean Exploration, 2026 American Samoa ROV + Mapping Exploration, Public domain
+- Гребневик в толще воды, каньон Учупи (видео): NOAA Ocean Exploration, 2021 ROV Shakedown, Public domain
+- Медуза Aeginura grimaldi, Алеутские острова (видео, кадрировано): NOAA Ocean Exploration, Seascape Alaska, Public domain
+- ИИ-реконструкции (остров над океаном, разрез изолированного желоба): OpenAI ImageGen
+- Анимации: Ocean Animations (projects/tonga-trench, глава 10)
+- Музыка «Mesmerize», «Spacial Winds»: Kevin MacLeod (incompetech.com), CC BY 4.0
+- Научные источники: Harris et al. 2014 (абиссальные равнины); Jamieson 2015, Jamieson & Stewart 2021, Weston et al. 2022 (хадаль как «перевёрнутые острова», эндемизм бокоплавов); Cossins & Macdonald; Winnikoff et al. 2024 (Science); Yancey et al. 2014 (PNAS)
+
+## Глава 11
+- Рыба-слизень на подводной горе Денсон, 1 365 м (видео): NOAA Ocean Exploration, Seascape Alaska 2023, Public domain
+- Бокоплавы Hirondellea gigas у ловушки, Бездна Челленджера, 10 898 м (фрагмент видео, кадрировано): Kobayashi H. et al., PLOS ONE 7(8): e42727 (2012), CC BY 2.5
+- Угорь-бекорыл (видео): NOAA Ocean Exploration, Deep Connections 2019, Public domain
+- ИИ-реконструкции (рыба-слизень в луче, глаз, плавники, рыба над дном): OpenAI ImageGen
+- Анимации: Ocean Animations (projects/tonga-trench, глава 11)
+- Музыка «Almost New», «Clean Soul»: Kevin MacLeod (incompetech.com), CC BY 4.0
+- Научные источники: Yancey et al. 2014 (PNAS, предел рыб ≈ 8,2–8,4 км, ТМАО); Jamieson et al. 2023 (рыба-слизень на 8 336 м); Linley et al. 2016 (Notoliparis kermadecensis); Gerringer et al. 2017 (Pseudoliparis swirei, строение слизней); Wang et al. 2019 (Nat. Ecol. Evol.)
+
+## Глава 12
+- Глубоководный бокоплав, Чукотское плато (фрагмент видео, кадрировано): NOAA Ocean Exploration, The Hidden Ocean 2016, Oceaneering-DSSI, Public domain
+- Бокоплавы Hirondellea gigas у ловушки, Бездна Челленджера (два фрагмента видео, кадрировано): Kobayashi H. et al., PLOS ONE 7(8): e42727 (2012), CC BY 2.5
+- Морской снег в толще воды (видео, осветлено): NOAA/UAF/Oceaneering, NOAA Ocean Exploration, Gulf of Alaska 2019, Public domain
+- ИИ-реконструкции (пляжный рачок, полупрозрачный бокоплав, бокоплавы на дне, морской снег в луче): OpenAI ImageGen
+- Анимации: Ocean Animations (projects/tonga-trench, глава 12)
+- Музыка «Constance», «Atlantean Twilight»: Kevin MacLeod (incompetech.com), CC BY 4.0
+- Научные источники: Jamieson et al. 2013 (Alicella gigantea, желоб Кермадек, ≈ 28 см); Maroni et al. 2025 (распространение Alicella); PeerJ 6:e5994, 2018 (бокоплавы желоба Тонга); Chapelle & Peck 1999 (Nature, гипотеза кислорода); Turner 2015 (скорость опускания морского снега)
+
 ## Озвучка
 - Google Gemini TTS, голос Orus
