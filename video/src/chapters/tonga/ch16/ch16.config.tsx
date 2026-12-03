@@ -70,7 +70,7 @@ export const tongaCh16 = buildChapter({
 			{start: b.s04, xIn: 12, scene: S.Scene04, anchors: [[b.s04, 57.3], [b.deep, 63.8]]},
 			// «На дне желоба на каждый квадратный сантиметр корпуса давит больше тонны»: тёмный каменистый склон.
 			{start: b.deep, xIn: 12, stock: {src: SAMOA, credit: `${NOAA}, 2026 American Samoa ROV + Mapping Exploration`, opts: {startFromSeconds: 176.25, playbackRate: 0.62, zoom: [1.04, 1.12], panX: 0, origin: '40% 50%', dim: 0}}},
-			{start: b.s05, xIn: 12, scene: S.Scene05, anchors: [[b.s05, 65.6], [at('1100'), 66.2], [at('микротрещина'), 70], [at('раскалился') - 0.1, 76], [at('осознать'), 79.5], [b.test, 82]]},
+			{start: b.s05, xIn: 12, scene: S.Scene05, anchors: [[b.s05, 65.6], [at('1100'), 66.2], [at('микротрещина'), 70], [at('схлопнулся'), 72], [at('воздух') - 0.2, 74], [at('раскалился') - 0.1, 76], [at('осознать'), 79.5], [b.test, 82]]},
 			// «Поэтому сферу испытывали в барокамере…» — титановая сфера в стенде (ИИ).
 			{start: b.test, xIn: 12, stock: {src: 'ии-титановая-сфера-подводного-аппарата-реконструкция.jpg', credit: AI, opts: {zoom: [1.02, 1.12], panX: 0, origin: '50% 50%', dim: 0}}},
 			{start: b.s06, xIn: 12, scene: S.Scene06, anchors: [[b.s06, 104], [at('выдержала'), 105], [b.rays, 108]]},

@@ -171,9 +171,15 @@ export const Scene05: React.FC<P> = ({tz}) => {
 			layers={['00_studio', '05_key-light', '20_bars', '30_crack', '90_labels', '95_grain']}
 			camera={(tt) => {
 				const z = tz(tt);
-				// Медленный наезд; кадр целиком (плашка давления вверху, столбики внизу).
-				const sc = mix(1.03, 1.1, ease.inOutSine(p(z, 64, 104)));
-				return {scale: sc, focus: [mix(900, 980, p(z, 64, 104)), 540]};
+				// На давлении и трещине камера подходит к плашке, на «воздух… раскалился» — отъезд к столбикам.
+				const kin = ease.inOutSine(p(z, 66.5, 71.5));
+				const kout = ease.inOutSine(p(z, 73.6, 75.4));
+				const close = kin * (1 - kout);
+				const sc = mix(mix(1.03, 1.1, p(z, 64, 104)), 1.32, close);
+				const shake = 6 * Math.exp(-Math.max(0, z - 72) * 3) * (z > 72 ? Math.sin(z * 60) : 0);
+				const fx = mix(mix(900, 980, p(z, 64, 104)), 960 / sc + 10, close) + shake;
+				const fy = mix(540, 540 / sc + 10, close);
+				return {scale: sc, focus: [fx, fy]};
 			}}
 			cameraExclude={['95_grain']}
 			animate={() => ({
@@ -181,7 +187,15 @@ export const Scene05: React.FC<P> = ({tz}) => {
 				'label-psi': {...rise(t, 66), transform: `scale(${mix(0.85, 1, p(t, 66, 66.5, ease.outBack(1.5)))})`, origin: [400, 125]},
 				'#label-psi text:nth-of-type(1)': {text: '≈ 1 100 атм'},
 				'#label-psi text:nth-of-type(2)': {text: '> 1 т на каждый см²'},
-				'micro-crack': {draw: p(t, 70, 71.2, ease.outCubic), opacity: p(t, 70, 70.1) * (0.75 + 0.25 * Math.sin(t * 9))},
+				// Трещина рисуется на «микротрещина», на «схлопнулся» — разрастается со вспышкой.
+				'micro-crack': {
+					draw: p(t, 70, 71.2, ease.outCubic),
+					opacity: p(t, 70, 70.1) * (0.75 + 0.25 * Math.sin(t * 9)) * (1 - p(t, 74, 75)),
+					transform: `scale(${1 + 1.6 * p(t, 72, 72.8, ease.outCubic)})`,
+					origin: [300, 200],
+					filter: `drop-shadow(0 0 ${4 + 14 * p(t, 72, 72.4) * (1 - p(t, 72.4, 74))}px #ff5a2a)`,
+				},
+				studio: {filter: `brightness(${1 + 0.5 * p(t, 72, 72.15) * (1 - p(t, 72.15, 73.2))}) sepia(${0.6 * p(t, 72, 72.15) * (1 - p(t, 72.15, 73.2))})`},
 				'label-ms': HIDE,
 				'bar-room': {opacity: p(t, 74.5, 75.2), transform: `translate(${BARS_DX}px, ${wave(t, 6, 1)}px)`},
 				// На «раскалился» столбик сжатия «выстреливает» вверх (0,4 с).

@@ -66,12 +66,16 @@ export const Scene02: React.FC<P> = ({tz}) => {
 		<SvgScene
 			dir={`${DIR}/scene-02_silt-desert`}
 			layers={['00_water', '05_beam', '10_seafloor', '10_silt', '70_snow', '90_labels', '95_grain']}
-			camera={(tt) => ({scale: mix(1.0, 1.08, ease.inOutSine(p(tz(tt), 12, 26))), origin: [960, 700]})}
+			camera={(tt) => {
+				const kk = ease.inOutSine(p(tz(tt), 12, 26));
+				return {scale: mix(1.12, 1.3, kk), focus: [mix(860, 1060, kk), mix(560, 650, kk)]};
+			}}
 			cameraExclude={['90_labels', '95_grain']}
 			animate={() => ({
-				beam: beam(t, mix(-60, 80, k)),
-				seafloor: {transform: `translateX(${-120 * k}px)`},
-				'silt-plain': {transform: `translateX(${-120 * k}px)`},
+				// Луч прожектора широко проходит по равнине слева направо — кадр не застывает.
+				beam: {...beam(t, mix(-760, 560, k)), opacity: mix(0.55, 1, Math.sin(Math.PI * p(t, 12, 26)))},
+				seafloor: {transform: `translateX(${-100 * k}px)`},
+				'silt-plain': {transform: `translateX(${-100 * k}px)`},
 				'marine-snow': snow(t, 12, 26, -90),
 				'label-desert': hide,
 				'film-grain': grain(t),
