@@ -234,7 +234,13 @@ export const Scene05: React.FC<P> = ({tz}) => {
 				const z = tz(tt);
 				// Наезд на голову на «глаза», отъезд к броне, медленный дрейф к концу.
 				const head = ease.inOutCubic(p(z, 67, 70.5)) * (1 - ease.inOutCubic(p(z, 75.5, 78)));
-				return {scale: 1.02 + 0.3 * head + 0.05 * p(z, 78, 95), origin: [mix(1000, 580, head), mix(620, 720, head)]};
+				// Пока камера у головы — медленно скользит от глаза к усикам; после — наезд вдоль панциря к хвосту.
+				const hold = ease.inOutSine(p(z, 70, 76));
+				const body = ease.inOutSine(p(z, 78, 88));
+				return {
+					scale: 1.02 + head * (0.3 + 0.12 * hold) + 0.2 * body,
+					origin: [mix(mix(1000, 1320, body), mix(600, 440, hold), head), mix(mix(620, 560, body), mix(720, 800, hold), head)],
+				};
 			}}
 			cameraExclude={['90_labels', '95_grain']}
 			animate={() => out}
